@@ -45,7 +45,65 @@
   "2930Qx1NdMc",
   "HGjgoiYFVs4",
   "qLXxSyFErvY",
-  "LOtuZtGXWEw"
+  "LOtuZtGXWEw",
+  "Mgcv4uBg-Uc",
+  "nR2xt8zhW1I",
+  "1tEQTB8PxA4",
+  "NDeWBUL76s0",
+  "GhWfC_35IkA",
+  "IzXc0pP1KU0",
+  "sRp9sh5Vzik",
+  "vPNGhxEC2nY",
+  "CEyf7l8FcCg",
+  "WX-jbhbqIpE",
+  "x0qKwY-Pxcw",
+  "dgcI_ymixs4",
+  "l9SUK1XGQis",
+  "iiUDnBTv_nk",
+  "9BWmk2LPWqc",
+  "L7w4syJA8wA",
+  "Noip48NlcM0",
+  "88ktGKLhFt0",
+  "Go1mW1aZHyQ",
+  "SaXxByIOe4k",
+  "-YPtAWtanxc",
+  "PG53Rvx4Wow",
+  "Km7VP5EZQIA",
+  "ZqwwJi2mkFc",
+  "Af4o8kSxN_c",
+  "tKtj9PeLYWM",
+  "8CPLO2STs7c",
+  "4R4sAadmQ0E",
+  "P1zKkLlI2pA",
+  "9Vi5iyyFmF4",
+  "jufPwsDrYss",
+  "PGEFAIT9EbM",
+  "Jo748a66p-c",
+  "3lRqaZfnGPI",
+  "jwHRpuqvsHA",
+  "U-jDOheV92g",
+  "ZsB9lzRr3x8",
+  "8VkjaiCYe2c",
+  "4gtv85M3D6Y",
+  "3KHT0EqLCpc",
+  "1-IXQ6RBpCo",
+  "748RAYeDMMM",
+  "-qzhPZUhs1s",
+  "NoMnTlHme0U",
+  "jUMUGtqW9gk",
+  "4LMmLXUFrY0",
+  "mVhAwX2mtiE",
+  "erUh-zikd9U",
+  "QKaqy2u9jD8",
+  "zSkfmTIRTjk",
+  "LVsha_PczUg",
+  "8QC6kEbMUpA",
+  "Sqj44dtpfVc",
+  "IzcynE3H4JQ",
+  "R4iC1ebY-jY",
+  "2rQLN8OKFsY",
+  "EHK48UJ0hjA",
+  "awddtYejSSQ"
  ],
  "videos": [
   {
@@ -209,6 +267,20 @@
    "event": "도쿄 그랜드슬램 2026",
    "published": "2026-12-07",
    "sec": 1447
+  },
+  {
+   "id": "fLwpQeH-jfI",
+   "type": "match",
+   "title": "Sanshiro MURAO (JPN) - Winner in the -90kg",
+   "channel": "International Judo Federation",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-06",
+   "added": "2026-12-12",
+   "sec": 256
   },
   {
    "id": "GcPN_cRR1ZI",
@@ -1123,6 +1195,20 @@
    "sec": 489
   },
   {
+   "id": "biGfkZ2QXVc",
+   "type": "match",
+   "title": "무라오 산시로, 유도 세계선수권 90kg급 2연패 달성",
+   "channel": "사쿠라 시그널",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-09",
+   "added": "2026-12-12",
+   "sec": 46
+  },
+  {
    "id": "BFbaAldZ874",
    "type": "match",
    "title": "村尾三四郎は神様　柔道世界選手権2026年",
@@ -1850,6 +1936,18 @@
    "sec": 464
   },
   {
+   "id": "bHUgum0vMYw",
+   "type": "match",
+   "title": "두 체급 석권 도전 -90kg급 (feat.제42회 부산광역시장배 유도대회)",
+   "channel": "주도야로(柔道やろう)",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-08-07",
+   "added": "2026-12-12",
+   "sec": 606
+  },
+  {
    "id": "Oi9nuclXl6I",
    "type": "match",
    "title": "【まさかの完敗で立ち上がれない全中王者】大成相手に3人抜きする村尾三四郎選手#高校柔道#judo #全国大会#大成高校#柔道#金鷲旗",
@@ -1986,6 +2084,21 @@
    "sec": 377
   },
   {
+   "id": "nVmDfHVqRkY",
+   "common": true,
+   "type": "tech",
+   "title": "Learn the Japanese Secrets of JUDO Kata Guruma",
+   "channel": "FLUID JUDO JAPAN",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-07-12",
+   "added": "2026-12-12",
+   "sec": 721
+  },
+  {
    "id": "wVDVKYl_ItM",
    "common": true,
    "type": "tech",
@@ -2089,6 +2202,22 @@
    "sec": 1514
   },
   {
+   "id": "_jhY1Fw6EcA",
+   "common": true,
+   "type": "tech",
+   "title": "海外の選手が実戦で使う変則肩車｜背負投の手の使い方で入る技術を解説",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-06-23",
+   "added": "2026-12-12",
+   "sec": 344
+  },
+  {
    "id": "zwBRoDMuSR8",
    "common": true,
    "type": "tech",
@@ -2117,6 +2246,22 @@
    "published": "2026-06-22",
    "added": "2026-12-12",
    "sec": 2592
+  },
+  {
+   "id": "CaYsbK4PTuU",
+   "common": true,
+   "type": "tech",
+   "title": "【連絡技】背負投から反対の一本背負投で投げる！#柔道 #背負投 #一本背負投 #フェイント #柔道技解説 #試合で使える技 #柔道上達 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2026-06-21",
+   "added": "2026-12-12",
+   "sec": 35
   },
   {
    "id": "Anl2PXNI_OA",
@@ -2203,6 +2348,23 @@
    ],
    "event": "",
    "published": "2026-06-03",
+   "added": "2026-12-12",
+   "sec": 295
+  },
+  {
+   "id": "Pmf6qC8AMFw",
+   "common": true,
+   "type": "tech",
+   "title": "肩車の組み手を使って背負投に入る！オランダ選手の技術解説",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "어깨로메치기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-06-02",
    "added": "2026-12-12",
    "sec": 295
   },
@@ -2341,6 +2503,21 @@
    "sec": 109
   },
   {
+   "id": "jp5cUm9OaXg",
+   "common": true,
+   "type": "tech",
+   "title": "【世界トップの技を徹底解説】アゼルバイジャンの金メダリストが使う肩車②#柔道 #肩車 #アゼルバイジャン #柔道技解説 #金メダリスト #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-05-07",
+   "added": "2026-12-12",
+   "sec": 36
+  },
+  {
    "id": "27Hhfr708SY",
    "type": "match",
    "title": "世界選手権1位の村尾三四郎相手にこれは凄すぎる。#全日本柔道選手権",
@@ -2353,6 +2530,21 @@
    "published": "2026-05-07",
    "added": "2026-12-12",
    "sec": 10
+  },
+  {
+   "id": "xfKK5G6A_nc",
+   "common": true,
+   "type": "tech",
+   "title": "【世界トップの技を徹底解説】アゼルバイジャンの金メダリストが使う肩車①#柔道 #肩車 #アゼルバイジャン #柔道技解説 #金メダリスト#judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-05-06",
+   "added": "2026-12-12",
+   "sec": 36
   },
   {
    "id": "EcwvPkdNQZc",
@@ -2399,6 +2591,20 @@
    "sec": 989
   },
   {
+   "id": "RRfgo2xYPfg",
+   "type": "match",
+   "title": "#29 パリ五輪柔道男子90キログラム級銀メダリストの村尾三四郎選手登場！",
+   "channel": "公式 TBS Podcast",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-29",
+   "added": "2026-12-12",
+   "sec": 1651
+  },
+  {
    "id": "97FKtf4oZ7c",
    "type": "match",
    "title": "【柔道】カッコ良すぎる村尾三四郎選手一本勝ち",
@@ -2440,6 +2646,20 @@
    "published": "2026-04-25",
    "added": "2026-12-12",
    "sec": 521
+  },
+  {
+   "id": "urPUuIjh0Ic",
+   "type": "match",
+   "title": "Lasha Bekauri Vs Mihail Latisev • EUROPEAN JUDO CHAMPIONSHIP",
+   "channel": "Sportmiambe",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-24",
+   "added": "2026-12-12",
+   "sec": 8
   },
   {
    "id": "loxViHaUECw",
@@ -2762,6 +2982,21 @@
    "sec": 645
   },
   {
+   "id": "OfXbUsep2uw",
+   "common": true,
+   "type": "tech",
+   "title": "低い背負投のコツ/Key Points for Drop Seoi-nage",
+   "channel": "Mr. Vamosboy /ヒキテシボリ",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-03-16",
+   "added": "2026-12-12",
+   "sec": 782
+  },
+  {
    "id": "73G9xDa_HkU",
    "type": "match",
    "title": "[26타슈켄트GS] -90 김종훈 (틀어잡기 도랏..)",
@@ -2847,6 +3082,20 @@
    "published": "2026-03-03",
    "added": "2026-12-12",
    "sec": 524
+  },
+  {
+   "id": "EgucbJ3iFcs",
+   "type": "match",
+   "title": "Don’t miss 2 x Olympic champ Bekauri today! 🥇🥇",
+   "channel": "International Judo Federation",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-03-01",
+   "added": "2026-12-12",
+   "sec": 12
   },
   {
    "id": "puYLUBMnYZ0",
@@ -3154,6 +3403,20 @@
    "sec": 510
   },
   {
+   "id": "X_2kHE1MVpY",
+   "type": "match",
+   "title": "Lasha bekauri olympic champion tokyo 2020   20 years a go🔝🔝 #judo #sports",
+   "channel": "Georgianjudokka_officiall",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-01-23",
+   "added": "2026-12-12",
+   "sec": 23
+  },
+  {
    "id": "rBXTy73WoX8",
    "common": true,
    "type": "tech",
@@ -3349,6 +3612,18 @@
    "sec": 358
   },
   {
+   "id": "5RjxV7d18DY",
+   "type": "match",
+   "title": "2025 도쿄 그랜드슬램 -90kg 동메달 결정전 🥺",
+   "channel": "유도에 미친걸",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2025-12-09",
+   "added": "2026-12-12",
+   "sec": 7
+  },
+  {
    "id": "YnomltZXlso",
    "type": "match",
    "title": "Sanshiro MURAO 🇯🇵 complete competions at TOKYO Grand Slam 2025",
@@ -3476,6 +3751,18 @@
    "event": "아부다비 그랜드슬램 2025",
    "published": "2025-11-30",
    "sec": 559
+  },
+  {
+   "id": "41DvSiR7DRM",
+   "type": "match",
+   "title": "【BS11】男子準決勝90kg級 金子竜士vs中村俊太「2025年度 講道館杯全日本柔道体重別選手権大会」Kodokan Cup（2025年11月2日）",
+   "channel": "全国無料テレビ BS11",
+   "athletes": [],
+   "tech": [],
+   "event": "고도칸컵 2025",
+   "published": "2025-11-28",
+   "added": "2026-12-12",
+   "sec": 562
   },
   {
    "id": "shDthTlG3q8",
@@ -3778,6 +4065,20 @@
    "sec": 561
   },
   {
+   "id": "iRUHYdp2JjY",
+   "type": "match",
+   "title": "World champion and olympic champion lasha bekauri tato grigalashvili❤️✊🇬🇪",
+   "channel": "Georgianjudokka_officiall",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2025-10-28",
+   "added": "2026-12-12",
+   "sec": 44
+  },
+  {
    "id": "TOm-BZKAeNA",
    "common": true,
    "type": "tech",
@@ -3803,6 +4104,20 @@
    "published": "2025-10-17",
    "ko": "시바타 하루: 변화를 만드는 구조 #01",
    "sec": 1017
+  },
+  {
+   "id": "Du35t28SOaI",
+   "type": "match",
+   "title": "2 time olympic Champion 🥇🐐Lasha BEKAURI🇬🇪 #judo #wrestling #japan #shorts  #views",
+   "channel": "Judoka danger",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2025-10-16",
+   "added": "2026-12-12",
+   "sec": 32
   },
   {
    "id": "Z9-mswRhd3c",
@@ -4467,6 +4782,22 @@
    "sec": 139
   },
   {
+   "id": "KPN1_NEqt9A",
+   "common": true,
+   "type": "tech",
+   "title": "【投の形「肩車」】上げるのが軽く感じる？！持ち上げるポイントを徹底解説！！",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기",
+    "본"
+   ],
+   "event": "",
+   "published": "2025-07-19",
+   "added": "2026-12-12",
+   "sec": 756
+  },
+  {
    "id": "TemKQvqg2es",
    "common": true,
    "type": "tech",
@@ -4480,6 +4811,20 @@
    "published": "2025-07-14",
    "added": "2026-12-12",
    "sec": 119
+  },
+  {
+   "id": "C5lfDJ2wYU4",
+   "type": "match",
+   "title": "594 {GEO ITA}   Lasha BEKAURI {GEO} 🛑 Judo 2025 World TEAMS Senior Championships Hungary",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "세계선수권 2025",
+   "published": "2025-07-11",
+   "added": "2026-12-12",
+   "sec": 9
   },
   {
    "id": "R0FTx1IlmGc",
@@ -4606,6 +4951,21 @@
    "sec": 487
   },
   {
+   "id": "qvTfUn32PNM",
+   "common": true,
+   "type": "tech",
+   "title": "Standing Seoi nage(立背負い） 石原樹選手  解説者が”Standing Seoi nage”と連呼してたので使わせていただきました",
+   "channel": "柔道 練習、試合の動画",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2025-07-01",
+   "added": "2026-12-12",
+   "sec": 275
+  },
+  {
    "id": "imuvZ93YMNs",
    "type": "tech",
    "title": "柴田陽（Haru SHIBATA）90kg・原石 【ブリスベン 2032・次世代】 #judo #bjj #judolife #jiujitsu #mma",
@@ -4676,6 +5036,21 @@
    "published": "2025-06-27",
    "added": "2026-12-12",
    "sec": 36
+  },
+  {
+   "id": "xDYNRzs05Qg",
+   "common": true,
+   "type": "tech",
+   "title": "【🥷🏻力が要らない背負い投げのタイミング🫠解説‼️脱力系背負い💥】Timing of seoinage📜#shorts",
+   "channel": "TSUKITA channel",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2025-06-24",
+   "added": "2026-12-12",
+   "sec": 134
   },
   {
    "id": "WuxUspfZ5rI",
@@ -5056,6 +5431,22 @@
    "published": "2025-05-14",
    "added": "2026-12-12",
    "sec": 424
+  },
+  {
+   "id": "u3FLG7x5X-4",
+   "common": true,
+   "type": "tech",
+   "title": "【前後に投げる！】小外刈から肩車への連絡技を２種類、紹介します！",
+   "channel": "あつし柔道チャンネル　atsushi judo channel",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기",
+    "발뒤축후리기"
+   ],
+   "event": "",
+   "published": "2025-05-10",
+   "added": "2026-12-12",
+   "sec": 482
   },
   {
    "id": "GbSgP34ExaQ",
@@ -5449,6 +5840,20 @@
    "sec": 47
   },
   {
+   "id": "6gSCz5Fh3Tw",
+   "type": "match",
+   "title": "#유도 #챔피언 #김종훈 선수 따라하기 #judo",
+   "channel": "부산싸나이 우아범의 주유소",
+   "athletes": [
+    "김종훈"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2025-02-06",
+   "added": "2026-12-12",
+   "sec": 14
+  },
+  {
    "id": "WgeCFfoPYUo",
    "type": "match",
    "title": "김종훈실력",
@@ -5737,6 +6142,22 @@
    "published": "2025-01-04",
    "added": "2026-12-12",
    "sec": 388
+  },
+  {
+   "id": "4IDCmG0aKiA",
+   "common": true,
+   "type": "tech",
+   "title": "judo technic/sambo kata guruma/ 柔道乱取！ついに極まる！サンボの技術を活かした肩車でぶん投げ一本！（ほぼ背負投）#judo #sambo #judika",
+   "channel": "柔のたまり場【The Judo Hub】〜やわらのたまりば〜",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2025-01-03",
+   "added": "2026-12-12",
+   "sec": 31
   },
   {
    "id": "Y9SZZfp2x0Y",
@@ -6827,6 +7248,22 @@
    "sec": 412
   },
   {
+   "id": "72r9L2MzcLg",
+   "common": true,
+   "type": "tech",
+   "title": "佐久長聖柔道部の組み手練習【肩車（ケンカ四つ）】#judo #柔道 #shorts",
+   "channel": "ティアンドエイチSportsDVD",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2024-04-04",
+   "added": "2026-12-12",
+   "sec": 43
+  },
+  {
    "id": "gz0CnjKm3ZM",
    "common": true,
    "type": "tech",
@@ -7693,6 +8130,33 @@
    "sec": 994
   },
   {
+   "id": "C9ilXcZ0mfY",
+   "common": true,
+   "type": "tech",
+   "title": "初心者に解りやすい！中学生柔道指導 内村直也先生「背負投」講習会",
+   "channel": "keisabani",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2023-11-15",
+   "added": "2026-12-12",
+   "sec": 680
+  },
+  {
+   "id": "4CeYG2xBwDY",
+   "type": "match",
+   "title": "90kg Judo Match Gets Heated - Live Commentary - NY Judo",
+   "channel": "Shintaro Higashi",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2023-11-14",
+   "added": "2026-12-12",
+   "sec": 490
+  },
+  {
    "id": "DfeH9hdNubQ",
    "common": true,
    "type": "tech",
@@ -7942,6 +8406,21 @@
    "published": "2023-08-26",
    "added": "2026-12-12",
    "sec": 53
+  },
+  {
+   "id": "EAUS17VSWrc",
+   "common": true,
+   "type": "tech",
+   "title": "#shorts 【柔道🥋体落としの解説⭐️】🇯🇵Japanese judo tai-otoshi‼️",
+   "channel": "有馬道場【柔道、柔術、総合格闘技、グラップリング】",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2023-08-24",
+   "added": "2026-12-12",
+   "sec": 60
   },
   {
    "id": "WHjaqeGFnyg",
@@ -8802,6 +9281,20 @@
    "sec": 161
   },
   {
+   "id": "tZhzjBXR960",
+   "type": "match",
+   "title": "\"I am proud to be born of these mountains\" The Story of Lasha Bekauri, Olympic Champion",
+   "channel": "International Judo Federation",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2022-09-05",
+   "added": "2026-12-12",
+   "sec": 246
+  },
+  {
    "id": "o3c7XRyUqzw",
    "common": true,
    "type": "tech",
@@ -9009,6 +9502,20 @@
    "published": "2022-05-07",
    "added": "2026-12-12",
    "sec": 664
+  },
+  {
+   "id": "7Y59wYSgYek",
+   "type": "match",
+   "title": "2022選抜体重別　男子90kg級　一回戦　1R　村尾　三四郎S  MURAO   田嶋　剛希G  TAJIMA",
+   "channel": "全柔連TV",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2022-04-10",
+   "added": "2026-12-12",
+   "sec": 570
   },
   {
    "id": "KCvFTWaRvbM",
@@ -9491,6 +9998,18 @@
    "published": "2021-04-12",
    "added": "2026-12-12",
    "sec": 246
+  },
+  {
+   "id": "4QTvNwd0QQg",
+   "type": "match",
+   "title": "2016年IH 柔道 男子 90kg級 3回戦 深山将剛（東海大仰星）vs 長濱快飛（埼玉栄）",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2021-04-02",
+   "added": "2026-12-12",
+   "sec": 135
   },
   {
    "id": "TPhhsblwDsg",
@@ -10134,6 +10653,21 @@
    "sec": 78
   },
   {
+   "id": "D6KczFy2PcY",
+   "common": true,
+   "type": "tech",
+   "title": "野村道場オンライン特別編・自宅でできる1人打ちこみ Vol.2「背負投」上半身の使い方",
+   "channel": "野村道場 NOMURA DŌJŌ 【野村忠宏 / Tadahiro Nomura】",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2020-05-18",
+   "added": "2026-12-12",
+   "sec": 748
+  },
+  {
    "id": "4x6S3Q-Ktv8",
    "common": true,
    "type": "tech",
@@ -10519,6 +11053,20 @@
    "sec": 139
   },
   {
+   "id": "JcQOmLd_sUI",
+   "type": "match",
+   "title": "Jns 유도관 국가대표 시연및 강습회 (feat.안바울/곽동한/조구함)",
+   "channel": "항공과 다니는유도사범",
+   "athletes": [
+    "곽동한"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2019-11-29",
+   "added": "2026-12-12",
+   "sec": 141
+  },
+  {
    "id": "pnvW4ZjWc_8",
    "type": "match",
    "title": "Gwak Donghan. (Kor)",
@@ -10558,6 +11106,20 @@
    "published": "2019-11-08",
    "added": "2026-12-12",
    "sec": 359
+  },
+  {
+   "id": "c1Whnagx1QM",
+   "type": "match",
+   "title": "講道館杯 2019  90kg 2回戦 村尾 vs 菊地 柔道 Judo",
+   "channel": "World Judo",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "고도칸컵 2019",
+   "published": "2019-11-06",
+   "added": "2026-12-12",
+   "sec": 108
   },
   {
    "id": "rdGQIIKDFFk",
@@ -10743,6 +11305,18 @@
    "sec": 378
   },
   {
+   "id": "iqNXDhhQBPw",
+   "type": "match",
+   "title": "2018IH  柔道男子 90kg級 3回戦 遠藤 山形工（山形県） 対 安藤 国士舘（東京都）",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2019-07-10",
+   "added": "2026-12-12",
+   "sec": 356
+  },
+  {
    "id": "CyI8cKEYBKk",
    "type": "match",
    "title": "2018IH 男子柔道個人 90kg級 準々決勝 村尾 桐蔭学園（神奈川県） 対 三浦 長崎日大（長崎県）",
@@ -10894,6 +11468,18 @@
    "event": "",
    "published": "2019-06-20",
    "sec": 121
+  },
+  {
+   "id": "y0QSMXNeRrc",
+   "type": "match",
+   "title": "[남자부 -90kg] 김한수 VS 간바타르 | 결승 | 제12회 동아시아 유도선수권대회 (19.06.01)",
+   "channel": "KBS N SPORTS",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2019-06-01",
+   "added": "2026-12-12",
+   "sec": 153
   },
   {
    "id": "Tq-gkJ_uM6A",
@@ -11154,6 +11740,18 @@
    "published": "2018-08-16",
    "added": "2026-12-12",
    "sec": 155
+  },
+  {
+   "id": "NjqpQh0GnUw",
+   "type": "match",
+   "title": "[실업유도] 이규원 용인시청 vs 이용만 경찰체육단  -90kg 16강",
+   "channel": "주바코",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2018-08-15",
+   "added": "2026-12-12",
+   "sec": 198
   },
   {
    "id": "Lls8BjCatEg",
@@ -11428,6 +12026,18 @@
    "sec": 295
   },
   {
+   "id": "Ka_vNcbPJ7s",
+   "type": "match",
+   "title": "【男子90kg級 名場面集】柔道グランドスラム東京2017｜柔道チャンネル",
+   "channel": "【柔道チャンネル】柔道大会動画・柔道技動画",
+   "athletes": [],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2017",
+   "published": "2017-12-03",
+   "added": "2026-12-12",
+   "sec": 108
+  },
+  {
    "id": "La1tmFheM2c",
    "type": "match",
    "title": "柔道グランドスラム東京 男子90kg級 3位決定戦 向 翔一郎vsクラメトル",
@@ -11525,6 +12135,30 @@
    "published": "2017-10-02",
    "added": "2026-12-12",
    "sec": 333
+  },
+  {
+   "id": "mMf5sjwZ00E",
+   "type": "match",
+   "title": "全日本学生柔道体重別選手権大会 90kg級 3回戦",
+   "channel": "吉田光博",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2017-10-01",
+   "added": "2026-12-12",
+   "sec": 368
+  },
+  {
+   "id": "mfVs2mGd7wI",
+   "type": "match",
+   "title": "全日本学生柔道体重別選手権大会 90kg級 2回戦",
+   "channel": "吉田光博",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2017-10-01",
+   "added": "2026-12-12",
+   "sec": 300
   },
   {
    "id": "03-xp1-mrlk",
@@ -12003,6 +12637,20 @@
    "sec": 303
   },
   {
+   "id": "cN1OvEbRHN0",
+   "type": "match",
+   "title": "GWAK DONG-HAN vs KIRILL DENISOV - JUDO WORLD CHAMPIONSHIPS - 90KG",
+   "channel": "BBB SPORTS",
+   "athletes": [
+    "곽동한"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2015-08-28",
+   "added": "2026-12-12",
+   "sec": 445
+  },
+  {
    "id": "l7S142wAXfM",
    "type": "match",
    "title": "【男子90kg級決勝】平成27年度全国高校総体（インターハイ）｜柔道チャンネル",
@@ -12111,6 +12759,20 @@
    "sec": 405
   },
   {
+   "id": "YUMc9evsxxs",
+   "type": "match",
+   "title": "FIGHT ILIAS ILIADIS !",
+   "channel": "BEN",
+   "athletes": [
+    "일리아디스"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2014-10-08",
+   "added": "2026-12-12",
+   "sec": 28
+  },
+  {
    "id": "OIl5-9Jq3ek",
    "common": true,
    "type": "tech",
@@ -12140,6 +12802,18 @@
    "published": "2013-11-14",
    "added": "2026-12-12",
    "sec": 213
+  },
+  {
+   "id": "nEUZD7XULdM",
+   "type": "match",
+   "title": "【男子90kg級】柔道グランドスラム東京2009｜柔道チャンネル",
+   "channel": "【柔道チャンネル】柔道大会動画・柔道技動画",
+   "athletes": [],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2009",
+   "published": "2013-09-26",
+   "added": "2026-12-12",
+   "sec": 81
   },
   {
    "id": "uPrjvvfpFl4",
@@ -12656,7 +13330,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-12T12:41:23.613Z",
+ "checkedAt": "2026-12-12T13:03:58.249Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -12794,5 +13468,6 @@
    "ja": "形",
    "also": "投の形 固の形 かた kata 가타"
   }
- }
+ },
+ "nextTechnique": 6
 }
