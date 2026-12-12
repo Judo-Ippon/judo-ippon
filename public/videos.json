@@ -2205,7 +2205,13 @@
   "AgHUCgC84qc",
   "nfN2T40qo3c",
   "MelB2KPV7M4",
-  "yOSGwrPpdyE"
+  "yOSGwrPpdyE",
+  "ZWjxIQuZ-sA",
+  "k_YEPd-2yvI",
+  "qj1F991LUTk",
+  "4nFnXxHhyIM",
+  "f2Pnup7eAG8",
+  "QU2EjzVwb2Q"
  ],
  "videos": [
   {
@@ -4149,6 +4155,20 @@
    "published": "2026-10-22",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "mYkYpbO6nog",
+   "type": "match",
+   "title": "🥇 Lasha Bekauri vs Aleksa Mitrovic Insane Ippon! 🇬🇪🇫🇷⚡ #judolife #ippon",
+   "channel": "Judo Nation",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-21",
+   "added": "2026-12-13",
+   "sec": 9
   },
   {
    "id": "R4dtkOppdic",
@@ -25002,6 +25022,21 @@
    "sec": 198
   },
   {
+   "id": "MeKIfv6Inn0",
+   "common": true,
+   "type": "tech",
+   "title": "Tai Otoshi Judo Technique by Bobby Rich",
+   "channel": "JudoFanatics",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2024-09-24",
+   "added": "2026-12-13",
+   "sec": 183
+  },
+  {
    "id": "L8e_zSyBpRk",
    "common": true,
    "type": "tech",
@@ -36598,6 +36633,21 @@
    "sec": 53
   },
   {
+   "id": "oJrtgWgTbSo",
+   "common": true,
+   "type": "tech",
+   "title": "Learn the Japanese secrets of a successful  TAI OTOSHI",
+   "channel": "FLUID JUDO JAPAN",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2022-12-08",
+   "added": "2026-12-13",
+   "sec": 270
+  },
+  {
    "id": "9MYpDGZJ11M",
    "common": true,
    "type": "tech",
@@ -37070,6 +37120,20 @@
    "published": "2022-10-12",
    "added": "2026-12-12",
    "sec": 205
+  },
+  {
+   "id": "nprxNZxlBvY",
+   "type": "match",
+   "title": "Lasha Bekauri vs Kosuke Mashiyama | Round 2 -90 World Judo Championships Tashkent 2022",
+   "channel": "Judoflix",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "타슈켄트 세계선수권 2022",
+   "published": "2022-10-10",
+   "added": "2026-12-13",
+   "sec": 201
   },
   {
    "id": "ku8pF6V7_rY",
@@ -45534,6 +45598,21 @@
    "sec": 66
   },
   {
+   "id": "iJiUWmcP6eg",
+   "common": true,
+   "type": "tech",
+   "title": "Tai-Otoshi Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2021-04-25",
+   "added": "2026-12-13",
+   "sec": 440
+  },
+  {
    "id": "qpYIDdM1T0k",
    "common": true,
    "type": "tech",
@@ -47941,6 +48020,21 @@
    "published": "2020-11-04",
    "added": "2026-12-12",
    "sec": 651
+  },
+  {
+   "id": "4n1R7x9-JQk",
+   "common": true,
+   "type": "tech",
+   "title": "Easy Judo technique- How and when to use “Tai-otoshi”",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2020-11-03",
+   "added": "2026-12-13",
+   "sec": 436
   },
   {
    "id": "LlrfyFwToXg",
@@ -59197,6 +59291,18 @@
    "sec": 69
   },
   {
+   "id": "O6_nYnLDi5c",
+   "type": "match",
+   "title": "2017 고양시 유도대회 -90kg 종인이 경기",
+   "channel": "재키찬",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2017-10-29",
+   "added": "2026-12-13",
+   "sec": 251
+  },
+  {
    "id": "tuRRvQ9Zxh0",
    "common": true,
    "type": "tech",
@@ -60254,6 +60360,21 @@
    "published": "2015-02-07",
    "added": "2026-12-12",
    "sec": 740
+  },
+  {
+   "id": "3skHR31VCMo",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Tai Otoshi",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2015-01-12",
+   "added": "2026-12-13",
+   "sec": 490
   },
   {
    "id": "ivz28GEBB8k",
@@ -61499,7 +61620,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-12T16:20:20.505Z",
+ "checkedAt": "2026-12-12T22:25:07.135Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
