@@ -177,8 +177,7 @@ function card(v) {
 
 /* ---------- 첫 화면: 오늘 익힐 기술 ---------- */
 const PER_PAGE = 4;
-const MAT_TILES = 16; // 매트 무늬 한 판이 8장이라 두 판
-const MAT_PATTERN = ['wide', 'tall', 'tall', 'wide', 'tall', 'tall', 'wide', 'wide'];
+const MAT_TILES = 10; // 넓은 화면에서 처음에 보여 줄 기술 수
 const svg = (markup) => {
   const t = document.createElement('template');
   t.innerHTML = markup;
@@ -226,13 +225,6 @@ function videoItem(v, lead) {
   box.append(a, seen);
   return box;
 }
-// 좁은 칸에서 기술 이름이 어색하게 잘리지 않도록 줄이 바뀔 자리를 정해 준다
-function tileName(t) {
-  const b = el('b');
-  const [, head, tail] = t.match(/^(.{2,}?)(업어치기|메치기|던지기|후리기|허리채기|받치기|돌리기|떨어뜨리기|발차기|뒤치기|걸기)$/) ?? [];
-  if (head) b.append(head, el('wbr'), tail); else b.textContent = t;
-  return b;
-}
 function renderHome() {
   const count = new Map();
   for (const v of videos) if (v.type === 'tech') for (const t of v.tech) count.set(t, (count.get(t) || 0) + 1);
@@ -251,21 +243,23 @@ function renderHome() {
   $('lessonsAll').textContent = `강의 ${lessons.length}개 모두 보기`;
 
   if (names.indexOf(state.today) >= MAT_TILES) state.wholeMat = true;
-  const shown = state.wholeMat ? names : names.slice(0, MAT_TILES);
-  const even = shown.length - (shown.length % MAT_PATTERN.length); // 무늬가 딱 떨어지는 곳까지
-  $('matSide').classList.toggle('open', state.wholeMat);
-  $('mat').replaceChildren(...shown.map((t, i) => {
-    const b = el('button', i < even ? MAT_PATTERN[i % MAT_PATTERN.length] : 'wide');
+  const mat = $('mat');
+  mat.classList.toggle('open', state.wholeMat);
+  // 숨긴 기술도 그려 둔다. 휴대폰에서는 옆으로 밀어 모두 볼 수 있다.
+  mat.replaceChildren(...names.map((t, i) => {
+    const b = el('button', i < MAT_TILES ? '' : 'extra', t);
     b.dataset.tech = t;
     b.setAttribute('aria-pressed', t === state.today);
     b.setAttribute('aria-label', `${t}, 강의 ${count.get(t)}개`);
-    const label = el('span');
     const ja = el('span', 'ja', techniques[t]?.ja);
     ja.lang = 'ja';
-    label.append(tileName(t), ja);
-    b.append(label, el('small', '', count.get(t)));
+    b.append(ja);
     return b;
   }));
+  if (mat.scrollWidth > mat.clientWidth) {
+    const picked = mat.children[names.indexOf(state.today)];
+    mat.scrollLeft += picked.getBoundingClientRect().left - mat.getBoundingClientRect().left - 16;
+  }
   $('matMore').hidden = names.length <= MAT_TILES;
   $('matMore').textContent = state.wholeMat ? '접기' : `기술 ${names.length - MAT_TILES}개 더 보기`;
   $('matMore').setAttribute('aria-expanded', state.wholeMat);
@@ -283,8 +277,7 @@ $('mat').onclick = (e) => {
   store.set('today', tech);
   renderHome();
   [...$('mat').children].find((b) => b.dataset.tech === tech).focus({ preventScroll: true });
-  // 휴대폰에서는 매트가 강의 아래에 있으므로, 바뀐 강의가 보이도록 올려 준다
-  if ($('todayTitle').getBoundingClientRect().top < 0) $('todayTitle').scrollIntoView();
+  // 목록을 길게 펼친 채 골라도 강의는 옆에 붙어 따라온다(app.css의 #show)
 };
 $('matMore').onclick = () => {
   state.wholeMat = !state.wholeMat;
@@ -295,11 +288,10 @@ $('matMore').onclick = () => {
   }
   renderHome();
 };
-$('toMat').onclick = () => $('matSide').scrollIntoView();
 $('lessonsNext').onclick = () => {
   state.page += 1;
   renderHome();
-  $('todayTitle').scrollIntoView();
+  $('matSide').scrollIntoView();
 };
 $('lessonsAll').onclick = () => {
   Object.assign(state, { tab: 'tech', tech: state.today, scope: 'all', athlete: '', q: '' });

@@ -3,9 +3,9 @@ import { deflateSync, crc32 } from 'node:zlib';
 import { writeFileSync } from 'node:fs';
 import path from 'node:path';
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-const INK = hex('#11151c'), GI = hex('#f3f0e8'), SEAM = hex('#c9c4b6'), MAT = hex('#f4c531'), BLUE = hex('#3c78dc');
+const INK = hex('#000000'), GI = hex('#ffffff'), SEAM = hex('#b5b5b5'), MAT = hex('#ffffff'), BLUE = hex('#000000');
 function color(x, y) { // 0~1 좌표
-  if (y > .64 && y < .80) return x > .60 && x < .70 ? MAT : INK;         // 띠와 노란 표시
+  if (y > .64 && y < .80) return x > .60 && x < .70 ? MAT : INK;         // 띠와 흰 표시
   const right = x - (.5 + (.56 - y) * .62), left = (.5 - (.56 - y) * .62) - x; // 깃의 바깥쪽이면 양수
   if (y < .56 && right < -.0 && left < -.0) return BLUE;                  // 깃 안쪽
   const d = y < .56 ? Math.max(right, left) : (x - .5) + (y - .56) * .62;

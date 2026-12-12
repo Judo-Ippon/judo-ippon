@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="theme-color" content="#08090a">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="뉴비를 위한 영상자료실 - 유도 기술 강의와 -90kg급 시합 영상">
   <title>judo ippon</title>
   <link rel="manifest" href="manifest.webmanifest">
@@ -81,33 +81,28 @@
 
       <div id="home" hidden>
         <div class="today">
-          <section aria-labelledby="todayTitle">
-            <h1 id="todayTitle" aria-live="polite"></h1>
-            <button id="toMat" class="pill">다른 기술 고르기</button>
+          <h1 id="todayTitle" class="hush" aria-live="polite"></h1>
+          <div id="matSide">
+            <div id="mat" role="group" aria-label="익힐 기술 고르기"></div>
+            <button id="matMore" class="pill"></button>
+          </div>
+          <section id="show" aria-labelledby="todayTitle">
             <div id="lead"></div>
-            <ul id="lessons" aria-label="강의 더 보기"></ul>
+            <ul id="lessons" class="cards" aria-label="강의 더 보기"></ul>
             <div class="more">
+              <button id="lessonsAll" class="pill primary"></button>
               <button id="lessonsNext" class="pill">다른 강의 보기</button>
-              <button id="lessonsAll" class="pill"></button>
             </div>
           </section>
-          <section id="matSide" class="matSide" aria-labelledby="matTitle">
-            <h2 id="matTitle">익힐 기술 고르기</h2>
-            <p class="hint">숫자는 모아 둔 강의 수입니다.</p>
-            <div id="mat" role="group" aria-labelledby="matTitle"></div>
-            <button id="matMore" class="pill"></button>
-          </section>
         </div>
-        <div class="today">
-          <section aria-labelledby="newMatches">
-            <h2 id="newMatches">새로 올라온 시합</h2>
-            <ul id="matches"></ul>
-          </section>
-          <section id="kataBox" aria-labelledby="kataTitle">
-            <h2 id="kataTitle">초단 준비에 볼 본 <span class="ja" lang="ja">形</span></h2>
-            <ul id="kata"></ul>
-          </section>
-        </div>
+        <section class="band" aria-labelledby="newMatches">
+          <h2 id="newMatches">새로 올라온 시합</h2>
+          <ul id="matches" class="cards"></ul>
+        </section>
+        <section id="kataBox" class="band" aria-labelledby="kataTitle">
+          <h2 id="kataTitle">초단 준비에 볼 본 <span class="ja" lang="ja">形</span></h2>
+          <ul id="kata" class="cards"></ul>
+        </section>
       </div>
 
       <section id="listing" aria-label="영상 목록" hidden>
