@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -35798,6 +35798,21 @@
    "sec": 51
   },
   {
+   "id": "rirkuEyZc8s",
+   "common": true,
+   "type": "tech",
+   "title": "コレは絶対見るべき‼️【情熱内股🔥第2話～ナゾの仙人編～】情熱の塊から生まれたスゴ技テクニック‼️☝️渡邊監督が解説する内股の基盤がコレだ💥@TAISEIJUDO",
+   "channel": "大成チャンネルNAOTO ARIMA",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2023-02-01",
+   "added": "2026-12-13",
+   "sec": 917
+  },
+  {
    "id": "nqTwyuFpfsk",
    "common": true,
    "type": "tech",
@@ -58939,6 +58954,18 @@
    "sec": 47
   },
   {
+   "id": "dG_rEC_BvNY",
+   "type": "match",
+   "title": "柔道グランドスラム東京 男子90kg級 準々決勝 向 翔一郎vsベットーニ",
+   "channel": "テレ東公式 TV TOKYO",
+   "athletes": [],
+   "tech": [],
+   "event": "도쿄 그랜드슬램",
+   "published": "2017-12-03",
+   "added": "2026-12-13",
+   "sec": 345
+  },
+  {
    "id": "0BuqVnafVSg",
    "common": true,
    "type": "tech",
@@ -61472,7 +61499,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-12T13:09:53.372Z",
+ "checkedAt": "2026-12-12T16:20:20.505Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
