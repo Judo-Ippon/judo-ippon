@@ -142,6 +142,7 @@ input::placeholder, textarea::placeholder { color: var(--fg-3); opacity: 1; }
 .chips button[aria-pressed="true"] { background: var(--mat); color: var(--canvas); box-shadow: none; font-weight: 590; }
 .chips button[aria-pressed="true"] .ja { color: var(--canvas); }
 #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(264px, 1fr)); gap: 36px 20px; padding-top: 20px; }
+#gridEnd { margin-top: 28px; }
 .card { position: relative; }
 .card > a { display: block; }
 .thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: var(--canvas-2); }

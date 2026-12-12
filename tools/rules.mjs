@@ -23,7 +23,7 @@ export const ATHLETES = [
 const WEIGHT_90 = /(?<![\d.,+])-?\s?90\s?(?:kg|㎏|㌔|キロ|킬로)(?!\s?超)/i;
 const ANY_WEIGHT = /(?<!\d)[-+]\s?\d{2,3}(?:\.\d)?\s?(?:kg|㎏)|(?<!\d)(?:48|52|57|60|63|66|70|73|78|81|90|100)\s?(?:kg|㎏|キロ|킬로)/i;
 const TECH = /technique|techniek|tutorial|how to|explain|masterclass|lesson|drill|breakdown|analysis|uchi\s?-?mata with|技術|解説|分析|得意技|教室|기술|강의|설명|배우기|레슨|分解/i;
-const OFF_TOPIC = /interview|podcast|reaction|インタビュー|인터뷰|국뽕|bjj only|what'?s in my bag|workout|topuria|사주|점집|얼짱|피트라인|독일피엠|복근|식스팩|웨이트|복서|톡톡|外国の反応|海外の反応|\+\s?90\s?kg/i;
+const OFF_TOPIC = /영상통화|interview|podcast|reaction|インタビュー|인터뷰|국뽕|bjj only|what'?s in my bag|workout|topuria|사주|점집|얼짱|피트라인|독일피엠|복근|식스팩|웨이트|복서|톡톡|外国の反応|海外の反応|\+\s?90\s?kg/i;
 // 기술 이름이 있어도 이런 말이 함께 있으면 시합 장면이다.
 const CONTEST = /\bvs\b|対|final|決勝|결승|優勝|우승|一本|한판|절반|ippon|highlight|compilation|grand|GS|olympic|championship|선수권|올림픽|아시안|그랜드슬램|대회|컵|메달|예선|勝利|リベンジ|[0-9]강/i;
 
@@ -76,12 +76,50 @@ const TECHNIQUES = [
   ['꺾기', '関節技', '', 'かんせつわざ', 'kansetsu-waza', '간세쓰와자', /arm\s?bar|juji|関節技|十字固|꺾기/i],
   ['본', '形', '投の形 固の形', 'かた', 'kata', '가타', /[\s-]no[\s-]kata|投の形|固の形|(?:메치기|굳히기)\s?본/i],
 ];
-export const techniquesIn = (title) => TECHNIQUES.filter((t) => t.at(-1).test(title)).map(([ko]) => ko);
+// 영어 이름: [앱 검색에 걸릴 이름, 제목에서 찾는 규칙, 유튜브 검색어(없으면 로마자 이름)]
+const ENGLISH = {
+  업어치기: ['shoulder throw', /(?<!arm(?:ed)? )shoulder throw/i],
+  한팔업어치기: ['one arm shoulder throw', /one[\s-]?arm(?:ed)? shoulder throw/i],
+  어깨로메치기: ['shoulder wheel, fireman carry', /shoulder wheel|fireman'?s? carry/i],
+  빗당겨치기: ['body drop', /body drop/i],
+  다리들어메치기: ['scoop throw', /scoop(?:ing)? throw/i],
+  허벅다리걸기: ['inner thigh throw', /inner thigh (?:throw|reap)/i],
+  밭다리후리기: ['major outer reap', /(?:major|large|big) outer reap/i],
+  밭다리걸기: ['major outer drop', /(?:major|large|big) outer drop/i],
+  안다리후리기: ['major inner reap', /(?:major|large|big) inner reap/i],
+  안뒤축후리기: ['minor inner reap', /(?:minor|small) inner reap/i],
+  발뒤축후리기: ['minor outer reap', /(?:minor|small) outer reap/i],
+  발뒤축걸기: ['minor outer hook', /(?:minor|small) outer hook/i],
+  모두걸기: ['sliding foot sweep', /(?:sliding|side) foot sweep/i],
+  나오는발차기: ['foot sweep', /(?<!(?:sliding|side|pull(?:ing)?) )foot\s?sweep/i, 'judo foot sweep tutorial'],
+  발목받치기: ['propping ankle throw', /propping/i],
+  무릎받치기: ['lifting pulling foot sweep', /lift(?:ing)?[\s-]pull(?:ing)? foot sweep/i],
+  무릎대돌리기: ['knee wheel', /knee wheel/i],
+  허리후리기: ['sweeping hip throw', /sweeping hip|hip sweep/i],
+  허리튀기: ['spring hip throw', /spring(?:ing)? hip/i],
+  허리껴치기: ['hip throw', /(?<!(?:sweeping|spring|springing|lifting|pulling|changing|rear|back) )hip throw/i],
+  허리채기: ['lifting pulling hip throw', /lift(?:ing)?[\s-](?:and )?pull(?:ing)? hip/i],
+  소매들어허리채기: ['sleeve lifting hip throw', /sleeve lift/i],
+  허리옮겨치기: ['changing hip throw', /changing hip|hip shift/i],
+  뒤허리안아메치기: ['rear hip throw', /(?:rear|back) hip throw/i],
+  배대뒤치기: ['circle throw, stomach throw', /(?:circle|stomach) throw/i],
+  안오금띄기: ['corner throw', /corner (?:throw|reversal)/i],
+  누우면서던지기: ['rear throw', /rear throw/i],
+  오금대떨어뜨리기: ['valley drop', /valley drop/i],
+  잡기: ['grip fighting', /grip/i, 'judo grip fighting tutorial'],
+  굳히기: ['groundwork, turnover', /ground\s?work|mat work|turnovers?\b/i, 'judo newaza turnover tutorial'],
+  누르기: ['pin, hold down', /\bpins?\b|\bpinning\b|hold[\s-]?downs?\b/i, 'judo pin osaekomi tutorial'],
+  조르기: ['choke, strangle', /\bchok(?:e|es|ing)\b|strangl/i, 'judo choke shime-waza tutorial'],
+  꺾기: ['armbar, arm lock', /arm\s?lock/i, 'judo armbar juji gatame tutorial'],
+  본: ['forms', /(?!)/, 'judo nage no kata explained'],
+};
+export const techniquesIn = (title) => TECHNIQUES.filter((t) => t.at(-1).test(title) || ENGLISH[t[0]][1].test(title)).map(([ko]) => ko);
 // 앱에서 쓰는 이름표: { 업어치기: { ja: '背負投', also: '검색에 걸릴 다른 이름들' } }
-export const techniqueNames = Object.fromEntries(TECHNIQUES.map(([ko, ja, ...rest]) => [ko, { ja, also: rest.slice(0, -1).filter(Boolean).join(' ') }]));
-// 일본어 기술명으로 찾는 검색어
+export const techniqueNames = Object.fromEntries(TECHNIQUES.map(([ko, ja, ...rest]) => [ko, { ja, also: [...rest.slice(0, -1), ENGLISH[ko][0]].filter(Boolean).join(' ') }]));
+// 기술명으로 찾는 검색어. 일본어와 영어를 번갈아 둔다.
+export const ENGLISH_SEARCHES = TECHNIQUES.map((t) => ENGLISH[t[0]][2] ?? `judo ${t[4].replaceAll('-', ' ')} tutorial`);
 export const TECHNIQUE_SEARCHES = [
-  ...TECHNIQUES.map(([ko, ja]) => (ko === '본' ? '柔道 投の形 解説' : `柔道 ${ja} 解説`)),
+  ...TECHNIQUES.flatMap(([ko, ja], i) => [ko === '본' ? '柔道 投の形 解説' : `柔道 ${ja} 解説`, ENGLISH_SEARCHES[i]]),
   '柔道 90kg級 背負投', '柔道 90kg級 内股', '柔道 90kg級 大外刈',
 ];
 
@@ -116,7 +154,7 @@ export const LESSON_CHANNELS = {
   'Shintaro Higashi': 'UC70qwffU7qQvTVm26wziD8A', 'Travis Stevens': 'UC98L1AqW263q3ctkpU6CPKw', 'Efficient Judo': 'UC1CsWk5MTssfFt6rb7CXKKA',
   'Shintaro Nakano': 'UCJUEqkjxNgwJEefNpaMrwag', 'KENJUDO': 'UCMoJ0AislQLTaA7jbBB_Ufw', 'American Judo': 'UCOOOW4-CIEIN7Vscoxz2Pmw',
 };
-const NOT_LESSON = /\bvs\b|決勝|결승|優勝|우승|準決|大会|選手権|대회|선수권|한판승|highlight|하이라이트|DVD|vlog|브이로그|広告|bjj|jiu|mma|주짓수|podcast|live\b/i;
+const NOT_LESSON = /\bvs\b|決勝|결승|優勝|우승|準決|大会|選手権|대회|선수권|한판승|highlight|하이라이트|DVD|vlog|브이로그|広告|bjj|jiu|mma|주짓수|podcast|live\b|\bno[\s-]?gi\b|노기|유짓수|체험|오픈매트|보조운동|trailer|sneak peek|審判規定|ルール(?:解説|改正|②)|申し合わせ/i;
 
 // 강의 채널의 영상: 제목에 기술 이름이 있는 것만. -90kg급 선수가 가르치면 공통이 아니라 선수 영상으로 넣는다.
 export function classifyLesson(title) {
@@ -126,7 +164,7 @@ export function classifyLesson(title) {
 }
 
 // 검색으로 찾은 영상은 채널을 모르므로 더 엄격하게 본다: 해시태그를 뺀 제목에 기술 이름과 강의라는 말이 모두 있어야 한다.
-const LESSON_CUE = /コツ|やり方|[掛か]け方|入り方|投げ方|極め方|取り方|逃げ方|返し方|使い方|基本|基礎|ポイント|講座|講習|セミナー|指導|教え|習得|上達|攻略|打ち?込み|練習|連絡技|バリエーション|初心者|하는\s?법|방법|꿀팁|비법|배우|요령|원리|tips|secret|fundamental|basics|variation|step by step/i;
+const LESSON_CUE = /コツ|やり方|[掛か]け方|入り方|投げ方|極め方|取り方|逃げ方|返し方|使い方|基本|基礎|ポイント|講座|講習|セミナー|指導|教え|習得|上達|攻略|打ち?込み|練習|連絡技|バリエーション|初心者|하는\s?법|방법|꿀팁|비법|배우|요령|원리|tips|secret|fundamental|basics|variation|step by step|mistakes?|set[\s-]?ups?|entr(?:y|ies)\b|combinations?|combos?\b|counters?\b|guide|learn|improve|fix your|details?\b/i;
 const NOT_JUDO_LESSON = /aikido|柔術|グラップリング|ノーギ|格闘技|プロレス|レスリング|相撲|合気道|空手|アニメ|ゲーム|筋トレ|ストレッチ|グランドスラム|インターハイ|名場面|一本集|一本勝ち|オリンピック|五輪|反則|誤審|no[\s-]?gi|wrestling|ufc|grappling/i;
 export function classifySearchLesson(title) {
   const plain = title.replace(/[#＃][^\s#＃]+/g, ' ');

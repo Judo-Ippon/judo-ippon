@@ -1,11 +1,13 @@
 // 새 -90kg 영상을 찾아 public/videos.json에 더한다.
 //   node tools/collect.mjs              평소 수집(GitHub이 6시간마다 실행)
-//   node tools/collect.mjs --techniques  일본어 기술명 검색을 한 번에 모두 실행(검색 한도를 30회 이상 쓴다)
+//   node tools/collect.mjs --techniques  기술명 검색을 한 번에 모두 실행(하루 검색 한도 100회 중 71회를 쓴다)
+//   node tools/collect.mjs --english     영어 기술명 검색만 모두 실행(34회)
+//   node tools/collect.mjs --all-uploads 채널들의 예전 영상까지 훑는다(검색 한도를 쓰지 않는다). 다른 옵션과 함께 쓸 수 있다
 // 1) 유도 채널의 공개 피드(채널별 최근 15개)는 API 키 없이 읽는다.
 // 2) youtube-key.txt 파일(또는 환경 변수 YOUTUBE_API_KEY)에 키가 있으면 유튜브 전체 검색도 한다.
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { classify, classifyLesson, classifySearchLesson, LESSON_CHANNELS, TECHNIQUE_SEARCHES, techniqueNames, techniquesIn, eventIn } from './rules.mjs';
+import { classify, classifyLesson, classifySearchLesson, LESSON_CHANNELS, TECHNIQUE_SEARCHES, ENGLISH_SEARCHES, techniqueNames, techniquesIn, eventIn } from './rules.mjs';
 
 const FILE = path.join(import.meta.dirname, '..', 'public', 'videos.json');
 const KEY_FILE = path.join(import.meta.dirname, '..', 'youtube-key.txt'); // public 밖이라 웹에 공개되지 않는다
@@ -43,6 +45,23 @@ async function fromFeed(name, id) {
   }));
 }
 
+// 채널의 올린 영상 목록(최근 것부터 최대 2,000개)
+async function fromUploads(name, id, key) {
+  const list = [];
+  let pageToken = '';
+  for (let page = 0; page < 40; page++) {
+    const url = new URL('https://www.googleapis.com/youtube/v3/playlistItems');
+    url.search = new URLSearchParams({ part: 'snippet,contentDetails', playlistId: `UU${id.slice(2)}`, maxResults: '50', pageToken });
+    const res = await fetch(url, { headers: { 'X-Goog-Api-Key': key } });
+    if (!res.ok) throw new Error(`${name} 예전 영상: ${res.status}`);
+    const body = await res.json();
+    for (const i of body.items) if (i.contentDetails.videoPublishedAt) list.push({ id: i.contentDetails.videoId, title: i.snippet.title, channel: name, published: i.contentDetails.videoPublishedAt.slice(0, 10) });
+    pageToken = body.nextPageToken;
+    if (!pageToken) break;
+  }
+  return list;
+}
+
 async function fromSearch(q, key) {
   const url = new URL('https://www.googleapis.com/youtube/v3/search');
   url.search = new URLSearchParams({ part: 'snippet', type: 'video', videoEmbeddable: 'true', maxResults: '50', q });
@@ -57,7 +76,7 @@ async function fromSearch(q, key) {
       id: i.id.videoId, title: decode(i.snippet.title), channel: i.snippet.channelTitle,
       published: i.snippet.publishedAt.slice(0, 10), about: i.snippet.description,
     }))
-    .filter((v) => /judo|柔道|유도/i.test(`${v.title} ${v.channel} ${v.about}`));
+    .filter((v) => /judo|柔道|유도/i.test(`${v.title} ${v.channel} ${v.about}`) && !/bjj|jiu|柔術|grappl|\bmma\b/i.test(v.channel));
 }
 
 // true: 재생 가능, false: 삭제·비공개·외부 재생 금지, null: 확인 못 함
@@ -96,18 +115,28 @@ for (const [name, id] of Object.entries(LESSON_CHANNELS)) jobs.push(fromFeed(nam
 const key = process.env.YOUTUBE_API_KEY || (await readFile(KEY_FILE, 'utf8').catch(() => '')).replace(/^\uFEFF/, '').trim();
 // 무료 한도가 하루 검색 100회라서, 기술명 검색은 한 번에 6개씩 돌아가며 한다(하루 4번 × 17회 = 68회).
 const PER_RUN = 6;
-const allTechniques = process.argv.includes('--techniques');
+const english = process.argv.includes('--english');
+const allTechniques = english || process.argv.includes('--techniques');
 const turn = data.nextTechnique ?? 0;
-const techniqueSearches = allTechniques ? TECHNIQUE_SEARCHES
+const techniqueSearches = english ? ENGLISH_SEARCHES : allTechniques ? TECHNIQUE_SEARCHES
   : Array.from({ length: PER_RUN }, (_, i) => TECHNIQUE_SEARCHES[(turn + i) % TECHNIQUE_SEARCHES.length]);
+let searched = 0;
 if (key) {
+  if (process.argv.includes('--all-uploads')) {
+    for (const [name, id] of Object.entries(CHANNELS)) jobs.push(fromUploads(name, id, key));
+    for (const [name, id] of Object.entries(LESSON_CHANNELS)) jobs.push(fromUploads(name, id, key).then((list) => list.map((v) => ({ ...v, lesson: true }))));
+  }
   if (!allTechniques) {
     jobs.push(...SEARCHES.map((q) => fromSearch(q, key)));
-    data.nextTechnique = (turn + PER_RUN) % TECHNIQUE_SEARCHES.length;
   }
-  jobs.push(...techniqueSearches.map((q) => fromSearch(q, key).then((list) => list.map((v) => ({ ...v, searched: true })))));
+  jobs.push(...techniqueSearches.map((q) => fromSearch(q, key).then((list) => {
+    searched += 1;
+    return list.map((v) => ({ ...v, searched: true }));
+  })));
 }
 const results = await Promise.allSettled(jobs);
+// 하루 검색 한도에 걸려 못 한 검색은 다음 차례에 다시 한다
+if (!allTechniques && searched === PER_RUN) data.nextTechnique = (turn + PER_RUN) % TECHNIQUE_SEARCHES.length;
 for (const r of results) if (r.status === 'rejected') console.warn('건너뜀 -', r.reason.message);
 if (results.every((r) => r.status === 'rejected')) {
   console.error('아무 곳에서도 읽지 못해 목록을 그대로 둡니다.');
@@ -128,10 +157,14 @@ else {
 const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' }).format(new Date());
 const known = new Set([...data.videos.map((v) => v.id), ...(data.excluded ?? [])]);
 const added = [];
+// 같은 채널이 같은 제목으로 다시 올린 강의는 하나만 둔다
+const sameTitle = (v) => `${v.channel}|${v.title.trim()}`;
+const titles = new Set(data.videos.map(sameTitle));
 for (const v of results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []))) {
   if (known.has(v.id)) continue;
   const kind = classify(v.title, v.published) ?? (v.lesson ? classifyLesson(v.title) : v.searched ? classifySearchLesson(v.title) : null);
-  if (!kind) continue;
+  if (!kind || (kind.common && titles.has(sameTitle(v)))) continue;
+  titles.add(sameTitle(v));
   known.add(v.id);
   if (!key && !(await playable(v.id))) continue;
   added.push({ id: v.id, ...(kind.common && { common: true }), type: TECH_CHANNELS.includes(v.channel) ? 'tech' : kind.type, title: v.title, channel: v.channel, athletes: kind.athletes, tech: techniquesIn(v.title), event: eventIn(v.title), published: v.published, added: today });

@@ -51,6 +51,13 @@ test('일본어 기술명', () => {
   for (const [title, want] of Object.entries(cases)) assert.deepEqual(techniquesIn(title), want, title);
   for (const [ko, n] of Object.entries(techniqueNames)) assert.ok(techniquesIn(ko === '본' ? '投の形' : n.ja).includes(ko), ko);
 });
+test('영어 기술명', () => {
+  const cases = { 'Body Drop tutorial': ['빗당겨치기'], 'One-arm shoulder throw': ['한팔업어치기'], 'Major outer reap': ['밭다리후리기'], 'Minor outer reap': ['발뒤축후리기'],
+    'Sweeping hip throw': ['허리후리기'], 'Basic hip throw': ['허리껴치기'], 'Judo foot sweep timing': ['나오는발차기'], 'Judo turnovers': ['굳히기'], 'Spinning around': [] };
+  for (const [title, want] of Object.entries(cases)) assert.deepEqual(techniquesIn(title), want, title);
+  assert.equal(classifySearchLesson('How to do Tai Otoshi').common, true);
+  assert.equal(classifySearchLesson('Tai Otoshi for BJJ tutorial'), null);
+});
 test('검색으로 찾은 강의', () => {
   assert.equal(classifySearchLesson('【柔道】内股のコツを解説').common, true);
   for (const s of ['内股で一本！', '柔術の払腰の入り方', 'きれいな技 #内股 #解説', '2023年 全国大会 大外刈 解説']) assert.equal(classifySearchLesson(s), null, s);

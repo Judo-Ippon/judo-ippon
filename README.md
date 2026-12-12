@@ -14,9 +14,15 @@
 
 체급과 상관없는 기술 강의는 `tools/rules.mjs`의 `LESSON_CHANNELS`에 적힌 채널에서만 모읍니다. 채널을 더하거나 빼려면 이 목록을 고치면 됩니다.
 
-## 기술 이름과 일본어 검색
+## 기술 이름과 검색
 
-기술 이름(한국어·일본어·발음)과 검색어는 `tools/rules.mjs`의 `TECHNIQUES` 한 곳에서 관리합니다. 평소 수집은 일본어 기술명을 6개씩 돌아가며 검색하고, `node tools/collect.mjs --techniques`는 전부 한 번에 검색합니다(무료 한도 하루 100회 중 37회 사용).
+기술 이름(한국어·일본어·영어·발음)과 검색어는 `tools/rules.mjs`의 `TECHNIQUES`와 `ENGLISH`에서 관리합니다. 평소 수집은 일본어와 영어 기술명을 6개씩 돌아가며 검색합니다(약 3일에 한 바퀴).
+
+한꺼번에 모으려면 PC에서 실행한 뒤 `public/videos.json`을 커밋해 올립니다.
+
+- `node tools/collect.mjs --all-uploads --english`: 채널들의 예전 영상 전체 + 영어 기술명 34개 검색
+- `node tools/collect.mjs --techniques`: 일본어·영어 기술명 71개 검색
+- 유튜브 검색은 하루 100회까지 무료이고 한국 시간 오후 5시(여름에는 4시)에 다시 채워집니다. 예전 영상 훑기는 검색 횟수를 쓰지 않습니다.
 
 ## 디자인
 

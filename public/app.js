@@ -123,35 +123,56 @@ function renderBrowse() {
   $('listing').hidden = home;
   if (home) { $('empty').hidden = true; renderHome(); } else { fillFilters(); renderList(); }
 }
+// 영상이 수천 개라 한 번에 다 그리지 않고, 아래로 내려가면 이어서 그린다.
+const CARDS = 48;
+let cards = { key: '', shown: CARDS };
 function renderList() {
   const list = filtered();
+  const key = JSON.stringify([state.tab, state.scope, state.athlete, state.tech, state.q]);
+  if (key !== cards.key) cards = { key, shown: CARDS };
   renderTabs();
-  $('grid').replaceChildren(...list.map((v) => {
-    const li = el('li', isSeen(v.id) ? 'card done' : 'card');
-    const a = el('a');
-    a.href = `#/v/${v.id}`;
-    const text = el('span', 'text');
-    const sub = el('span', 'sub', subOf(v));
-    if (isSeen(v.id)) sub.prepend(el('b', 'seen', '봤음 · '));
-    text.append(titleNode(v));
-    if (v.tech.length) text.append(techLine(v, 2));
-    text.append(sub);
-    a.append(thumb(v, state.tab === 'fav'), text);
-    const fav = el('button', 'fav');
-    paintFav(fav, v.id);
-    fav.onclick = () => {
-      toggleFav(v.id);
-      if (state.tab === 'fav') fillFilters();
-      renderList();
-    };
-    li.append(a, fav);
-    return li;
-  }));
+  $('grid').replaceChildren(...list.slice(0, cards.shown).map(card));
+  $('gridEnd').hidden = cards.shown >= list.length;
   $('playAll').disabled = !list.length;
   $('empty').hidden = list.length > 0;
   $('empty').textContent = state.tab === 'fav' && !favs.size
     ? '아직 즐겨찾기가 없습니다. 영상 옆의 ☆을 누르면 여기에 모입니다.'
     : '조건에 맞는 영상이 없습니다. 검색어나 선수를 바꿔 보세요.';
+}
+function showMore() {
+  const list = filtered();
+  $('grid').append(...list.slice(cards.shown, cards.shown + CARDS).map(card));
+  cards.shown += CARDS;
+  $('gridEnd').hidden = cards.shown >= list.length;
+}
+$('gridEnd').onclick = showMore;
+new IntersectionObserver((entries, watcher) => {
+  if (!entries[0].isIntersecting) return;
+  showMore();
+  // 큰 화면에서 아직 자리가 남아 있으면 이어서 그리도록 다시 지켜본다
+  watcher.unobserve($('gridEnd'));
+  watcher.observe($('gridEnd'));
+}, { rootMargin: '1200px' }).observe($('gridEnd'));
+function card(v) {
+  const li = el('li', isSeen(v.id) ? 'card done' : 'card');
+  const a = el('a');
+  a.href = `#/v/${v.id}`;
+  const text = el('span', 'text');
+  const sub = el('span', 'sub', subOf(v));
+  if (isSeen(v.id)) sub.prepend(el('b', 'seen', '봤음 · '));
+  text.append(titleNode(v));
+  if (v.tech.length) text.append(techLine(v, 2));
+  text.append(sub);
+  a.append(thumb(v, state.tab === 'fav'), text);
+  const fav = el('button', 'fav');
+  paintFav(fav, v.id);
+  fav.onclick = () => {
+    toggleFav(v.id);
+    if (state.tab === 'fav') fillFilters();
+    renderList();
+  };
+  li.append(a, fav);
+  return li;
 }
 
 /* ---------- 첫 화면: 오늘 익힐 기술 ---------- */
@@ -456,7 +477,8 @@ function renderQueue() {
   $('queueCount').textContent = `${at + 1} / ${queue.length}`;
   $('prev').disabled = at <= 0;
   $('next').disabled = at >= queue.length - 1;
-  $('queue').replaceChildren(...queue.map((v) => {
+  // 지금 영상 앞 20개와 뒤 80개만 보여 준다(이어서 재생은 끝까지 된다)
+  $('queue').replaceChildren(...queue.slice(Math.max(0, at - 20), at + 80).map((v) => {
     const li = el('li');
     const a = el('a');
     a.href = `#/v/${v.id}`;
@@ -468,7 +490,7 @@ function renderQueue() {
     return li;
   }));
   const box = $('queue');
-  const row = box.children[at];
+  const row = box.children[Math.min(at, 20)];
   if (row && box.scrollHeight > box.clientHeight) box.scrollTop = row.offsetTop - box.offsetTop;
 }
 
