@@ -181,6 +181,9 @@ if (key) {
     }
     for (const v of blocked) console.log('삭제되었거나 한국에서 재생 불가라 뺌 -', v.title);
     data.videos = data.videos.filter((v) => !blocked.includes(v));
+    // 새로 찾았는데 재생이 안 되는 영상은 다음에 다시 찾아오지 않게 적어 둔다
+    const blockedNew = blocked.filter((v) => added.includes(v)).map((v) => v.id);
+    data.excluded = [...(data.excluded ?? []), ...blockedNew];
     // 30초가 안 되는 강의는 빼고, 다음에 다시 찾아오지 않게 적어 둔다
     const tooShort = data.videos.filter((v) => v.common && info.get(v.id)?.sec < 30);
     data.excluded = [...(data.excluded ?? []), ...tooShort.map((v) => v.id)];
