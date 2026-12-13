@@ -2225,9 +2225,28 @@
   "-0GawuxYCZg",
   "2wHJZQ3-E6U",
   "5PFxlqbfEj8",
-  "KLlb9gsiLs0"
+  "KLlb9gsiLs0",
+  "XqX-TdPgLAQ",
+  "P7bVEJImzo8",
+  "1VusfHBmPGA",
+  "2m-Y9-liWNg"
  ],
  "videos": [
+  {
+   "id": "jYSOiMbNOvM",
+   "common": true,
+   "type": "tech",
+   "title": "양팔 업어치기 공략법 3탄 Morote seoi nage Guide Part3",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-13",
+   "added": "2026-12-13",
+   "sec": 30
+  },
   {
    "id": "dx0QEMHQJi4",
    "common": true,
@@ -4284,6 +4303,18 @@
    "published": "2026-11-13",
    "added": "2026-12-12",
    "sec": 274
+  },
+  {
+   "id": "gvhoR6VJ1vg",
+   "type": "match",
+   "title": "3450 🛑 JPN 90kg 🛑 2026 Kodokan Cup All Japan",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-12",
+   "added": "2026-12-13",
+   "sec": 20
   },
   {
    "id": "87gef0O7Esk",
@@ -27439,6 +27470,21 @@
    "sec": 296
   },
   {
+   "id": "XDzpHcXkP8w",
+   "common": true,
+   "type": "tech",
+   "title": "#柔道  初心者にも解りやすい！小中学生柔道指導 内村直也先生「一本を取る小内刈り」講習会",
+   "channel": "keisabani",
+   "athletes": [],
+   "tech": [
+    "안뒤축후리기"
+   ],
+   "event": "",
+   "published": "2024-07-21",
+   "added": "2026-12-13",
+   "sec": 676
+  },
+  {
    "id": "SXCnQWwNRFY",
    "common": true,
    "type": "tech",
@@ -30535,6 +30581,21 @@
    "published": "2024-02-21",
    "added": "2026-12-12",
    "sec": 422
+  },
+  {
+   "id": "fezInMJZyeA",
+   "common": true,
+   "type": "tech",
+   "title": "How to do the HIGHEST Level Ko Soto Gari (in 2024)",
+   "channel": "DadBod Judo ",
+   "athletes": [],
+   "tech": [
+    "발뒤축후리기"
+   ],
+   "event": "",
+   "published": "2024-02-20",
+   "added": "2026-12-13",
+   "sec": 308
   },
   {
    "id": "TJo80bEatSI",
@@ -40034,6 +40095,21 @@
    "sec": 617
   },
   {
+   "id": "UQnqln9r7V0",
+   "common": true,
+   "type": "tech",
+   "title": "Kosoto to Kouchi gari is such a sneaky combo, he won’t know what hit him",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "안뒤축후리기"
+   ],
+   "event": "",
+   "published": "2022-05-27",
+   "added": "2026-12-13",
+   "sec": 89
+  },
+  {
    "id": "ybC3YxO1tV0",
    "common": true,
    "type": "tech",
@@ -43747,6 +43823,21 @@
    "published": "2021-11-03",
    "added": "2026-12-12",
    "sec": 94
+  },
+  {
+   "id": "2Lqs1lpYRHA",
+   "common": true,
+   "type": "tech",
+   "title": "How To Do Kosoto Gake to Osoto Combo in Judo | Ronda's Dojo #44",
+   "channel": "Ronda Rousey",
+   "athletes": [],
+   "tech": [
+    "발뒤축걸기"
+   ],
+   "event": "",
+   "published": "2021-11-01",
+   "added": "2026-12-13",
+   "sec": 139
   },
   {
    "id": "FKw3LWrmytw",
@@ -53703,6 +53794,21 @@
    "sec": 37
   },
   {
+   "id": "bzgoiZTRd-c",
+   "common": true,
+   "type": "tech",
+   "title": "Kosoto Gari Variations | Colin Oates",
+   "channel": "Fighting Films",
+   "athletes": [],
+   "tech": [
+    "발뒤축후리기"
+   ],
+   "event": "",
+   "published": "2020-04-15",
+   "added": "2026-12-13",
+   "sec": 130
+  },
+  {
    "id": "2w-d9nXy3E0",
    "common": true,
    "type": "tech",
@@ -63464,7 +63570,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-13T09:05:48.106Z",
+ "checkedAt": "2026-12-13T10:37:52.479Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -63603,5 +63709,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 18
+ "nextTechnique": 24
 }
