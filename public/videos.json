@@ -2216,9 +2216,30 @@
   "wUGhhF8d8W4",
   "QwL0orDzFS0",
   "2EYkHJZlBLo",
-  "5cafgfaTFRU"
+  "5cafgfaTFRU",
+  "Qiwi7OdTii0",
+  "HB30LqvLOjQ",
+  "MfeKdBHGVt8",
+  "ZM4c62It3wo",
+  "xe5--tswtiY"
  ],
  "videos": [
+  {
+   "id": "dx0QEMHQJi4",
+   "common": true,
+   "type": "tech",
+   "title": "実戦的な入り方｜ななめから入る大外落①#柔道 #大外落 #大外刈 #足の運び方 #柔道技解説 #実戦技術 #試合で使える技 #柔道上達 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기",
+    "밭다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-13",
+   "added": "2026-12-13",
+   "sec": 34
+  },
   {
    "id": "9YzsGKCpigo",
    "common": true,
@@ -2280,6 +2301,18 @@
    "sec": 1391
   },
   {
+   "id": "D_v500Tq2nY",
+   "type": "tech",
+   "title": "Category Breakdown -90kg - Campionati Italiani Assoluti🇮🇹🥋",
+   "channel": "Italia Judo Fan Page",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-10",
+   "added": "2026-12-13",
+   "sec": 95
+  },
+  {
    "id": "iN8USP8uFpU",
    "type": "tech",
    "title": "💥Judo Throw 小外掛 Ko-soto-gake Sanshiro Murao 🇯🇵🔝",
@@ -2312,6 +2345,54 @@
    "sec": 42
   },
   {
+   "id": "r6BB9NLhwPg",
+   "type": "match",
+   "title": "3461 🛑 90kg  Timur  ARBUZOV  RUS  🛑 Mixed Teams Judo 2026 European Senior Championships 1",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-12-09",
+   "added": "2026-12-13",
+   "sec": 12
+  },
+  {
+   "id": "Ei-jiXkzgvc",
+   "type": "match",
+   "title": "3460 🛑 90kg  RITOVIC  SRB  Ippon 🛑 Mixed Teams Judo 2026 European Senior Championships 2",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-12-09",
+   "added": "2026-12-13",
+   "sec": 5
+  },
+  {
+   "id": "3AAbjxBRPO4",
+   "type": "match",
+   "title": "3459 🛑 90kg  Magamed  BORCHASHVILLI  AUT 🛑 Mixed Teams Judo 2026 European Senior Championships 1",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-12-09",
+   "added": "2026-12-13",
+   "sec": 11
+  },
+  {
+   "id": "gB1TI6rPZ2E",
+   "type": "match",
+   "title": "EPIC SEMI-FINAL BATTLE! -90kg | World Judo Juniors 2026 | Tashkent",
+   "channel": "Muhiddin Murtozayev",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-09",
+   "added": "2026-12-13",
+   "sec": 155
+  },
+  {
    "id": "mOsEcRM26aw",
    "type": "match",
    "title": "[제29회 대구광역시장배 유도대회] 박수찬 vs 곽준서 | 남자 고등부 -90kg 결승",
@@ -2322,6 +2403,34 @@
    "published": "2026-12-09",
    "added": "2026-12-12",
    "sec": 76
+  },
+  {
+   "id": "16v3pGijH_Y",
+   "type": "match",
+   "title": "🔥【速報】柔道日本代表6人が決定！村尾三四郎＆阿部詩が選出✨2027年世界選手権へ…日本柔道に期待高まる！🥋🇯🇵",
+   "channel": "Tokyo Pulse | 東京パルス",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권 2027",
+   "published": "2026-12-08",
+   "added": "2026-12-13",
+   "sec": 176
+  },
+  {
+   "id": "5Xo_dYTRoC4",
+   "type": "match",
+   "title": "必見！村尾三四郎が優勝！ラスト1秒の決着｜グランドスラム東京2026 90kg級決勝",
+   "channel": "Nihon-judo 日本柔道",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-08",
+   "added": "2026-12-13",
+   "sec": 1300
   },
   {
    "id": "y6wk2NjZrsU",
@@ -2395,6 +2504,35 @@
    "published": "2026-12-08",
    "added": "2026-12-12",
    "sec": 46
+  },
+  {
+   "id": "bfK67HO_GRA",
+   "type": "match",
+   "title": "必見！フットワークの王者、村尾三四郎が止まらない！ | グランドスラム東京2026",
+   "channel": "judo OTA",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-07",
+   "added": "2026-12-13",
+   "sec": 759
+  },
+  {
+   "id": "ePJ-PUynsi0",
+   "common": true,
+   "type": "tech",
+   "title": "【初投稿】柔道技解説 大外刈り編 #柔道 #大外刈り #嘉納治五郎 #柔道は素晴らしい #ゆっくり錬心館",
+   "channel": "ゆっくり練心舘",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2026-12-07",
+   "added": "2026-12-13",
+   "sec": 91
   },
   {
    "id": "QXHKXH_DxVM",
@@ -2559,6 +2697,118 @@
    "sec": 1447
   },
   {
+   "id": "YKE-nPYUOjo",
+   "type": "match",
+   "title": "Sanshiro Murao Beats Tajima Again | Every Fight, Tokyo Grand Slam 2026 -90kg",
+   "channel": "Master Judo Lab",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 904
+  },
+  {
+   "id": "wmbkH-UCOBs",
+   "type": "match",
+   "title": "3466 🛑 90kg Timur ARBUZOV RUS 🛑 Mixed Teams Judo 2026 European Senior Championships",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 11
+  },
+  {
+   "id": "hnlZiOZBx5k",
+   "type": "match",
+   "title": "3467 🛑 90kg RITOVIC SRB Yuko 🛑 Mixed Teams Judo 2026 European Senior Championships",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 8
+  },
+  {
+   "id": "LFsZo9LKi5E",
+   "type": "match",
+   "title": "🥋村尾三四郎が衝撃の4連覇！世界王者の貫禄でロス五輪へ大きく前進🔥#村尾三四郎 #柔道 #グランドスラム東京 #柔道日本代表 #柔道世界選手権 #ロサンゼルスオリンピック #パリオリンピック #男子9",
+   "channel": "Sponichi Annex",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 492
+  },
+  {
+   "id": "zkTNLiAfnDk",
+   "type": "match",
+   "title": "🥋🔥村尾三四郎が衝撃の4連覇達成！決勝で田嶋剛希を撃破、グランドスラム東京制覇🏆日本柔道のエースが圧巻の強さ！",
+   "channel": "Japan Updates",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 798
+  },
+  {
+   "id": "6fyeZrTuAQM",
+   "type": "match",
+   "title": "【柔道】村尾三四郎が圧巻の優勝！田嶋との今年3度目の激闘を制す！鮮やかすぎる谷落としに会場騒然！",
+   "channel": "JAPAN NEWS TODAY 🇯🇵",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 340
+  },
+  {
+   "id": "Obdy9puLi00",
+   "type": "match",
+   "title": "村尾三四郎が4連覇！世界選手権代表に内定、田嶋剛希を破りGS東京制覇",
+   "channel": "JAPAN TOP NEWS",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 세계선수권",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 265
+  },
+  {
+   "id": "jbKl1f5ymp8",
+   "type": "match",
+   "title": "村尾三四郎、GS東京3連覇 — 嘉重遥も3連覇、古賀若菜もV",
+   "channel": "日本の今",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-06",
+   "added": "2026-12-13",
+   "sec": 441
+  },
+  {
    "id": "fLwpQeH-jfI",
    "type": "match",
    "title": "Sanshiro MURAO (JPN) - Winner in the -90kg",
@@ -2661,6 +2911,178 @@
    "published": "2026-12-06",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "ptx-fEqDZYw",
+   "type": "match",
+   "title": "Sanshiro Murao vs Goki Tajima | Tokyo Grand Slam 2026 Final | -90kg",
+   "channel": "Judo Man",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 380
+  },
+  {
+   "id": "-0GawuxYCZg",
+   "type": "match",
+   "title": "東京都心の雨 88年ぶり記録更新か／柔道・村尾三四郎が4連覇【お茶の間ニュース 12/6】",
+   "channel": "咲耶のお茶の間ニュース",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 243
+  },
+  {
+   "id": "Ea7EwiL6N8s",
+   "type": "match",
+   "title": "🔥🥋【柔道GS東京で明暗くっきり‼️】村尾三四郎が圧巻の4連覇達成！斉藤立はまさかの5位…鈴木桂治監督が厳しい指摘、ロス五輪代表争いに異変！🇯🇵🏆💥",
+   "channel": "Tokyo Pulse | 東京パルス",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 216
+  },
+  {
+   "id": "IReUxi1vR7I",
+   "type": "match",
+   "title": "🥋【柔道GS東京】村尾三四郎が圧巻の4連覇！中野寛太が優勝、斉藤立に突きつけられた厳しい現実とは…",
+   "channel": "Tokyo Flash Japan",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 229
+  },
+  {
+   "id": "-3yA_c2A9J0",
+   "type": "match",
+   "title": "「さらに成長できた」村尾三四郎が世界代表に内定　日本人対決制し4連覇 　柔道GS東京",
+   "channel": "Osaka Star NewsEye",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 105
+  },
+  {
+   "id": "gzdOte74U1E",
+   "type": "match",
+   "title": "🔥 村尾三四郎が宿敵・田嶋剛希を撃破！驚異のグランドスラム東京4連覇🥋#村尾三四郎 #柔道 #グランドスラム東京 #田嶋剛希 #柔道日本代表 #男子90キロ級 #世界選手権 #ロサンゼルスオリンピック",
+   "channel": "Sport TV K",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 267
+  },
+  {
+   "id": "75huMsur9CI",
+   "type": "match",
+   "title": "村尾三四郎が圧巻の4連覇！宿敵・田嶋剛希との決勝を制し、ロス五輪へ大きく前進🔥",
+   "channel": "Tokyo Flash Japan",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 310
+  },
+  {
+   "id": "I9MFuDlZGcA",
+   "type": "match",
+   "title": "【柔道GS東京大会に衝撃🔥】村尾三四郎が圧巻の優勝！阿部詩はまさかの反則負け…明暗分かれる！",
+   "channel": "Japan News",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 181
+  },
+  {
+   "id": "NWY1q0j6-ec",
+   "type": "match",
+   "title": "村尾三四郎がGS東京4連覇達成！終了間際の返し技が凄すぎる…ロス五輪金メダルへ王者の覚醒🔥🥋#村尾三四郎 #柔道 #グランドスラム東京 #ロサンゼルス五輪 #金メダル #世界選手権 #田嶋剛希 ",
+   "channel": "Nippon News Today",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 282
+  },
+  {
+   "id": "hQWnGGtusho",
+   "type": "match",
+   "title": "🥋 村尾三四郎が圧巻の4連覇！世界王者がロス五輪金メダルへ大きく前進🔥",
+   "channel": "The Digest JP",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 287
+  },
+  {
+   "id": "Ya30HZtIquY",
+   "type": "match",
+   "title": "【柔道】村尾三四郎が衝撃の4連覇達成！2027年世界選手権代表内定、ロサンゼルス五輪へ大きく前進！",
+   "channel": "世界スポーツニュース",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권 2027",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 330
+  },
+  {
+   "id": "kXVCOyffREQ",
+   "type": "match",
+   "title": "Sanshiro MURAO  -90  CHAMPION  Tokyo Grand Slam 2026",
+   "channel": "Championship Judo ",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-05",
+   "added": "2026-12-13",
+   "sec": 1398
   },
   {
    "id": "N4pCQ6P9GcM",
@@ -2781,6 +3203,70 @@
    "sec": 483
   },
   {
+   "id": "4wNjJCJS11Q",
+   "type": "match",
+   "title": "Guilherme SCHIMIDT 🇧🇷 vs Theodoros TSELIDIS 🇬🇷 -90kg Final Judo Grand Prix Zagreb 2026 ",
+   "channel": "Dojo Spirit",
+   "athletes": [],
+   "tech": [],
+   "event": "자그레브 그랑프리 2026",
+   "published": "2026-12-04",
+   "added": "2026-12-13",
+   "sec": 427
+  },
+  {
+   "id": "LLbOvsUK4fU",
+   "type": "match",
+   "title": "【BS11】男子準決勝90kg級 日野山剛 VS 柴田 陽「2026年度 講道館杯全日本柔道体重別選手権大会」（2026年11月7日-8日）",
+   "channel": "全国無料テレビ BS11",
+   "athletes": [],
+   "tech": [],
+   "event": "고도칸컵 2026",
+   "published": "2026-12-04",
+   "added": "2026-12-13",
+   "sec": 295
+  },
+  {
+   "id": "Ev20p6_jiAM",
+   "type": "match",
+   "title": "【BS11】男子準決勝90kg級 川端倖明 VS 海堀陽弥「2026年度 講道館杯全日本柔道体重別選手権大会」（2026年11月7日-8日）",
+   "channel": "全国無料テレビ BS11",
+   "athletes": [],
+   "tech": [],
+   "event": "고도칸컵 2026",
+   "published": "2026-12-04",
+   "added": "2026-12-13",
+   "sec": 566
+  },
+  {
+   "id": "gYzjpaOFRF8",
+   "type": "match",
+   "title": "【柔道界に激震】阿部兄妹＆村尾三四郎が東京に集結！ロス五輪代表争いが早くも激化…王者たちの運命は？",
+   "channel": "Kizuna News 絆ニュース",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-04",
+   "added": "2026-12-13",
+   "sec": 598
+  },
+  {
+   "id": "XrNvz52KGes",
+   "type": "match",
+   "title": "🔥【衝撃】阿部兄妹＆村尾三四郎が東京に集結！ロス五輪への切符を懸けた壮絶サバイバルが開幕！柔道界に波乱の予感！",
+   "channel": "JAPAN NEWS TODAY 🇯🇵",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-04",
+   "added": "2026-12-13",
+   "sec": 402
+  },
+  {
    "id": "E6v9fVKHCW0",
    "common": true,
    "type": "tech",
@@ -2880,6 +3366,21 @@
    "published": "2026-12-04",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "VmOFPr7r1LQ",
+   "type": "match",
+   "title": "決勝は魂のぶつかり合い！村尾三四郎が田嶋剛希との死闘を制しチャンピオンに輝いた日｜なぜ村尾三四郎は負けなかったのか？",
+   "channel": "柔道魂-JP",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-03",
+   "added": "2026-12-13",
+   "sec": 873
   },
   {
    "id": "14V5Gf9ZoBk",
@@ -2998,6 +3499,18 @@
    "sec": 37
   },
   {
+   "id": "fLHLnWtS32k",
+   "type": "match",
+   "title": "逆転の発想！ここぞで刺さる会心の鬼手！🔥髙橋迅（国士舘）インターハイ柔道90kg級準々決勝 #judo #ippon #柔道 #karate #jiujitsu #インターハイ #高校生 #bjj",
+   "channel": "どるヒン。dolhin.",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-29",
+   "added": "2026-12-13",
+   "sec": 79
+  },
+  {
    "id": "ajYAcRumP10",
    "common": true,
    "type": "tech",
@@ -3040,6 +3553,20 @@
    "published": "2026-11-29",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "GdTj3VSIUEE",
+   "type": "match",
+   "title": "Goki TAJIMA 🇯🇵 🆚️ Nurbek MURTOZOEV 🇺🇿 | quarter-final /-90kg | World Championships 2025  Mixed Teams",
+   "channel": "Judo Masters ",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권 2025",
+   "published": "2026-11-28",
+   "added": "2026-12-13",
+   "sec": 108
   },
   {
    "id": "lDdguJJLcI0",
@@ -3097,6 +3624,20 @@
    "published": "2026-11-27",
    "added": "2026-12-12",
    "sec": 301
+  },
+  {
+   "id": "KkCqfU3bJEU",
+   "type": "match",
+   "title": "Muaro vs bekauri",
+   "channel": "Georgianjudokka_officiall",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-26",
+   "added": "2026-12-13",
+   "sec": 23
   },
   {
    "id": "EUkzr8ASUJU",
@@ -3195,6 +3736,30 @@
    "sec": 13
   },
   {
+   "id": "7v1OaAyD8xw",
+   "type": "match",
+   "title": "-90KG JUDO BATTLE! Wellness Martial Art in Action | IGP Inter-Club Judo Championship 2026 #judo",
+   "channel": "Wellness Martial Art, Lagos Nigeria",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-24",
+   "added": "2026-12-13",
+   "sec": 181
+  },
+  {
+   "id": "cZwYXqXIYSk",
+   "type": "match",
+   "title": "3469 🛑 90kg Timur ARBUZOV RUS 3 🛑 Mixed Teams Judo 2026 European Senior Championships",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-11-24",
+   "added": "2026-12-13",
+   "sec": 8
+  },
+  {
    "id": "_Ui1lInsDOc",
    "type": "match",
    "title": "Peter SAFRANY 🇭🇺 🆚️ Vugar TALIBOV 🇦🇿 | Round of 64 / -90kg | Zagreb Grand Prix 2026",
@@ -3251,6 +3816,54 @@
    "sec": 30
   },
   {
+   "id": "Nr-RUavP5ZU",
+   "type": "match",
+   "title": "Judo Landesliga 2026 JC Velen-Reken - JC Kaizen Gelsenkirchen - 09. -90kg",
+   "channel": "Judo-Club-Velen-Reken e.V.",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-22",
+   "added": "2026-12-13",
+   "sec": 369
+  },
+  {
+   "id": "CqHvVGcxWdg",
+   "type": "match",
+   "title": "Judo Landesliga 2026 JC Velen-Reken - JC Kaizen Gelsenkirchen - 04. -90kg",
+   "channel": "Judo-Club-Velen-Reken e.V.",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-22",
+   "added": "2026-12-13",
+   "sec": 189
+  },
+  {
+   "id": "VuVM-5qh9Sc",
+   "type": "match",
+   "title": "Judo Landesliga 2026 JC Velen-Reken - DJK Dülmen - 09. -90kg",
+   "channel": "Judo-Club-Velen-Reken e.V.",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-22",
+   "added": "2026-12-13",
+   "sec": 76
+  },
+  {
+   "id": "pKfkUK73hc4",
+   "type": "match",
+   "title": "Judo Landesliga 2026 JC Velen-Reken - DJK Dülmen - 04. -90kg",
+   "channel": "Judo-Club-Velen-Reken e.V.",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-22",
+   "added": "2026-12-13",
+   "sec": 138
+  },
+  {
    "id": "hJbc1VkE68s",
    "type": "match",
    "title": "🇮🇹 BEDEL vs CHRISTIAENS 🇧🇪 | -90 KG 🥉 BRONZE WINNER | Zagreb Grand Prix 2026",
@@ -3276,6 +3889,18 @@
    "published": "2026-11-22",
    "added": "2026-12-12",
    "sec": 48
+  },
+  {
+   "id": "p7yBC-j0A2Q",
+   "type": "match",
+   "title": "Keagan YOUNG 🇨🇦 vs Luka JAVAKHISHVILI 🇬🇪 -90kg Bronze Judo Grand Prix Zagreb 2026",
+   "channel": "Dojo Spirit",
+   "athletes": [],
+   "tech": [],
+   "event": "자그레브 그랑프리 2026",
+   "published": "2026-11-21",
+   "added": "2026-12-13",
+   "sec": 278
   },
   {
    "id": "HDl2Mqlasnw",
@@ -3404,6 +4029,32 @@
    "sec": 51
   },
   {
+   "id": "2lZCdHDYHkk",
+   "type": "match",
+   "title": "Division 1 belge 90kg vs 120kg #mma #bjj #sport #judo #belgique",
+   "channel": "Baars_rs",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-16",
+   "added": "2026-12-13",
+   "sec": 25
+  },
+  {
+   "id": "TGbd6TxqUx0",
+   "type": "match",
+   "title": "Judo king lasha bekauri #judo 👑",
+   "channel": "Georgianjudokka_officiall",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-16",
+   "added": "2026-12-13",
+   "sec": 15
+  },
+  {
    "id": "B4MTavizQfc",
    "type": "match",
    "title": "Keagan YOUNG 🇨🇦 🆚️ Yermakhan ANUARBEKOV 🇰🇿 |  1/16final/-90kg |  Grand Prix Zagreb 2026",
@@ -3443,6 +4094,18 @@
    "published": "2026-11-16",
    "added": "2026-12-12",
    "sec": 13
+  },
+  {
+   "id": "kNiW85p6fqY",
+   "type": "match",
+   "title": "3471 🛑 90kg Timur ARBUZOV RUS 4 🛑 Mixed Teams Judo 2026 European Senior Championships",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "유럽선수권 2026",
+   "published": "2026-11-15",
+   "added": "2026-12-13",
+   "sec": 9
   },
   {
    "id": "mrz8u6K71fk",
@@ -3534,6 +4197,18 @@
    "published": "2026-11-15",
    "added": "2026-12-12",
    "sec": 38
+  },
+  {
+   "id": "V2ACDyA4mr0",
+   "type": "match",
+   "title": "JUDO  SHOHRUKH BAKHTIYROV 90KG // Шоҳрох Бахтиёрв  финал 90 кн",
+   "channel": "Ғарибон. Тч",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-14",
+   "added": "2026-12-13",
+   "sec": 141
   },
   {
    "id": "Fg8bXX-UbTc",
@@ -3783,6 +4458,32 @@
    "published": "2026-11-09",
    "added": "2026-12-12",
    "sec": 46
+  },
+  {
+   "id": "hjmYLRg2nP4",
+   "type": "match",
+   "title": "-90kg 決勝 |2026年度講道館杯全日本柔道体重別選手権大会|Kodokan Cup",
+   "channel": "全柔連TV",
+   "athletes": [],
+   "tech": [],
+   "event": "고도칸컵 2026",
+   "published": "2026-11-08",
+   "added": "2026-12-13",
+   "sec": 386
+  },
+  {
+   "id": "td55YpWaAbo",
+   "type": "match",
+   "title": "Ashi-guruma / 足車🔥 Sanshiro Murao / 村尾三四郎🇯🇵 #martialarts #judolife #usa #trending #viral",
+   "channel": "🥋 IPPONVANTA",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-08",
+   "added": "2026-12-13",
+   "sec": 14
   },
   {
    "id": "8NavOWgOTnQ",
@@ -4115,6 +4816,20 @@
    "sec": 993
   },
   {
+   "id": "lj0ri-SKY7Q",
+   "type": "match",
+   "title": "They Tried to Stop Sanshiro Murao… But He Kept Winning",
+   "channel": "SportEye",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-30",
+   "added": "2026-12-13",
+   "sec": 558
+  },
+  {
    "id": "RX6V6plf3Og",
    "common": true,
    "type": "tech",
@@ -4129,6 +4844,20 @@
    "published": "2026-10-30",
    "added": "2026-12-12",
    "sec": 48
+  },
+  {
+   "id": "vsXZeM8Ploc",
+   "type": "match",
+   "title": "【秒殺される全国王者・・】国士舘相手に３人抜き　2018年国士舘対天理　（斉藤立）選手#全国大会#高校柔道#judo#村尾三四郎",
+   "channel": "DRAMATIC JUDO【ドラマチック柔道】",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-29",
+   "added": "2026-12-13",
+   "sec": 294
   },
   {
    "id": "lgcVV-F9HLQ",
@@ -4190,6 +4919,21 @@
    "published": "2026-10-22",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "2JPdm7vyArM",
+   "type": "match",
+   "title": "Murao vs Bekauri #judo #judolife",
+   "channel": "Judo Throws & Training ",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-21",
+   "added": "2026-12-13",
+   "sec": 42
   },
   {
    "id": "mYkYpbO6nog",
@@ -4308,6 +5052,34 @@
    "sec": 940
   },
   {
+   "id": "xYL-aNAl600",
+   "type": "match",
+   "title": "蘇る肩車！基礎が生んだ一本｜渡邉空河｜インターハイ男子90kg級 #shorts  #ippon #judo #柔道 #高校生 #highschool #格闘技 #sports #athlete",
+   "channel": "どるヒン。dolhin.",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-10-16",
+   "added": "2026-12-13",
+   "sec": 58
+  },
+  {
+   "id": "sJG-sEkRJfc",
+   "type": "match",
+   "title": "Lasha Bekauri 🇬🇪 vs Aleksa Mitrovic 🇫🇷 — 90 KG Mixed Teams | World Judo Championships Baku 2026",
+   "channel": "Judo Man",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "바쿠 세계선수권 2026",
+   "published": "2026-10-16",
+   "added": "2026-12-13",
+   "sec": 269
+  },
+  {
    "id": "uKDu732nSMk",
    "common": true,
    "type": "tech",
@@ -4351,6 +5123,20 @@
    "published": "2026-10-16",
    "added": "2026-12-12",
    "sec": 37
+  },
+  {
+   "id": "9YqP5CENEi8",
+   "type": "match",
+   "title": "Lasha Bekauri's Peak Georgian Judo Is CRAZY! 🤯⁠ ⁠#shorts #judo #lashabekauri⁠",
+   "channel": "Judo Nation",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-15",
+   "added": "2026-12-13",
+   "sec": 12
   },
   {
    "id": "VUNSncJumI4",
@@ -4399,6 +5185,49 @@
    "sec": 35
   },
   {
+   "id": "3BGsCl24Q0E",
+   "type": "match",
+   "title": "【衝撃‼️😱】日本柔道が世界一奪還‼️🥋🏆 村尾三四郎＆大森朱莉が大活躍🇯🇵🔥",
+   "channel": " Tokyo Dance Vibes ",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-13",
+   "added": "2026-12-13",
+   "sec": 235
+  },
+  {
+   "id": "2PeUaKSdSko",
+   "type": "match",
+   "title": "【柔道】村尾三四郎が世界選手権2連覇！宿敵撃破で歴史を変えた🔥#Judo #JudoWorldChampionships #SanshiroMurao #JapanJudo #Olympics",
+   "channel": "JapaVibes",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-13",
+   "added": "2026-12-13",
+   "sec": 941
+  },
+  {
+   "id": "PEMqJ21RtUo",
+   "type": "match",
+   "title": "🥋村尾三四郎が世界選手権2連覇！宿敵撃破で日本柔道に新たな歴史🔥#村尾三四郎 #柔道 #世界柔道選手権 #日本柔道 #柔道日本代表 #ラシャベカウリ #ロサンゼルス五輪 #スポーツニュース",
+   "channel": "Ayanali ",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-13",
+   "added": "2026-12-13",
+   "sec": 352
+  },
+  {
    "id": "NJ1wEaQlVPU",
    "common": true,
    "type": "tech",
@@ -4412,6 +5241,34 @@
    "published": "2026-10-13",
    "added": "2026-12-12",
    "sec": 36
+  },
+  {
+   "id": "ix8V9-qrFtU",
+   "type": "match",
+   "title": "ლაშა ბექაური💪😎🇬🇪👑#georgia #lashabekauri #judo",
+   "channel": "Jaba ",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-12",
+   "added": "2026-12-13",
+   "sec": 107
+  },
+  {
+   "id": "WLkjiS0Pq8M",
+   "type": "match",
+   "title": "【場内騒然】国士舘最強世代の先鋒がボコボコに・・桐蔭学園村尾選手VS国士舘の先鋒#高校柔道#全国大会#高校柔道#judo#大牟田高校",
+   "channel": "DRAMATIC JUDO【ドラマチック柔道】",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-12",
+   "added": "2026-12-13",
+   "sec": 225
   },
   {
    "id": "f3Iii6gymnM",
@@ -4458,6 +5315,34 @@
    "sec": 37
   },
   {
+   "id": "Olw7EMiXZVI",
+   "type": "match",
+   "title": "Lasha Bekauri 🇬🇪 #judo #japan #judoka #judolife #judotraining",
+   "channel": "JudoKenz",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-11",
+   "added": "2026-12-13",
+   "sec": 53
+  },
+  {
+   "id": "hgvHed1q-pw",
+   "type": "match",
+   "title": "Bekauri VS  Mitrovic +90  Team goldenscore: Baku world judo championship 2026",
+   "channel": "dan78",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-11",
+   "added": "2026-12-13",
+   "sec": 33
+  },
+  {
    "id": "RLRJvmOj5oo",
    "type": "match",
    "title": "Lasha BEKAURI 🇬🇪 🆚️ Nurbek MURTOZOEV🇺🇿 | четвертьфинал/-90кг | Командный Чемпионат мира Баку 2026",
@@ -4470,6 +5355,20 @@
    "published": "2026-10-11",
    "added": "2026-12-12",
    "sec": 66
+  },
+  {
+   "id": "ZljQMnJ0Y-w",
+   "type": "match",
+   "title": "村尾三四郎が世界柔道2連覇 5試合1ポイントも与えず",
+   "channel": "SEIWA JP",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-10",
+   "added": "2026-12-13",
+   "sec": 38
   },
   {
    "id": "U6t6O8abLWU",
@@ -4500,6 +5399,94 @@
    "published": "2026-10-10",
    "added": "2026-12-12",
    "sec": 489
+  },
+  {
+   "id": "gQR0AaDHfbo",
+   "type": "match",
+   "title": "Sanshiro MURAO CHAMPION -90 BAKU 2026 COMPLETE FIGHTS",
+   "channel": "Championship Judo ",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-09",
+   "added": "2026-12-13",
+   "sec": 1465
+  },
+  {
+   "id": "AMC2XqUN9sI",
+   "type": "match",
+   "title": "🥋🔥【世界柔道】村尾三四郎が田嶋剛希を撃破！圧巻の一本勝ちでV2達成🏆 田中志歩は連覇ならず…日本勢に明暗！🇯🇵💥",
+   "channel": "ジャパンメディアアップデート\n",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-09",
+   "added": "2026-12-13",
+   "sec": 565
+  },
+  {
+   "id": "RICqh5oD2GI",
+   "type": "match",
+   "title": "🥋🔥【世界柔道】村尾三四郎が田嶋剛希を撃破！圧巻の一本勝ちでV2達成🏆 田中志歩は連覇ならず…日本勢に明暗！🇯🇵💥",
+   "channel": "Japan channel",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-09",
+   "added": "2026-12-13",
+   "sec": 565
+  },
+  {
+   "id": "WZce5-ZbzDg",
+   "type": "match",
+   "title": "🔥【世界柔道】村尾三四郎が攻める！🥋 世界の強豪に挑む日本のエース🇯🇵 王者への挑戦に注目！",
+   "channel": "Japan Life",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-09",
+   "added": "2026-12-13",
+   "sec": 520
+  },
+  {
+   "id": "G0iipTT3Ulc",
+   "type": "match",
+   "title": "村尾三四郎が田嶋剛希下しV2　田中志歩は連覇逃す―世界柔道",
+   "channel": "shohei ohtani",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-09",
+   "added": "2026-12-13",
+   "sec": 57
+  },
+  {
+   "id": "s_kl9cnxsv0",
+   "type": "match",
+   "title": "【柔道】村尾三四郎が圧巻のV2達成！田嶋剛希との激闘を制す！田中志歩はまさかの連覇逃す…世界柔道に衝撃",
+   "channel": "JAPAN NEWS TODAY 🇯🇵",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-09",
+   "added": "2026-12-13",
+   "sec": 348
   },
   {
    "id": "AdRQonnuQnE",
@@ -4666,6 +5653,139 @@
    "published": "2026-10-09",
    "added": "2026-12-12",
    "sec": 157
+  },
+  {
+   "id": "8aweK4u0wME",
+   "type": "match",
+   "title": "Sanshiro Murao 村尾三四郎、世界王者に！🇯🇵🥇 男子90kg級で圧巻の金メダル！【世界選手権2026】",
+   "channel": "FlashGlobe",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권 2026",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 101
+  },
+  {
+   "id": "5YPZZBSSdbA",
+   "type": "match",
+   "title": "MURAO vs BEKAURI round 16 BAKU 2026  #柔道 #дзюдо #judo  #ippon #judohighlights #유도  #ipponグランプリ #ipon",
+   "channel": "Championship Judo ",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "바쿠 그랑프리 2026",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 16
+  },
+  {
+   "id": "CIZePGlLOos",
+   "type": "match",
+   "title": "MURAO vs BEKAURI round 16 BAKU 2026",
+   "channel": "Championship Judo ",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 84
+  },
+  {
+   "id": "x13aN_D9wJc",
+   "type": "match",
+   "title": "村尾三四郎がラシャ・ベカウリに一本勝ち！",
+   "channel": "Nippon Judo Highlights 情熱の柔道",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 72
+  },
+  {
+   "id": "3VWeJ7XSSY8",
+   "type": "match",
+   "title": "WJC2026, Baku🇦🇿, Bekauri🇬🇪 VS Murao🇯🇵, -90  Kg #judovip #judo #judolife",
+   "channel": "Judo Vip",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 36
+  },
+  {
+   "id": "TjCCr6-TkCI",
+   "type": "match",
+   "title": "Murao VS Bekauri  -90: Baku world judo championship 2026",
+   "channel": "dan78",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 22
+  },
+  {
+   "id": "PLKFJuWEti8",
+   "type": "match",
+   "title": "Lasha BEKAURI 🇬🇪- World Championship Baku 🇦🇿 2026 #judo #judolife #judotraining",
+   "channel": "Judo Throws",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 8
+  },
+  {
+   "id": "PFlfP1pt6SQ",
+   "type": "match",
+   "title": "🥋バクー #世界選手権 大会🇦🇿 #村尾三四郎 #田嶋剛希 🔗judotv.com #柔道 #Judo🔥",
+   "channel": "全柔連TV",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 15
+  },
+  {
+   "id": "If50F7R-mNc",
+   "type": "match",
+   "title": "🥋🔥 村尾三四郎が世界柔道連覇！田嶋剛希との激闘を制す🏆 田中志歩は無念の敗退…日本勢に明暗",
+   "channel": "Japan Life",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-10-08",
+   "added": "2026-12-13",
+   "sec": 575
   },
   {
    "id": "HlIY22pOW5g",
@@ -4896,6 +6016,21 @@
    "sec": 292
   },
   {
+   "id": "fxvgy8HZPMo",
+   "type": "match",
+   "title": "Lasha Bekauri VS Murao Sanshiro JUDO Sparing ",
+   "channel": "Giorgi beridze",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-07",
+   "added": "2026-12-13",
+   "sec": 177
+  },
+  {
    "id": "eN-20CJMwpM",
    "common": true,
    "type": "tech",
@@ -5044,6 +6179,20 @@
    "sec": 41
   },
   {
+   "id": "EpZiGdwi4tU",
+   "type": "match",
+   "title": "Prime Lasha Bekauri is Coming☠️🔥",
+   "channel": "Judo Strikes",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-03",
+   "added": "2026-12-13",
+   "sec": 61
+  },
+  {
    "id": "hiXPqjjvOM8",
    "type": "match",
    "title": "Judo World Championships 2026 - 90kg Prediction",
@@ -5093,6 +6242,21 @@
    "published": "2026-10-03",
    "added": "2026-12-12",
    "sec": 793
+  },
+  {
+   "id": "GcK2i5rvcNg",
+   "type": "match",
+   "title": "[2026아시안게임 LIVE] 생생중계석 나고야~호ㅣ 남녀 유도 메달 결정전 (김종훈,김민주,한주엽,이현지,김민종)",
+   "channel": "스탐",
+   "athletes": [
+    "김종훈",
+    "한주엽"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-02",
+   "added": "2026-12-13",
+   "sec": 6208
   },
   {
    "id": "WlL8OvAfOHM",
@@ -5495,6 +6659,30 @@
    "published": "2026-09-18",
    "added": "2026-12-12",
    "sec": 81
+  },
+  {
+   "id": "FsShDUaKyZA",
+   "type": "match",
+   "title": "【決勝戦】全日本ジュニア柔道体重別選手権大会 男子 90kg級 決勝戦 (柴田陽 対 新井葵大) 令和8年9月13日(日)",
+   "channel": "stalemate55",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-09-15",
+   "added": "2026-12-13",
+   "sec": 311
+  },
+  {
+   "id": "bSVILpFnJNo",
+   "type": "match",
+   "title": "全日本ジュニア柔道体重別選手権大会 男子 90kg級 3回戦 (姥三士郎 対 坪井馨) 令和8年9月13日(日)",
+   "channel": "stalemate55",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-09-15",
+   "added": "2026-12-13",
+   "sec": 450
   },
   {
    "id": "900fJ6ETyEE",
@@ -6786,6 +7974,18 @@
    "sec": 1179
   },
   {
+   "id": "lkDgxSwT-_g",
+   "type": "match",
+   "title": "重庆柔道锦标赛90KG重量级对决，铜梁周俊健VS涪陵罗衍杰，力量拉扯极限对抗。#重庆市青少年柔道锦标赛 #荣昌 #荣昌体育馆 #柔道",
+   "channel": "赵孝问",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-07-31",
+   "added": "2026-12-13",
+   "sec": 60
+  },
+  {
    "id": "ZxbCfJcA-go",
    "common": true,
    "type": "tech",
@@ -7037,6 +8237,30 @@
    "published": "2026-07-14",
    "added": "2026-12-12",
    "sec": 34
+  },
+  {
+   "id": "44SoB2Rx0DE",
+   "type": "match",
+   "title": "【決勝戦】東京都ジュニア柔道体重別選手権大会 男子 90kg級 決勝戦 (姥三士郎  対 中村勇吾) 令和8年7月12日(日)",
+   "channel": "stalemate55",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-07-13",
+   "added": "2026-12-13",
+   "sec": 579
+  },
+  {
+   "id": "ZGIJJW0cd4o",
+   "type": "match",
+   "title": "東京都ジュニア柔道体重別選手権大会 男子 90kg級 2回戦 (姥三士郎 対 安田丈二) 令和8年7月12日(日)",
+   "channel": "stalemate55",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-07-12",
+   "added": "2026-12-13",
+   "sec": 306
   },
   {
    "id": "zbXm_13OmjE",
@@ -7453,6 +8677,18 @@
    "published": "2026-06-27",
    "added": "2026-12-12",
    "sec": 448
+  },
+  {
+   "id": "oJ-TKnGX1-o",
+   "type": "match",
+   "title": "【90kg級近畿王者が60kgにまさかの完敗】現在高校3年生茶園選手(佐賀商業)のプレー#judo #全国大会 #高校柔道 #国士舘 #大牟田高校 ",
+   "channel": "DRAMATIC JUDO【ドラマチック柔道】",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-06-26",
+   "added": "2026-12-13",
+   "sec": 221
   },
   {
    "id": "POk_97x3ZA4",
@@ -9069,6 +10305,54 @@
    "sec": 1651
   },
   {
+   "id": "e1VH6wAPyT8",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 一回戦 井上寛仁 名張(三重) vs 伊山豹生 育英(兵庫)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-28",
+   "added": "2026-12-13",
+   "sec": 672
+  },
+  {
+   "id": "4Wn5ov4aApI",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 一回戦 堀口太雅 埼玉栄(埼玉) vs 木嶋壮太 天理(奈良)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-28",
+   "added": "2026-12-13",
+   "sec": 310
+  },
+  {
+   "id": "GOs__iKAYhI",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 一回戦 山部晴生 青森北(青森) vs 川口克希 長崎日大(長崎)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-28",
+   "added": "2026-12-13",
+   "sec": 211
+  },
+  {
+   "id": "U7lFR_K_HOQ",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 一回戦 山﨑亮汰 群馬常磐(群馬) vs 福島煌陽 小杉(富山)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-28",
+   "added": "2026-12-13",
+   "sec": 381
+  },
+  {
    "id": "gThlug4riHQ",
    "type": "match",
    "title": "MURAO Sanshiro vs ARAI Dota 🔥 Open Weight WAR | All Japan Judo 2026",
@@ -9081,6 +10365,78 @@
    "published": "2026-04-28",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "nHl5BHjyPSI",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 三回戦 ナコスティン王未土 東海大相模(神奈川) vs 髙垣魁 大牟田(福岡)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-13",
+   "sec": 282
+  },
+  {
+   "id": "Fi_jM9xTo4M",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 三回戦 岡村颯馬 高川学園(山口) vs 堀口太雅 埼玉栄(埼玉)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-13",
+   "sec": 455
+  },
+  {
+   "id": "5X88D5_xiZc",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 三回戦 黒川拓真 国学院栃木(栃木) vs 小坂歩生 関西(岡山)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-13",
+   "sec": 542
+  },
+  {
+   "id": "74_11oJz4WA",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 準々決勝 市谷櫂人 東海大仰星(大阪) vs ナコスティン王未土 東海大相模(神奈川)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-13",
+   "sec": 223
+  },
+  {
+   "id": "mq9JvXspkYQ",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 二回戦 小川皓太郎 習志野(千葉) vs 川口克希 長崎日大(長崎)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-13",
+   "sec": 390
+  },
+  {
+   "id": "U2qHRkQvetg",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 二回戦 川崎隼矢 浜松西(静岡) vs 黒川拓真 国学院栃木(栃木)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-13",
+   "sec": 288
   },
   {
    "id": "97FKtf4oZ7c",
@@ -10411,6 +11767,20 @@
    "sec": 120
   },
   {
+   "id": "2wHJZQ3-E6U",
+   "type": "match",
+   "title": "유도선수 김종훈선수를 응원합니다~#fitline #피엠보상 #피엠인터내셔널 #shorts #fitline #pmiyes #김종훈선수 #신제품",
+   "channel": "PMI YES그룹",
+   "athletes": [
+    "김종훈"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-03-01",
+   "added": "2026-12-13",
+   "sec": 56
+  },
+  {
    "id": "QVoCz9tgLSQ",
    "type": "match",
    "title": "Bekauri beats local legend Davlat Bobonov! 🇬🇪",
@@ -10911,6 +12281,20 @@
    "published": "2026-02-12",
    "added": "2026-12-12",
    "sec": 60
+  },
+  {
+   "id": "5PFxlqbfEj8",
+   "type": "match",
+   "title": "2026년 킥오프 FSP 후원협약식/배드민턴 공희용 선수, 유도 김종훈 선수",
+   "channel": "PM의 보배💎정미건",
+   "athletes": [
+    "김종훈"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-02-11",
+   "added": "2026-12-13",
+   "sec": 94
   },
   {
    "id": "EmDbBnoahhA",
@@ -20633,6 +22017,18 @@
    "sec": 33
   },
   {
+   "id": "ZX3BlljEYWQ",
+   "type": "match",
+   "title": "SHEETAL (MAN) 90KG | #JUNIOR #NATIONAL #VIRAL #柔道",
+   "channel": "Judo throws",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2025-03-31",
+   "added": "2026-12-13",
+   "sec": 19
+  },
+  {
    "id": "SRlmkSTrWnQ",
    "common": true,
    "type": "tech",
@@ -21299,6 +22695,20 @@
    "published": "2025-03-07",
    "added": "2026-12-12",
    "sec": 32
+  },
+  {
+   "id": "VFwtDjjtrb8",
+   "type": "match",
+   "title": "유도계 평정해버린 한국의 김종훈 선수 세계랭킹 111위의 위엄 상대 감독진들 얕잡아보다 큰코 다친상황\"",
+   "channel": "클릭튜브",
+   "athletes": [
+    "김종훈"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2025-03-06",
+   "added": "2026-12-13",
+   "sec": 484
   },
   {
    "id": "sGc-zCyKSuA",
@@ -22408,6 +23818,20 @@
    "sec": 176
   },
   {
+   "id": "mL0xQFuHOkc",
+   "type": "match",
+   "title": "[스포츠 영상] 세계 강호 연파하고 우승‥111위 김종훈 '파란' (2025.02.03/뉴스데스크/MBC)",
+   "channel": "MBCNEWS",
+   "athletes": [
+    "김종훈"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2025-02-03",
+   "added": "2026-12-13",
+   "sec": 36
+  },
+  {
    "id": "XIm0UFMdHvs",
    "type": "match",
    "title": "Jonghoon KIM I Gold Medalist -90KG I Paris Grand Slam 2025",
@@ -23000,6 +24424,20 @@
    "published": "2025-01-19",
    "added": "2026-12-12",
    "sec": 81
+  },
+  {
+   "id": "wAobFIIzKuw",
+   "type": "tech",
+   "title": "Drop seoi nage technique #haryana #90kg #tranding #shortsviral",
+   "channel": "Judo throws",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2025-01-18",
+   "added": "2026-12-13",
+   "sec": 12
   },
   {
    "id": "aimu69zEWOA",
@@ -24938,6 +26376,20 @@
    "sec": 319
   },
   {
+   "id": "B_eXhDjoQPs",
+   "type": "tech",
+   "title": "🤔 Easy Ashi-waza Kouchi-gari Giorgi JABNIASHVILI (-90kg) Georgia 🇬🇪 #judo #jiujitsu",
+   "channel": "3 Yang Bros 양브로",
+   "athletes": [],
+   "tech": [
+    "안뒤축후리기"
+   ],
+   "event": "",
+   "published": "2024-10-13",
+   "added": "2026-12-13",
+   "sec": 11
+  },
+  {
    "id": "Cs1CSr947YE",
    "common": true,
    "type": "tech",
@@ -25221,6 +26673,20 @@
    "published": "2024-09-18",
    "added": "2026-12-12",
    "sec": 177
+  },
+  {
+   "id": "lugBHXO1ifY",
+   "type": "match",
+   "title": "MURAO Sanshiro (JPN) 90kg 🔴 Judo 2024 JO XXXIII",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2024-09-17",
+   "added": "2026-12-13",
+   "sec": 9
   },
   {
    "id": "_QQj4kLTQ0w",
@@ -26236,6 +27702,18 @@
    "published": "2024-07-06",
    "added": "2026-12-12",
    "sec": 375
+  },
+  {
+   "id": "RztCRok_-Hc",
+   "type": "match",
+   "title": "90kg Matej PECHA {SVK}  Judo 2024 🔴 2024.06.29 • Slovenj Gradec Junior European Cup 2024",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2024-07-04",
+   "added": "2026-12-13",
+   "sec": 58
   },
   {
    "id": "tEpVTzljTkA",
@@ -29863,6 +31341,18 @@
    "sec": 491
   },
   {
+   "id": "IrJYThGRoUg",
+   "type": "match",
+   "title": "2024년 유도 국가대표 1차 선발전  체급별 경기 영상 [남자 -90kg 예선, 결선]",
+   "channel": "유도왕닷컴",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2024-01-22",
+   "added": "2026-12-13",
+   "sec": 6048
+  },
+  {
    "id": "N6AaRtelv7M",
    "common": true,
    "type": "tech",
@@ -32231,6 +33721,18 @@
    "sec": 330
   },
   {
+   "id": "uRwe0rZ-Xm8",
+   "type": "match",
+   "title": "アメリカ代表90kg級と乱取りしてみた。I did randori with the American representative in the 90kg. #ヒキテシボリ #judo #柔道",
+   "channel": "Mr. Vamosboy /ヒキテシボリ",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2023-09-25",
+   "added": "2026-12-13",
+   "sec": 36
+  },
+  {
    "id": "YHHxo_Vgp5E",
    "type": "match",
    "title": "IGOLNIKOV MIKHAIL(RUS) - GOLD MEDALIST (-90Kg) - Heydar Aliyev Baku Grand Slam 2023",
@@ -33042,6 +34544,18 @@
    "sec": 48
   },
   {
+   "id": "oMin0ugm0RU",
+   "type": "match",
+   "title": "It‘s official! Rematch of the -90kg world final!! 🇬🇪 Who will take the gold this time? 💬",
+   "channel": "International Judo Federation",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2023-08-06",
+   "added": "2026-12-13",
+   "sec": 33
+  },
+  {
    "id": "jnj6LjyF6mE",
    "type": "match",
    "title": "BOBONOV DAVLAT vs  Lasha BEKAURI  - Hungary Masters 2023 - 柔道",
@@ -33526,6 +35040,18 @@
    "sec": 211
   },
   {
+   "id": "b1aK3fu4jLU",
+   "type": "match",
+   "title": "CLUB MASTEER LEE ABDULLAEV ASLIDDIN SURXONDARYO DENOV CHEMPION.KOREA-90KG",
+   "channel": "JUDO.KOREA.UZB.",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2023-06-29",
+   "added": "2026-12-13",
+   "sec": 60
+  },
+  {
    "id": "-TfvNjEzScU",
    "type": "match",
    "title": "太田 彪雅選手/田嶋剛希選手 グランドスラム・ウランバートル2023　五輪代表候補2番手、3番手あたりの選手の試合結果　最近結果が出ていたので期待してみてました。",
@@ -33813,6 +35339,18 @@
    "sec": 60
   },
   {
+   "id": "HrZ5WO0uSFw",
+   "type": "match",
+   "title": "SC State Judo Competition under 90kg #marlo #judo #scstatejudochampionship",
+   "channel": "Marlo G",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2023-06-05",
+   "added": "2026-12-13",
+   "sec": 33
+  },
+  {
    "id": "2xyAB9Dvq78",
    "type": "match",
    "title": "Luka MAISURADZE（ジョージア) 世界柔道選手権ﾄﾞｰﾊ2023 ｰ90kg 優勝　決勝は、王者・ベカウリ選手と。何度も投げられそうになるが凌いで、最後はワンチャンをものにした。",
@@ -34072,6 +35610,21 @@
    "sec": 332
   },
   {
+   "id": "ZX__q9qLs10",
+   "common": true,
+   "type": "tech",
+   "title": "How to execute a drop Ouchi Gari",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2023-05-23",
+   "added": "2026-12-13",
+   "sec": 191
+  },
+  {
    "id": "Rjz1OGdDHYU",
    "type": "match",
    "title": "こんなに強かったのか！田嶋剛希選手　団体戦4試合すべて勝利　今回-90kgで優勝したジョージアのLuka MAISURADZE選手にも勝利　世界柔道選手権ﾄﾞｰﾊ2023",
@@ -34230,6 +35783,18 @@
    "published": "2023-05-12",
    "added": "2026-12-12",
    "sec": 426
+  },
+  {
+   "id": "vzOnRTzsIgc",
+   "type": "match",
+   "title": "Winner 90kg🥇 World Judo Championships - Doha 2023",
+   "channel": "Laboratory Judo",
+   "athletes": [],
+   "tech": [],
+   "event": "도하 세계선수권 2023",
+   "published": "2023-05-11",
+   "added": "2026-12-13",
+   "sec": 18
   },
   {
    "id": "qbA1b0wyjoU",
@@ -36268,6 +37833,18 @@
    "published": "2023-01-06",
    "added": "2026-12-12",
    "sec": 381
+  },
+  {
+   "id": "KLlb9gsiLs0",
+   "type": "match",
+   "title": "14 Year Old White Belt with Judo Throw On 90kg Purple Belt! Got Throws?",
+   "channel": "Benjamin Moriniere - Stay Humble, Kick Hard",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2023-01-04",
+   "added": "2026-12-13",
+   "sec": 9
   },
   {
    "id": "RoiN5dc5_v4",
@@ -40398,6 +41975,21 @@
    "published": "2022-02-07",
    "added": "2026-12-12",
    "sec": 37
+  },
+  {
+   "id": "cgkY-n1kACk",
+   "common": true,
+   "type": "tech",
+   "title": "O-Soto-Otoshi Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "밭다리걸기"
+   ],
+   "event": "",
+   "published": "2022-02-06",
+   "added": "2026-12-13",
+   "sec": 223
   },
   {
    "id": "ZKUfd4U0VJA",
@@ -54992,6 +56584,22 @@
    "sec": 113
   },
   {
+   "id": "V_DZR9fGViU",
+   "common": true,
+   "type": "tech",
+   "title": "How To Do an Ouchi Gari Grip in Judo | Ronda Rousey’s Dojo #9",
+   "channel": "Ronda Rousey",
+   "athletes": [],
+   "tech": [
+    "안다리후리기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2019-10-24",
+   "added": "2026-12-13",
+   "sec": 187
+  },
+  {
    "id": "JsMz4ESTZ2A",
    "common": true,
    "type": "tech",
@@ -55249,6 +56857,21 @@
    "published": "2019-09-27",
    "added": "2026-12-12",
    "sec": 90
+  },
+  {
+   "id": "QOIlR_suG04",
+   "common": true,
+   "type": "tech",
+   "title": "How To Improve Your Osoto Gari: By Neil Adams MBE (9TH DAN)",
+   "channel": "Neil Adams Judo",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2019-09-26",
+   "added": "2026-12-13",
+   "sec": 230
   },
   {
    "id": "CmtTclE28Ks",
@@ -57653,6 +59276,18 @@
    "sec": 196
   },
   {
+   "id": "E2NaqVnf7Js",
+   "type": "match",
+   "title": "Judo 90kg",
+   "channel": "BEN MILES",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2018-09-13",
+   "added": "2026-12-13",
+   "sec": 56
+  },
+  {
    "id": "vicm83wiLao",
    "common": true,
    "type": "tech",
@@ -57996,6 +59631,22 @@
    "published": "2018-07-19",
    "added": "2026-12-12",
    "sec": 54
+  },
+  {
+   "id": "ovN0ACOVmM8",
+   "common": true,
+   "type": "tech",
+   "title": "🥋塚田真希先生～柔道 大外刈り・体落しの解説",
+   "channel": "なかよしチャンネル【YOSHIHIRO NAKAGAWA】",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기",
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2018-07-18",
+   "added": "2026-12-13",
+   "sec": 249
   },
   {
    "id": "ROVteuWYrm0",
@@ -59912,6 +61563,18 @@
    "sec": 154
   },
   {
+   "id": "PUX-hyEwFY0",
+   "type": "match",
+   "title": "2011 Rod Lane memorial Judo Kyu Grades Competition, Robert Anderson under 90kg 1st",
+   "channel": "anderson198166",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2015-11-19",
+   "added": "2026-12-13",
+   "sec": 46
+  },
+  {
    "id": "2jHdR9zK3NE",
    "type": "match",
    "title": "Mashu Baker Judo Highlights 2015 HD - ベイカー茉秋　柔道ハイライト",
@@ -60566,6 +62229,20 @@
    "published": "2015-01-04",
    "added": "2026-12-12",
    "sec": 282
+  },
+  {
+   "id": "v5pRUIe6Hik",
+   "type": "match",
+   "title": "Christos Anthopoulos vs Ilias Iliadis | Judo match | Mega tv EEEEE",
+   "channel": "Christos Anthopoulos",
+   "athletes": [
+    "일리아디스"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2014-12-21",
+   "added": "2026-12-13",
+   "sec": 7
   },
   {
    "id": "R7inzATDC7I",
@@ -61507,6 +63184,18 @@
    "sec": 138
   },
   {
+   "id": "8VEIpzCrbtA",
+   "type": "match",
+   "title": "Celio Dias (POR) - Arpad Szakacs (SVK) [-90kg]",
+   "channel": "Judofan twaalf",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2013-03-30",
+   "added": "2026-12-13",
+   "sec": 148
+  },
+  {
    "id": "-my189syVUI",
    "type": "match",
    "title": "Judo 2011 World Championships Paris: Iliadis (GRE) - Bouyakoub (ALG) [-90kg]",
@@ -61792,6 +63481,23 @@
    "sec": 272
   },
   {
+   "id": "zLi7gVJ81cg",
+   "common": true,
+   "type": "tech",
+   "title": "柔道・内股、大内刈り、体落とし講座",
+   "channel": "yawaraheart",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기",
+    "허벅다리걸기",
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2009-05-10",
+   "added": "2026-12-13",
+   "sec": 308
+  },
+  {
    "id": "Y5BM92UTdPo",
    "type": "tech",
    "title": "O-goshi par Ilias Iliadis (GRE)",
@@ -61808,7 +63514,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-13T09:02:41.948Z",
+ "checkedAt": "2026-12-13T09:05:48.106Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -61947,5 +63653,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 12
+ "nextTechnique": 18
 }
