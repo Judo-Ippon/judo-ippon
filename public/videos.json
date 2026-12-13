@@ -2236,7 +2236,13 @@
   "1-TQt9KC3AE",
   "ZkzeG8-TWnE",
   "CBYYoCdoU-g",
-  "dTHq5MN2zcc"
+  "dTHq5MN2zcc",
+  "fPltsBuLktQ",
+  "85smSazxP-8",
+  "hkg96QNby0Y",
+  "exArNYpE_Kc",
+  "XpOye_UzooM",
+  "BRCfdutzols"
  ],
  "videos": [
   {
@@ -7114,6 +7120,21 @@
    "published": "2026-09-02",
    "added": "2026-12-12",
    "sec": 57
+  },
+  {
+   "id": "HLtQ47HEfaA",
+   "common": true,
+   "type": "tech",
+   "title": "Hiza-Guruma Judo Throw Tutorial | Knee Wheel Throw | Yellow Belt Throw Lesson 7",
+   "channel": "Kodokwai Judo Club",
+   "athletes": [],
+   "tech": [
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2026-09-01",
+   "added": "2026-12-14",
+   "sec": 53
   },
   {
    "id": "NrY17Ohnhjs",
@@ -30047,6 +30068,21 @@
    "sec": 47
   },
   {
+   "id": "rxATDyLJDCQ",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Harai-Goshi | Sweeping Hip | 払腰",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2024-03-18",
+   "added": "2026-12-14",
+   "sec": 564
+  },
+  {
    "id": "ccTAREeCU-g",
    "common": true,
    "type": "tech",
@@ -30666,6 +30702,21 @@
    "published": "2024-02-25",
    "added": "2026-12-12",
    "sec": 39
+  },
+  {
+   "id": "1qdr_NEP0wM",
+   "common": true,
+   "type": "tech",
+   "title": "Harai-Goshi Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2024-02-24",
+   "added": "2026-12-14",
+   "sec": 376
   },
   {
    "id": "HCsktg5Rolk",
@@ -35956,6 +36007,22 @@
    "sec": 60
   },
   {
+   "id": "hQYRMuvEmh4",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae Tsurikomi Ashi into Harai Goshi | Powerful Judo Combination Throw Tutorial",
+   "channel": "Kaizenkan Judo",
+   "athletes": [],
+   "tech": [
+    "발목받치기",
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2023-05-13",
+   "added": "2026-12-14",
+   "sec": 50
+  },
+  {
    "id": "H66m1jToQK8",
    "type": "match",
    "title": "村尾三四郎選手　世界柔道選手権ﾄﾞｰﾊ2023･World Judo Championships Doha 2023 2回戦から5試合のポイントがあったところの抜粋",
@@ -36142,6 +36209,22 @@
    "published": "2023-05-10",
    "added": "2026-12-12",
    "sec": 40
+  },
+  {
+   "id": "MJDTfPACGcU",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae Tsurikomi Ashi + Harai Goshi Combo | Judo Throws #shorts #judo #combo",
+   "channel": "Kaizenkan Judo",
+   "athletes": [],
+   "tech": [
+    "발목받치기",
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2023-05-09",
+   "added": "2026-12-14",
+   "sec": 43
   },
   {
    "id": "u5Sf5UDWiQo",
@@ -37796,6 +37879,21 @@
    "sec": 57
   },
   {
+   "id": "YsAkDhhBEZI",
+   "common": true,
+   "type": "tech",
+   "title": "Harai Goshi Mechanics [How to do Harai-goshi] Harai Goshi in Randori",
+   "channel": "Just Judo",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2023-01-26",
+   "added": "2026-12-14",
+   "sec": 191
+  },
+  {
    "id": "ZPv9p7oQ9ao",
    "common": true,
    "type": "tech",
@@ -38677,6 +38775,21 @@
    "published": "2022-11-24",
    "added": "2026-12-12",
    "sec": 229
+  },
+  {
+   "id": "JzsBZ6mrEzk",
+   "common": true,
+   "type": "tech",
+   "title": "Hiza-Guruma Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2022-11-19",
+   "added": "2026-12-14",
+   "sec": 428
   },
   {
    "id": "U437DVOau0k",
@@ -45011,6 +45124,23 @@
    "sec": 610
   },
   {
+   "id": "10VhunEv_Ms",
+   "common": true,
+   "type": "tech",
+   "title": "小外刈からの送り足払い&膝車からの送足払の練習をしました❣️",
+   "channel": "Rokugo JUDO academy 【R＆S academy 】",
+   "athletes": [],
+   "tech": [
+    "발뒤축후리기",
+    "모두걸기",
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2021-09-18",
+   "added": "2026-12-14",
+   "sec": 88
+  },
+  {
    "id": "AMqKY1kFIc4",
    "common": true,
    "type": "tech",
@@ -46155,6 +46285,21 @@
    "published": "2021-07-14",
    "added": "2026-12-12",
    "sec": 561
+  },
+  {
+   "id": "0sk5pz84oOU",
+   "common": true,
+   "type": "tech",
+   "title": "払い腰のやり方 柔道初心者向け",
+   "channel": "ドリームファンタジー新潟",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2021-07-12",
+   "added": "2026-12-14",
+   "sec": 856
   },
   {
    "id": "5dilYcvKvS0",
@@ -47392,6 +47537,21 @@
    "published": "2021-05-07",
    "added": "2026-12-12",
    "sec": 59
+  },
+  {
+   "id": "9gnGvXBnZI8",
+   "common": true,
+   "type": "tech",
+   "title": "HIZA GURUMA BASICS  A Classic Judo Throw Explained",
+   "channel": "welcomematstevescott",
+   "athletes": [],
+   "tech": [
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2021-05-06",
+   "added": "2026-12-14",
+   "sec": 222
   },
   {
    "id": "NgdX43rdI_U",
@@ -54549,6 +54709,22 @@
    "published": "2020-03-17",
    "added": "2026-12-12",
    "sec": 207
+  },
+  {
+   "id": "L94euN8tQks",
+   "common": true,
+   "type": "tech",
+   "title": "Ouchi Gari setup for Harai Tsurikomi Ashi",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "안다리후리기",
+    "무릎받치기"
+   ],
+   "event": "",
+   "published": "2020-03-16",
+   "added": "2026-12-14",
+   "sec": 292
   },
   {
    "id": "FyzdAkYvFrg",
@@ -61833,6 +62009,21 @@
    "sec": 146
   },
   {
+   "id": "5hlb3VlukSE",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Sode Tsuri Komi Goshi",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "소매들어허리채기"
+   ],
+   "event": "",
+   "published": "2016-01-25",
+   "added": "2026-12-14",
+   "sec": 415
+  },
+  {
    "id": "wIGkYWWkM0I",
    "type": "match",
    "title": "Dong Han Gwak Judo Highlights 2015 -  곽동한 유도 하이라이트 2015",
@@ -62435,6 +62626,21 @@
    "published": "2015-08-10",
    "added": "2026-12-12",
    "sec": 86
+  },
+  {
+   "id": "97WMrPZN9U4",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Lesson 4 - Hiza Guruma",
+   "channel": "Judo Master",
+   "athletes": [],
+   "tech": [
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2015-06-16",
+   "added": "2026-12-14",
+   "sec": 263
   },
   {
    "id": "l9F9TfTkpXg",
@@ -63837,7 +64043,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-13T16:17:28.591Z",
+ "checkedAt": "2026-12-13T22:21:51.161Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -63976,5 +64182,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 30
+ "nextTechnique": 36
 }
