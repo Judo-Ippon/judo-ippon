@@ -2221,7 +2221,11 @@
   "HB30LqvLOjQ",
   "MfeKdBHGVt8",
   "ZM4c62It3wo",
-  "xe5--tswtiY"
+  "xe5--tswtiY",
+  "-0GawuxYCZg",
+  "2wHJZQ3-E6U",
+  "5PFxlqbfEj8",
+  "KLlb9gsiLs0"
  ],
  "videos": [
   {
@@ -2926,20 +2930,6 @@
    "published": "2026-12-05",
    "added": "2026-12-13",
    "sec": 380
-  },
-  {
-   "id": "-0GawuxYCZg",
-   "type": "match",
-   "title": "東京都心の雨 88年ぶり記録更新か／柔道・村尾三四郎が4連覇【お茶の間ニュース 12/6】",
-   "channel": "咲耶のお茶の間ニュース",
-   "athletes": [
-    "무라오 산시로"
-   ],
-   "tech": [],
-   "event": "",
-   "published": "2026-12-05",
-   "added": "2026-12-13",
-   "sec": 243
   },
   {
    "id": "Ea7EwiL6N8s",
@@ -11767,20 +11757,6 @@
    "sec": 120
   },
   {
-   "id": "2wHJZQ3-E6U",
-   "type": "match",
-   "title": "유도선수 김종훈선수를 응원합니다~#fitline #피엠보상 #피엠인터내셔널 #shorts #fitline #pmiyes #김종훈선수 #신제품",
-   "channel": "PMI YES그룹",
-   "athletes": [
-    "김종훈"
-   ],
-   "tech": [],
-   "event": "",
-   "published": "2026-03-01",
-   "added": "2026-12-13",
-   "sec": 56
-  },
-  {
    "id": "QVoCz9tgLSQ",
    "type": "match",
    "title": "Bekauri beats local legend Davlat Bobonov! 🇬🇪",
@@ -12281,20 +12257,6 @@
    "published": "2026-02-12",
    "added": "2026-12-12",
    "sec": 60
-  },
-  {
-   "id": "5PFxlqbfEj8",
-   "type": "match",
-   "title": "2026년 킥오프 FSP 후원협약식/배드민턴 공희용 선수, 유도 김종훈 선수",
-   "channel": "PM의 보배💎정미건",
-   "athletes": [
-    "김종훈"
-   ],
-   "tech": [],
-   "event": "",
-   "published": "2026-02-11",
-   "added": "2026-12-13",
-   "sec": 94
   },
   {
    "id": "EmDbBnoahhA",
@@ -37833,18 +37795,6 @@
    "published": "2023-01-06",
    "added": "2026-12-12",
    "sec": 381
-  },
-  {
-   "id": "KLlb9gsiLs0",
-   "type": "match",
-   "title": "14 Year Old White Belt with Judo Throw On 90kg Purple Belt! Got Throws?",
-   "channel": "Benjamin Moriniere - Stay Humble, Kick Hard",
-   "athletes": [],
-   "tech": [],
-   "event": "",
-   "published": "2023-01-04",
-   "added": "2026-12-13",
-   "sec": 9
   },
   {
    "id": "RoiN5dc5_v4",

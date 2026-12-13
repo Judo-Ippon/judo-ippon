@@ -23,7 +23,7 @@ export const ATHLETES = [
 const WEIGHT_90 = /(?<![\d.,+])-?\s?90\s?(?:kg|㎏|㌔|キロ|킬로)(?!\s?超)/i;
 const ANY_WEIGHT = /(?<!\d)[-+]\s?\d{2,3}(?:\.\d)?\s?(?:kg|㎏)|(?<!\d)(?:48|52|57|60|63|66|70|73|78|81|90|100)\s?(?:kg|㎏|キロ|킬로)/i;
 const TECH = /technique|techniek|tutorial|how to|explain|masterclass|lesson|drill|breakdown|analysis|uchi\s?-?mata with|技術|解説|分析|得意技|教室|기술|강의|설명|배우기|레슨|分解/i;
-const OFF_TOPIC = /영상통화|interview|podcast|reaction|インタビュー|인터뷰|국뽕|bjj only|what'?s in my bag|workout|topuria|사주|점집|얼짱|피트라인|독일피엠|복근|식스팩|웨이트|복서|톡톡|外国の反応|海外の反応|\+\s?90\s?kg/i;
+const OFF_TOPIC = /영상통화|fitline|피엠|후원협약|purple belt|blue belt|お茶の間ニュース|interview|podcast|reaction|インタビュー|인터뷰|국뽕|bjj only|what'?s in my bag|workout|topuria|사주|점집|얼짱|피트라인|독일피엠|복근|식스팩|웨이트|복서|톡톡|外国の反応|海外の反応|\+\s?90\s?kg/i;
 // 기술 이름이 있어도 이런 말이 함께 있으면 시합 장면이다.
 const CONTEST = /\bvs\b|対|final|決勝|결승|優勝|우승|一本|한판|절반|ippon|highlight|compilation|grand|GS|olympic|championship|선수권|올림픽|아시안|그랜드슬램|대회|컵|메달|예선|勝利|リベンジ|[0-9]강/i;
 
