@@ -26,7 +26,7 @@ const CHANNELS = {
 // 기술 분석·강의만 올리는 채널은 제목과 상관없이 기술 설명으로 넣는다.
 const TECH_CHANNELS = ['JudoFanatics', 'Palantir JUDO Japan Channel'];
 const SEARCHES = [
-  'judo -90kg final', 'judo -90kg technique', '유도 90kg급 경기', '유도 90kg 기술', '柔道 90kg級', '柔道 90kg級 技術 解説',
+  'judo 90kg final', 'judo 90kg technique', '유도 90kg급 경기', '유도 90kg 기술', '柔道 90kg級', '柔道 90kg級 技術 解説',
   'Lasha Bekauri judo', '村尾三四郎 柔道', 'Ilias Iliadis judo technique', '곽동한 유도', '김종훈 유도',
 ];
 
@@ -62,9 +62,9 @@ async function fromUploads(name, id, key) {
   return list;
 }
 
-async function fromSearch(q, key) {
+async function fromSearch(q, key, order = 'relevance') {
   const url = new URL('https://www.googleapis.com/youtube/v3/search');
-  url.search = new URLSearchParams({ part: 'snippet', type: 'video', videoEmbeddable: 'true', maxResults: '50', q });
+  url.search = new URLSearchParams({ part: 'snippet', type: 'video', videoEmbeddable: 'true', maxResults: '50', q, order });
   const res = await fetch(url, { headers: { 'X-Goog-Api-Key': key } });
   if (!res.ok) {
     const reason = (await res.json().catch(() => null))?.error?.details?.find((d) => d.reason)?.reason ?? '';
@@ -118,6 +118,9 @@ const PER_RUN = 6;
 const english = process.argv.includes('--english');
 const allTechniques = english || process.argv.includes('--techniques');
 const turn = data.nextTechnique ?? 0;
+// 관련도순은 매번 같은 인기 영상만 돌려주므로, 기술명 검색은 한 바퀴(약 3일)마다 관련도순과 최신순을 바꾼다
+const lap = data.techniqueLap ?? 0;
+const techniqueOrder = !allTechniques && lap % 2 ? 'date' : 'relevance';
 const techniqueSearches = english ? ENGLISH_SEARCHES : allTechniques ? TECHNIQUE_SEARCHES
   : Array.from({ length: PER_RUN }, (_, i) => TECHNIQUE_SEARCHES[(turn + i) % TECHNIQUE_SEARCHES.length]);
 let searched = 0;
@@ -127,16 +130,20 @@ if (key) {
     for (const [name, id] of Object.entries(LESSON_CHANNELS)) jobs.push(fromUploads(name, id, key).then((list) => list.map((v) => ({ ...v, lesson: true }))));
   }
   if (!allTechniques) {
-    jobs.push(...SEARCHES.map((q) => fromSearch(q, key)));
+    // 고정 검색은 새로 올라온 영상을 잡으려고 최신순으로 한다
+    jobs.push(...SEARCHES.map((q) => fromSearch(q, key, 'date')));
   }
-  jobs.push(...techniqueSearches.map((q) => fromSearch(q, key).then((list) => {
+  jobs.push(...techniqueSearches.map((q) => fromSearch(q, key, techniqueOrder).then((list) => {
     searched += 1;
     return list.map((v) => ({ ...v, searched: true }));
   })));
 }
 const results = await Promise.allSettled(jobs);
 // 하루 검색 한도에 걸려 못 한 검색은 다음 차례에 다시 한다
-if (!allTechniques && searched === PER_RUN) data.nextTechnique = (turn + PER_RUN) % TECHNIQUE_SEARCHES.length;
+if (!allTechniques && searched === PER_RUN) {
+  data.nextTechnique = (turn + PER_RUN) % TECHNIQUE_SEARCHES.length;
+  if (data.nextTechnique < turn) data.techniqueLap = lap + 1;
+}
 for (const r of results) if (r.status === 'rejected') console.warn('건너뜀 -', r.reason.message);
 if (results.every((r) => r.status === 'rejected')) {
   console.error('아무 곳에서도 읽지 못해 목록을 그대로 둡니다.');
@@ -162,12 +169,13 @@ const sameTitle = (v) => `${v.channel}|${v.title.trim()}`;
 const titles = new Set(data.videos.map(sameTitle));
 for (const v of results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []))) {
   if (known.has(v.id)) continue;
-  const kind = classify(v.title, v.published) ?? (v.lesson ? classifyLesson(v.title) : v.searched ? classifySearchLesson(v.title) : null);
+  const t = v.title.normalize('NFKC');
+  const kind = classify(t, v.published) ?? (v.lesson ? classifyLesson(t) : v.searched ? classifySearchLesson(t) : null);
   if (!kind || (kind.common && titles.has(sameTitle(v)))) continue;
   titles.add(sameTitle(v));
   known.add(v.id);
   if (!key && !(await playable(v.id))) continue;
-  added.push({ id: v.id, ...(kind.common && { common: true }), type: TECH_CHANNELS.includes(v.channel) ? 'tech' : kind.type, title: v.title, channel: v.channel, athletes: kind.athletes, tech: techniquesIn(v.title), event: eventIn(v.title), published: v.published, added: today });
+  added.push({ id: v.id, ...(kind.common && { common: true }), type: TECH_CHANNELS.includes(v.channel) ? 'tech' : kind.type, title: v.title, channel: v.channel, athletes: kind.athletes, tech: techniquesIn(t), event: eventIn(t), published: v.published, added: today });
   console.log('추가 -', v.title);
 }
 data.videos = [...added, ...data.videos];
@@ -196,7 +204,7 @@ if (key) {
 }
 data.videos.sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''));
 // 기술 이름 규칙을 고치면 이미 있는 영상에도 적용한다. 직접 제목을 붙인 영상은 손으로 단 이름도 남긴다.
-for (const v of data.videos) v.tech = [...new Set([...(v.ko ? v.tech : []), ...techniquesIn(`${v.ko ?? ''} ${v.title}`)])];
+for (const v of data.videos) v.tech = [...new Set([...(v.ko ? v.tech : []), ...techniquesIn(`${v.ko ?? ''} ${v.title}`.normalize('NFKC'))])];
 data.techniques = techniqueNames;
 data.updated = today;
 data.checkedAt = new Date().toISOString();
