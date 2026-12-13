@@ -2211,9 +2211,29 @@
   "qj1F991LUTk",
   "4nFnXxHhyIM",
   "f2Pnup7eAG8",
-  "QU2EjzVwb2Q"
+  "QU2EjzVwb2Q",
+  "-L8QseWf4pE",
+  "wUGhhF8d8W4",
+  "QwL0orDzFS0",
+  "2EYkHJZlBLo",
+  "5cafgfaTFRU"
  ],
  "videos": [
+  {
+   "id": "9YzsGKCpigo",
+   "common": true,
+   "type": "tech",
+   "title": "업어치기 공략법 2탄 Morote seoi nage Guide Part 2",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-13",
+   "added": "2026-12-13",
+   "sec": 35
+  },
   {
    "id": "bnZC-uSKem4",
    "common": true,
@@ -3763,6 +3783,21 @@
    "published": "2026-11-09",
    "added": "2026-12-12",
    "sec": 46
+  },
+  {
+   "id": "8NavOWgOTnQ",
+   "common": true,
+   "type": "tech",
+   "title": "3 WAYS TO THROW A JUDO TECHNIQUE (TAI OTOSHI)#judo #judotraining #judomaster #sportmartialarts",
+   "channel": "DadBod Judo ",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2026-11-08",
+   "added": "2026-12-13",
+   "sec": 37
   },
   {
    "id": "9bRlMd_DX9o",
@@ -6974,6 +7009,21 @@
    "sec": 30
   },
   {
+   "id": "o3wpspohU5k",
+   "common": true,
+   "type": "tech",
+   "title": "The 🤴 of all judo throws! Uchimata, learn it here. Hundreds ￼of videos like this at jfloacademy.com.",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-07-14",
+   "added": "2026-12-13",
+   "sec": 312
+  },
+  {
    "id": "_Yo49WM6JEI",
    "common": true,
    "type": "tech",
@@ -7283,6 +7333,20 @@
    "published": "2026-06-29",
    "added": "2026-12-12",
    "sec": 827
+  },
+  {
+   "id": "UN-gOhw5agU",
+   "type": "match",
+   "title": "田嶋剛希  2026年 グランプリ青島",
+   "channel": "Nippon Judo Highlights 情熱の柔道",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "그랑프리 2026",
+   "published": "2026-06-28",
+   "added": "2026-12-13",
+   "sec": 37
   },
   {
    "id": "EhE-aCAr25U",
@@ -16718,6 +16782,20 @@
    "sec": 67
   },
   {
+   "id": "9BjFuWxtUcA",
+   "type": "match",
+   "title": "'세계 챔피언' 김하윤, U대회 제패‥김종훈은 '깜짝 금' (2025.07.26/뉴스데스크/MBC)",
+   "channel": "MBCNEWS",
+   "athletes": [
+    "김종훈"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2025-07-26",
+   "added": "2026-12-13",
+   "sec": 53
+  },
+  {
    "id": "8fn99uCIB2E",
    "common": true,
    "type": "tech",
@@ -24944,6 +25022,21 @@
    "published": "2024-10-01",
    "added": "2026-12-12",
    "sec": 55
+  },
+  {
+   "id": "DNgWHX3AhUk",
+   "common": true,
+   "type": "tech",
+   "title": "El tutorial de UCHI MATA que no sabias que necesitabas | Lunes técnico",
+   "channel": "Judo Gaman",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2024-09-30",
+   "added": "2026-12-13",
+   "sec": 934
   },
   {
    "id": "67_haOk-9Z4",
@@ -36806,6 +36899,21 @@
    "sec": 229
   },
   {
+   "id": "U437DVOau0k",
+   "common": true,
+   "type": "tech",
+   "title": "Uchi Mata Basic Tutorial [Uchi - Mata Mechanics Explained]",
+   "channel": "Just Judo",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2022-11-17",
+   "added": "2026-12-13",
+   "sec": 146
+  },
+  {
    "id": "craEvyLlmQE",
    "common": true,
    "type": "tech",
@@ -37828,6 +37936,21 @@
    "published": "2022-07-30",
    "added": "2026-12-12",
    "sec": 981
+  },
+  {
+   "id": "5uDZmhyckb0",
+   "common": true,
+   "type": "tech",
+   "title": "FREE LESSON: ULTIMATE UCHIMATA: GI - T-Step Uchimata",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2022-07-28",
+   "added": "2026-12-13",
+   "sec": 270
   },
   {
    "id": "e0wBYxFeZXM",
@@ -51828,6 +51951,18 @@
    "sec": 575
   },
   {
+   "id": "83q8c4Emuk8",
+   "type": "match",
+   "title": "2019年IH 柔道 男子 90kg級 1回戦 第7試合 三谷 （高松商業 香川）×田窪 （開星 島根）",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2020-04-23",
+   "added": "2026-12-13",
+   "sec": 290
+  },
+  {
    "id": "bk0OpYP0P-4",
    "common": true,
    "type": "tech",
@@ -56374,6 +56509,18 @@
    "sec": 256
   },
   {
+   "id": "egiPlezk1Qo",
+   "type": "match",
+   "title": "제22회 광명시장배 겸 회장배 유도대회 고등부-90kg 최준호 [흠이HEUM]",
+   "channel": "흠이유도tv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2019-05-13",
+   "added": "2026-12-13",
+   "sec": 166
+  },
+  {
    "id": "0HVHt_jJp3Y",
    "common": true,
    "type": "tech",
@@ -59399,6 +59546,20 @@
    "sec": 101
   },
   {
+   "id": "IizSFMj0Pi0",
+   "type": "match",
+   "title": "2017インターハイ柔道 90キロ級決勝 村尾VS新井",
+   "channel": "tomo sasa",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2017-08-10",
+   "added": "2026-12-13",
+   "sec": 113
+  },
+  {
    "id": "R0fuAQzC_7E",
    "common": true,
    "type": "tech",
@@ -59500,6 +59661,21 @@
    "published": "2017-04-02",
    "added": "2026-12-12",
    "sec": 109
+  },
+  {
+   "id": "XBYFsesDNm4",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Uchi Mata",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2017-01-19",
+   "added": "2026-12-13",
+   "sec": 256
   },
   {
    "id": "MQyXL8TCOnw",
@@ -61291,6 +61467,18 @@
    "sec": 67
   },
   {
+   "id": "-04kcX9n-Gk",
+   "type": "match",
+   "title": "2013부산시장배유도 90kg 안웅지2회전",
+   "channel": "awhdhdj",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2013-07-15",
+   "added": "2026-12-13",
+   "sec": 68
+  },
+  {
    "id": "mArn9CjlfcI",
    "type": "match",
    "title": "Ilias Iliadis (GRE) - Kyu-Won Lee (KOR) [-90kg]",
@@ -61620,7 +61808,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-13T04:59:51.289Z",
+ "checkedAt": "2026-12-13T09:02:41.948Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -61759,5 +61947,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 6
+ "nextTechnique": 12
 }
