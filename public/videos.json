@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2229,9 +2229,46 @@
   "XqX-TdPgLAQ",
   "P7bVEJImzo8",
   "1VusfHBmPGA",
-  "2m-Y9-liWNg"
+  "2m-Y9-liWNg",
+  "42Tup5raxys",
+  "Xf-EV0twtkE",
+  "latt07Mk6v4",
+  "1-TQt9KC3AE",
+  "ZkzeG8-TWnE",
+  "CBYYoCdoU-g",
+  "dTHq5MN2zcc"
  ],
  "videos": [
+  {
+   "id": "3o-P9Aqm_h0",
+   "common": true,
+   "type": "tech",
+   "title": "니 안다리가 안 되는 이유 | Why Every Ouchi Gari Tutorial on YouTube Is Wrong",
+   "channel": "HanpanTV",
+   "athletes": [],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2026-12-13",
+   "added": "2026-12-14",
+   "sec": 256
+  },
+  {
+   "id": "ju6Xu4La3cA",
+   "common": true,
+   "type": "tech",
+   "title": "양팔 업어치기 공략법 4탄 Morote seoi nage Guide Part4",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-13",
+   "added": "2026-12-14",
+   "sec": 33
+  },
   {
    "id": "jYSOiMbNOvM",
    "common": true,
@@ -10270,6 +10307,20 @@
    "sec": 57
   },
   {
+   "id": "RJtn7mSMt5c",
+   "type": "match",
+   "title": "🇯🇵 90kg Sanshiro MURAO VS 100kg Arai DOTA in All Japan Championship🥋 #judo #ijf #judolife #Tokyo",
+   "channel": "TD_Judoka",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-05-01",
+   "added": "2026-12-14",
+   "sec": 8
+  },
+  {
    "id": "I61aMBCosFQ",
    "common": true,
    "type": "tech",
@@ -10386,6 +10437,18 @@
    "published": "2026-04-28",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "gpejIMH3GM4",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 二回戦 川端倖明 国士舘(東京) vs 片山謙心 田村(福島)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-14",
+   "sec": 345
   },
   {
    "id": "nHl5BHjyPSI",
@@ -10984,6 +11047,18 @@
    "sec": 320
   },
   {
+   "id": "EqrjtvTxvZk",
+   "type": "match",
+   "title": "2026年 全日本選抜柔道体重別選手権大会・９0kg級　１回戦～決勝まで",
+   "channel": "柔道 練習、試合の動画",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-11",
+   "added": "2026-12-14",
+   "sec": 458
+  },
+  {
    "id": "ZLJ6yoYJIfE",
    "common": true,
    "type": "tech",
@@ -11132,6 +11207,21 @@
    "published": "2026-04-01",
    "added": "2026-12-12",
    "sec": 2131
+  },
+  {
+   "id": "GOJsJRiJD-Q",
+   "common": true,
+   "type": "tech",
+   "title": "Footsweep variations",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2026-03-29",
+   "added": "2026-12-14",
+   "sec": 1470
   },
   {
    "id": "K-byOEUPFns",
@@ -16712,6 +16802,21 @@
    "sec": 72
   },
   {
+   "id": "GMRNH9i_0gk",
+   "common": true,
+   "type": "tech",
+   "title": "Con este TUTORIAL vas a meter DE ASHI HARAI en todas las direcciones | Lunes técnico",
+   "channel": "Judo Gaman",
+   "athletes": [],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2025-09-22",
+   "added": "2026-12-14",
+   "sec": 926
+  },
+  {
    "id": "VxsTcQRbYGM",
    "common": true,
    "type": "tech",
@@ -18767,6 +18872,21 @@
    "sec": 482
   },
   {
+   "id": "z76Cf9girBo",
+   "common": true,
+   "type": "tech",
+   "title": "Full Masterclass For Gi Ashi Waza - Jflo Foot Sweeps",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2025-07-08",
+   "added": "2026-12-14",
+   "sec": 1743
+  },
+  {
    "id": "2ytTX2uFiN0",
    "common": true,
    "type": "tech",
@@ -20376,6 +20496,21 @@
    "published": "2025-05-29",
    "added": "2026-12-12",
    "sec": 151
+  },
+  {
+   "id": "_njuVjByOLo",
+   "common": true,
+   "type": "tech",
+   "title": "LEARN All Things Sasae Tsurikomi Ashi From Justin Flores",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2025-05-28",
+   "added": "2026-12-14",
+   "sec": 1423
   },
   {
    "id": "o63nI6Z3uj0",
@@ -24708,6 +24843,21 @@
    "sec": 32
   },
   {
+   "id": "hu7zBrOL3jA",
+   "common": true,
+   "type": "tech",
+   "title": "How To Master De Ashi Barai In The Gi - Justin Flores Foot Sweep",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2025-01-08",
+   "added": "2026-12-14",
+   "sec": 687
+  },
+  {
    "id": "uCZPr_GUCjY",
    "common": true,
    "type": "tech",
@@ -26031,6 +26181,18 @@
    "published": "2024-11-05",
    "added": "2026-12-12",
    "sec": 50
+  },
+  {
+   "id": "-dA2EJzrkOk",
+   "type": "match",
+   "title": "🥶60kg Vs. 90kg  Jonathan Yang Vs. Oleksandr Nyzhnyk #judo #jiujitsu",
+   "channel": "3 Yang Bros 양브로",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2024-11-04",
+   "added": "2026-12-14",
+   "sec": 13
   },
   {
    "id": "tu97KXFPvO4",
@@ -27424,6 +27586,21 @@
    "sec": 32
   },
   {
+   "id": "IarGbeV2YQo",
+   "common": true,
+   "type": "tech",
+   "title": "Foot Sweeps For BEGINNERS- Ashi Waza Drills",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2024-07-24",
+   "added": "2026-12-14",
+   "sec": 777
+  },
+  {
    "id": "tfAKIrjDfJg",
    "common": true,
    "type": "tech",
@@ -28666,6 +28843,21 @@
    "published": "2024-05-08",
    "added": "2026-12-12",
    "sec": 60
+  },
+  {
+   "id": "UICQu8ugk0c",
+   "common": true,
+   "type": "tech",
+   "title": "Start hitting a SASAE with these details #judo",
+   "channel": "JFLOJUDO",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2024-05-07",
+   "added": "2026-12-14",
+   "sec": 31
   },
   {
    "id": "7jt6IqxzHco",
@@ -40924,6 +41116,21 @@
    "sec": 62
   },
   {
+   "id": "mxsAhIh_RVU",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae-Tsurikomi-Ashi Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2022-04-04",
+   "added": "2026-12-14",
+   "sec": 199
+  },
+  {
    "id": "3yKimkwNGYE",
    "common": true,
    "type": "tech",
@@ -43643,6 +43850,21 @@
    "sec": 58
   },
   {
+   "id": "fpuiq5FcUnA",
+   "common": true,
+   "type": "tech",
+   "title": "Okuriashi Barai stepping details",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "모두걸기"
+   ],
+   "event": "",
+   "published": "2021-11-08",
+   "added": "2026-12-14",
+   "sec": 140
+  },
+  {
    "id": "Fc9rJV5CMik",
    "common": true,
    "type": "tech",
@@ -44374,6 +44596,21 @@
    "published": "2021-10-14",
    "added": "2026-12-12",
    "sec": 30
+  },
+  {
+   "id": "XVPHtl6l58c",
+   "common": true,
+   "type": "tech",
+   "title": "De-Ashi-Harai Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2021-10-13",
+   "added": "2026-12-14",
+   "sec": 260
   },
   {
    "id": "sTE1MmIo-0Y",
@@ -58957,6 +59194,21 @@
    "sec": 188
   },
   {
+   "id": "TUD2IRqMAOM",
+   "common": true,
+   "type": "tech",
+   "title": "Setup for Sasae Tsuri Komi Ashi",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2018-11-19",
+   "added": "2026-12-14",
+   "sec": 83
+  },
+  {
    "id": "Z_zXQWHNiVI",
    "common": true,
    "type": "tech",
@@ -62424,6 +62676,21 @@
    "sec": 259
   },
   {
+   "id": "b6QvivOXWxs",
+   "common": true,
+   "type": "tech",
+   "title": "Okuri Ashi Barai Tutorial - Drill Development",
+   "channel": "The Judo Coach",
+   "athletes": [],
+   "tech": [
+    "모두걸기"
+   ],
+   "event": "",
+   "published": "2014-07-08",
+   "added": "2026-12-14",
+   "sec": 345
+  },
+  {
    "id": "3AB0zPd4eI4",
    "type": "match",
    "title": "【男子90kg級決勝　吉田優也vsベイカー茉秋】平成26年全日本選抜柔道体重別選手権大会｜柔道チャンネル",
@@ -63570,7 +63837,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-13T10:37:52.479Z",
+ "checkedAt": "2026-12-13T16:17:28.591Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -63709,5 +63976,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 24
+ "nextTechnique": 30
 }
