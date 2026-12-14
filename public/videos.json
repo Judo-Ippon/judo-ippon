@@ -2248,9 +2248,27 @@
   "oZYqIZz1pcs",
   "e_JK5iR1t0o",
   "vP2qQJcNMT4",
-  "VvCT3Llb-O0"
+  "VvCT3Llb-O0",
+  "TcGrmnmnTFI",
+  "6ncU20hoI5w",
+  "Wwx-FpQVCfM"
  ],
  "videos": [
+  {
+   "id": "7Hp-m2AONv4",
+   "common": true,
+   "type": "tech",
+   "title": "元全日本強化選手！大山口柔道クラブ！代表、東陽子さんに、インフルエンサー長谷川拓也さんと内股を習いに行った日！",
+   "channel": "オカピーチャンネル",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-14",
+   "added": "2026-12-14",
+   "sec": 1141
+  },
   {
    "id": "EAwv51rIVpo",
    "common": true,
@@ -3246,20 +3264,6 @@
    "published": "2026-12-05",
    "added": "2026-12-12",
    "sec": 578
-  },
-  {
-   "id": "uT3Aw7_jP5s",
-   "type": "match",
-   "title": "🔥【柔道】90kg級の王者！村尾三四郎の圧倒的な強さ！東京2026",
-   "channel": "Judo Royal",
-   "athletes": [
-    "무라오 산시로"
-   ],
-   "tech": [],
-   "event": "도쿄 2026",
-   "published": "2026-12-05",
-   "ko": "무라오 산시로의 압도적인 강함",
-   "sec": 378
   },
   {
    "id": "UkA7NI47boQ",
@@ -4453,6 +4457,22 @@
    "published": "2026-11-11",
    "added": "2026-12-12",
    "sec": 9
+  },
+  {
+   "id": "mL_ucm0ufgY",
+   "common": true,
+   "type": "tech",
+   "title": "Grip tips for tsurikomi Goshi #judo #tsurikomigoshi",
+   "channel": "Seijuku Dan Judo",
+   "athletes": [],
+   "tech": [
+    "허리채기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-11-10",
+   "added": "2026-12-14",
+   "sec": 39
   },
   {
    "id": "NoeiasrgPOI",
@@ -44211,6 +44231,21 @@
    "sec": 94
   },
   {
+   "id": "yPDjCvXE78Y",
+   "common": true,
+   "type": "tech",
+   "title": "Tsurikomi-Goshi Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "허리채기"
+   ],
+   "event": "",
+   "published": "2021-11-02",
+   "added": "2026-12-14",
+   "sec": 409
+  },
+  {
    "id": "2Lqs1lpYRHA",
    "common": true,
    "type": "tech",
@@ -63008,6 +63043,21 @@
    "sec": 345
   },
   {
+   "id": "pa-Qc15p8ig",
+   "common": true,
+   "type": "tech",
+   "title": "Sodae Tsuri Komi Goshi Tutorial - Competition entry and Somersaulting Version",
+   "channel": "The Judo Coach",
+   "athletes": [],
+   "tech": [
+    "허리채기"
+   ],
+   "event": "",
+   "published": "2014-07-07",
+   "added": "2026-12-14",
+   "sec": 295
+  },
+  {
    "id": "3AB0zPd4eI4",
    "type": "match",
    "title": "【男子90kg級決勝　吉田優也vsベイカー茉秋】平成26年全日本選抜柔道体重別選手権大会｜柔道チャンネル",
@@ -64154,7 +64204,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-14T04:58:07.516Z",
+ "checkedAt": "2026-12-14T11:03:02.667Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -64293,5 +64343,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 36
+ "nextTechnique": 42
 }
