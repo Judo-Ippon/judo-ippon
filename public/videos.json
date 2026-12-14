@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2251,9 +2251,27 @@
   "VvCT3Llb-O0",
   "TcGrmnmnTFI",
   "6ncU20hoI5w",
-  "Wwx-FpQVCfM"
+  "Wwx-FpQVCfM",
+  "-YO1p2fohzE",
+  "-xesXZHb508",
+  "y2T29KM0cqI"
  ],
  "videos": [
+  {
+   "id": "_ED4ddj65pE",
+   "common": true,
+   "type": "tech",
+   "title": "깽깽이 허벅다리의 3가지 방법 | 쇼츠 298",
+   "channel": "화경유도관",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-14",
+   "added": "2026-12-15",
+   "sec": 56
+  },
   {
    "id": "7Hp-m2AONv4",
    "common": true,
@@ -34642,6 +34660,21 @@
    "sec": 153
   },
   {
+   "id": "zgBI4800BfU",
+   "common": true,
+   "type": "tech",
+   "title": "When and how to execute the most dynamic throw in Judo called “Utsuri goshi “",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "허리옮겨치기"
+   ],
+   "event": "",
+   "published": "2023-08-18",
+   "added": "2026-12-15",
+   "sec": 182
+  },
+  {
    "id": "NZvNntLMuEU",
    "common": true,
    "type": "tech",
@@ -42650,6 +42683,21 @@
    "published": "2022-01-17",
    "added": "2026-12-12",
    "sec": 378
+  },
+  {
+   "id": "mhDvbgs3_oA",
+   "common": true,
+   "type": "tech",
+   "title": "移腰 柔道　後の先　Utsuri Goshi Judo Counter Attack　清心館　滋賀県大津市",
+   "channel": "英語も学べる柔道教室 清心館 滋賀県大津市 Seishinkan Judo",
+   "athletes": [],
+   "tech": [
+    "허리옮겨치기"
+   ],
+   "event": "",
+   "published": "2022-01-15",
+   "added": "2026-12-15",
+   "sec": 104
   },
   {
    "id": "k4LbIUmWQ2k",
@@ -64204,7 +64252,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-14T11:03:02.667Z",
+ "checkedAt": "2026-12-14T16:49:45.187Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -64343,5 +64391,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 42
+ "nextTechnique": 48
 }
