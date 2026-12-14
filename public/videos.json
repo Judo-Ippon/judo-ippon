@@ -2242,9 +2242,30 @@
   "hkg96QNby0Y",
   "exArNYpE_Kc",
   "XpOye_UzooM",
-  "BRCfdutzols"
+  "BRCfdutzols",
+  "XapLcxDs_3c",
+  "KZksaOaAnVs",
+  "oZYqIZz1pcs",
+  "e_JK5iR1t0o",
+  "vP2qQJcNMT4",
+  "VvCT3Llb-O0"
  ],
  "videos": [
+  {
+   "id": "EAwv51rIVpo",
+   "common": true,
+   "type": "tech",
+   "title": "海老沼 匡「大内刈」／ EBINUMA Masashi ''O-uchi-gari''",
+   "channel": "KODOKAN",
+   "athletes": [],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2026-12-14",
+   "added": "2026-12-14",
+   "sec": 772
+  },
   {
    "id": "3o-P9Aqm_h0",
    "common": true,
@@ -6168,6 +6189,21 @@
    "published": "2026-10-06",
    "added": "2026-12-12",
    "sec": 1761
+  },
+  {
+   "id": "bv4BPrP1VhA",
+   "common": true,
+   "type": "tech",
+   "title": "El video tutorial de HANE GOSHI que estabas BUSCANDO | Lunes técnico",
+   "channel": "Judo Gaman",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2026-10-05",
+   "added": "2026-12-14",
+   "sec": 757
   },
   {
    "id": "Xd7EgrLsK14",
@@ -32382,6 +32418,21 @@
    "sec": 36
   },
   {
+   "id": "oYidm1e-39A",
+   "common": true,
+   "type": "tech",
+   "title": "Mastering EXPLOSIVE Hane Goshi: A Step-by-Step Tutorial for Judo Enthusiasts\"",
+   "channel": "DadBod Judo ",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2023-12-16",
+   "added": "2026-12-14",
+   "sec": 321
+  },
+  {
    "id": "S4_Qm2aVOrY",
    "common": true,
    "type": "tech",
@@ -44787,6 +44838,21 @@
    "sec": 625
   },
   {
+   "id": "7t2_f2dog_g",
+   "common": true,
+   "type": "tech",
+   "title": "Hane-Goshi Tips | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2021-10-10",
+   "added": "2026-12-14",
+   "sec": 323
+  },
+  {
    "id": "aWPnGn9dthM",
    "common": true,
    "type": "tech",
@@ -46331,6 +46397,21 @@
    "published": "2021-07-09",
    "added": "2026-12-12",
    "sec": 60
+  },
+  {
+   "id": "RBhUnoXPcTs",
+   "common": true,
+   "type": "tech",
+   "title": "How to make one step Hane Goshi work for you",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2021-07-06",
+   "added": "2026-12-14",
+   "sec": 170
   },
   {
    "id": "boyruuG6TXw",
@@ -55363,6 +55444,21 @@
    "sec": 443
   },
   {
+   "id": "UpfmXDrD05U",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Hane Goshi",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2020-02-10",
+   "added": "2026-12-14",
+   "sec": 374
+  },
+  {
    "id": "wrVJNKF3gik",
    "common": true,
    "type": "tech",
@@ -61963,6 +62059,21 @@
    "sec": 222
   },
   {
+   "id": "DyRx9JJCJQg",
+   "common": true,
+   "type": "tech",
+   "title": "How to do a Judo Throw Hip Toss: Hane Goshi",
+   "channel": "fightTIPS",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2016-07-12",
+   "added": "2026-12-14",
+   "sec": 124
+  },
+  {
    "id": "lL01DcOXJp0",
    "common": true,
    "type": "tech",
@@ -64043,7 +64154,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-13T22:21:51.161Z",
+ "checkedAt": "2026-12-14T04:58:07.516Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
