@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2271,7 +2271,10 @@
   "O5R77n1JEt4",
   "g9yRorlzn_A",
   "IvGDGhc08Vk",
-  "u58liMFOTUQ"
+  "u58liMFOTUQ",
+  "4-Dzcffjq1k",
+  "3Lt1lFOw3zs",
+  "zVN5HrKT42I"
  ],
  "videos": [
   {
@@ -3095,6 +3098,18 @@
    "sec": 78
   },
   {
+   "id": "mS9YJCb8RjE",
+   "type": "match",
+   "title": "🇸🇳 DACOSTA VS 🇷🇴 CRET | -90 KG | TOKYO GRAND SLAM 2026 #judo #judothrows #judolife #judoka",
+   "channel": "judothr",
+   "athletes": [],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-05",
+   "added": "2026-12-16",
+   "sec": 11
+  },
+  {
    "id": "ywhofBqltwI",
    "type": "match",
    "title": "Goki TAJIMA  -90  SILVER MEDAL  Tokyo Grand Slam 2026",
@@ -3534,6 +3549,20 @@
    "published": "2026-12-04",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "B_IGgcz4788",
+   "type": "match",
+   "title": "Sanshiro Murao Ippon 🔥 World Championships Baku 2026 #judo #ippon",
+   "channel": "Master Judo Lab",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "바쿠 세계선수권 2026",
+   "published": "2026-12-03",
+   "added": "2026-12-16",
+   "sec": 6
   },
   {
    "id": "VmOFPr7r1LQ",
@@ -14476,6 +14505,18 @@
    "sec": 30
   },
   {
+   "id": "aVS-NXF9kIM",
+   "type": "match",
+   "title": "【BS11】男子準決勝90kg級 増山香補vs徳持英隼「2025年度 講道館杯全日本柔道体重別選手権大会」Kodokan Cup（2025年11月2日）",
+   "channel": "全国無料テレビ BS11",
+   "athletes": [],
+   "tech": [],
+   "event": "고도칸컵 2025",
+   "published": "2025-11-28",
+   "added": "2026-12-16",
+   "sec": 980
+  },
+  {
    "id": "3CETBTilINU",
    "common": true,
    "type": "tech",
@@ -17592,6 +17633,18 @@
    "published": "2025-09-03",
    "added": "2026-12-12",
    "sec": 481
+  },
+  {
+   "id": "GS0ghwDXGfc",
+   "type": "match",
+   "title": "2022年IH 柔道 男子 個人 90kg級 1回戦 武田颯弥 開志国際(新潟) vs 上田夏也人 東海大相模(神奈川)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2025-09-02",
+   "added": "2026-12-16",
+   "sec": 89
   },
   {
    "id": "YS51c-M4lIM",
@@ -27692,6 +27745,20 @@
    "sec": 153
   },
   {
+   "id": "puntwWZ9Mpo",
+   "type": "match",
+   "title": "柔道男子90キロ級　村尾三四郎 銀メダル獲得！　残り4秒で一本奪われ金メダルに届かず、日本柔道5日連続のメダル獲得【パリ五輪】｜TBS NEWS DIG",
+   "channel": "TBS NEWS DIG Powered by JNN",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2024-07-31",
+   "added": "2026-12-16",
+   "sec": 30
+  },
+  {
    "id": "EE4SkHT6MMQ",
    "common": true,
    "type": "tech",
@@ -30572,6 +30639,22 @@
    "published": "2024-03-11",
    "added": "2026-12-12",
    "sec": 34
+  },
+  {
+   "id": "kWLOxY58_P8",
+   "type": "tech",
+   "title": "O-soto-gari / 大外刈🔥 MURAO🇯🇵",
+   "channel": "Do Judo 柔道",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2024-03-10",
+   "added": "2026-12-16",
+   "sec": 14
   },
   {
    "id": "TZB8AncQEI0",
@@ -41647,6 +41730,18 @@
    "published": "2022-04-06",
    "added": "2026-12-12",
    "sec": 45
+  },
+  {
+   "id": "C1sn04_5J2Q",
+   "type": "match",
+   "title": "2022選抜体重別　男子90kg級　決勝戦　Final　増山　香補K. MASHIYAMA - 田嶋　剛希G. TAJIMA",
+   "channel": "全柔連TV",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2022-04-05",
+   "added": "2026-12-16",
+   "sec": 1046
   },
   {
    "id": "RCRSWA-3dvw",
@@ -55399,6 +55494,18 @@
    "sec": 129
   },
   {
+   "id": "hznKq3JoT3o",
+   "type": "match",
+   "title": "2014年IH 柔道 男子個人 90kg級 2回戦 釘丸将太（国士舘）×高木育純（神戸国際大付）",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2020-03-13",
+   "added": "2026-12-16",
+   "sec": 259
+  },
+  {
    "id": "O4_8hvmULGo",
    "common": true,
    "type": "tech",
@@ -57907,6 +58014,18 @@
    "sec": 637
   },
   {
+   "id": "-aSg2g5qUeE",
+   "type": "match",
+   "title": "全日本学生柔道体重別選手権 2019  90kg 準々決勝 増山 vs 杢 Judo",
+   "channel": "World Judo",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2019-10-03",
+   "added": "2026-12-16",
+   "sec": 157
+  },
+  {
    "id": "D8TUGXaqwdk",
    "common": true,
    "type": "tech",
@@ -59541,6 +59660,18 @@
    "sec": 653
   },
   {
+   "id": "8bGw31IwGJI",
+   "type": "match",
+   "title": "全日本選抜柔道体重別 2019  90kg 1回戦 長澤vs深山 JUDO",
+   "channel": "World Judo",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2019-04-08",
+   "added": "2026-12-16",
+   "sec": 483
+  },
+  {
    "id": "rEGLtjoeRK4",
    "type": "match",
    "title": "全日本選抜柔道体重別 2019  90kg 1回戦 ベイカーvs田嶋 JUDO",
@@ -59955,6 +60086,20 @@
    "sec": 35
   },
   {
+   "id": "rJ0W-dt7HMQ",
+   "type": "match",
+   "title": "柔道 JUDO GRAND SLAM OSAKA 2018 Men 90kg Second Round N MAJDOV vs S MUKAI グランドスラム大阪",
+   "channel": "World Judo",
+   "athletes": [
+    "마이도프"
+   ],
+   "tech": [],
+   "event": "그랜드슬램 2018",
+   "published": "2018-12-05",
+   "added": "2026-12-16",
+   "sec": 233
+  },
+  {
    "id": "qe2HjuoPoyM",
    "common": true,
    "type": "tech",
@@ -60085,6 +60230,20 @@
    "published": "2018-11-12",
    "added": "2026-12-12",
    "sec": 251
+  },
+  {
+   "id": "F_nrNu_y_nk",
+   "type": "match",
+   "title": "講道館杯 2018 男子90kg準決勝 田嶋vs村尾 柔道 JUDO",
+   "channel": "World Judo",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "고도칸컵 2018",
+   "published": "2018-11-05",
+   "added": "2026-12-16",
+   "sec": 356
   },
   {
    "id": "M4zLz3n_NvU",
@@ -62470,6 +62629,18 @@
    "sec": 109
   },
   {
+   "id": "1s8dququkrE",
+   "type": "match",
+   "title": "Grand Slam Baku 2017 Final BOZBAYEV, Islam (KAZ) MEHDIYEV, Mammadali (AZE) -90kg",
+   "channel": "JUDO Champion",
+   "athletes": [],
+   "tech": [],
+   "event": "바쿠 그랜드슬램 2017",
+   "published": "2017-03-13",
+   "added": "2026-12-16",
+   "sec": 61
+  },
+  {
    "id": "XBYFsesDNm4",
    "common": true,
    "type": "tech",
@@ -64775,7 +64946,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-15T10:55:11.919Z",
+ "checkedAt": "2026-12-15T16:48:24.497Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -64914,5 +65085,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 66
+ "nextTechnique": 1,
+ "techniqueLap": 1
 }
