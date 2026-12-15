@@ -2270,9 +2270,40 @@
   "_A-4OpSVi1Q",
   "O5R77n1JEt4",
   "g9yRorlzn_A",
-  "IvGDGhc08Vk"
+  "IvGDGhc08Vk",
+  "u58liMFOTUQ"
  ],
  "videos": [
+  {
+   "id": "FSz9euy6NZs",
+   "type": "match",
+   "title": "90㎏級2位 田嶋剛希（パーク24） グランドスラム東京2026",
+   "channel": "柔道 練習、試合の動画",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-15",
+   "added": "2026-12-15",
+   "sec": 349
+  },
+  {
+   "id": "KIn4Q_xXFGM",
+   "common": true,
+   "type": "tech",
+   "title": "実戦的な入り方｜ななめから入る大外落②#柔道 #大外落 #大外刈 #足の運び方 #柔道技解説 #実戦技術 #試合で使える技 #柔道上達 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기",
+    "밭다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-15",
+   "added": "2026-12-15",
+   "sec": 31
+  },
   {
    "id": "_ED4ddj65pE",
    "common": true,
@@ -11257,6 +11288,21 @@
    "sec": 72
   },
   {
+   "id": "s54DRlvSeYg",
+   "common": true,
+   "type": "tech",
+   "title": "judo osaekomi waza techniques #judo",
+   "channel": "Dmitriy Jung",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2026-04-05",
+   "added": "2026-12-15",
+   "sec": 42
+  },
+  {
    "id": "mbIVPEUdszk",
    "common": true,
    "type": "tech",
@@ -12338,6 +12384,21 @@
    "sec": 313
   },
   {
+   "id": "Z-JQJVDc-rQ",
+   "common": true,
+   "type": "tech",
+   "title": "Tutorial: Pins: Yoko Shiho Gatame",
+   "channel": "Oak Lawn Judo",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2026-02-22",
+   "added": "2026-12-15",
+   "sec": 32
+  },
+  {
    "id": "pnT7pmcQzoY",
    "common": true,
    "type": "tech",
@@ -12352,6 +12413,36 @@
    "published": "2026-02-22",
    "added": "2026-12-12",
    "sec": 147
+  },
+  {
+   "id": "rak4zyUJjyc",
+   "common": true,
+   "type": "tech",
+   "title": "Tutorial: Pins: Kesa Gatame",
+   "channel": "Oak Lawn Judo",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2026-02-21",
+   "added": "2026-12-15",
+   "sec": 54
+  },
+  {
+   "id": "3TDgtyELefs",
+   "common": true,
+   "type": "tech",
+   "title": "Tutorial: Pins: Mune Gatame",
+   "channel": "Oak Lawn Judo",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2026-02-21",
+   "added": "2026-12-15",
+   "sec": 53
   },
   {
    "id": "fhAAJzdtFxc",
@@ -24040,6 +24131,21 @@
    "sec": 356
   },
   {
+   "id": "O528n7iiECE",
+   "common": true,
+   "type": "tech",
+   "title": "How to Escape the WORST Judo Pin",
+   "channel": "Stephan Kesting",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2025-02-07",
+   "added": "2026-12-15",
+   "sec": 58
+  },
+  {
    "id": "Il5XR4UHE3c",
    "common": true,
    "type": "tech",
@@ -29679,6 +29785,21 @@
    "sec": 60
   },
   {
+   "id": "zy_0XpBpDbY",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Kami-Shiho-Gatame | Upper Four Quarters | 上四方固 | North-South Position",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2024-04-08",
+   "added": "2026-12-15",
+   "sec": 395
+  },
+  {
    "id": "xhm5XNv_7xQ",
    "type": "match",
    "title": "【優勝】ラシャ・べカウリ選手 グランドスラム・トビリシ2024　90㎏級",
@@ -35210,6 +35331,21 @@
    "sec": 882
   },
   {
+   "id": "AABcN-lL9_Y",
+   "common": true,
+   "type": "tech",
+   "title": "Shime Waza || Strangulation Techniques",
+   "channel": "The Judo Way of Life",
+   "athletes": [],
+   "tech": [
+    "조르기"
+   ],
+   "event": "",
+   "published": "2023-07-30",
+   "added": "2026-12-15",
+   "sec": 282
+  },
+  {
    "id": "jui0wmL1ieI",
    "common": true,
    "type": "tech",
@@ -39616,6 +39752,21 @@
    "sec": 577
   },
   {
+   "id": "kmjWkA9LNz4",
+   "common": true,
+   "type": "tech",
+   "title": "HOLD emale Judo | Advanced Armbar Technique | Juji-Gatame Step-by-Step Tutorial\"",
+   "channel": "Female Judo",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2022-09-12",
+   "added": "2026-12-15",
+   "sec": 522
+  },
+  {
    "id": "IO9HY10Eu0I",
    "common": true,
    "type": "tech",
@@ -41043,6 +41194,21 @@
    "sec": 664
   },
   {
+   "id": "Elcr9cD8Es4",
+   "common": true,
+   "type": "tech",
+   "title": "Coach Crosby's Judo 101: Basic Shime-waza \" Strangulation techniques or Choke locks \"",
+   "channel": "Coach Crosby-Martial arts & Life",
+   "athletes": [],
+   "tech": [
+    "조르기"
+   ],
+   "event": "",
+   "published": "2022-05-06",
+   "added": "2026-12-15",
+   "sec": 629
+  },
+  {
    "id": "HoFDgmZC7VY",
    "common": true,
    "type": "tech",
@@ -42407,6 +42573,21 @@
    "published": "2022-02-16",
    "added": "2026-12-12",
    "sec": 57
+  },
+  {
+   "id": "1w3ADRm_L-s",
+   "common": true,
+   "type": "tech",
+   "title": "How to apply a simple and fast choke that presents itself all the time.",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "조르기"
+   ],
+   "event": "",
+   "published": "2022-02-15",
+   "added": "2026-12-15",
+   "sec": 197
   },
   {
    "id": "zEmRLNpS2j8",
@@ -52674,6 +52855,21 @@
    "sec": 59
   },
   {
+   "id": "0l70wbGh_Ek",
+   "common": true,
+   "type": "tech",
+   "title": "Shime Waza Details Following by Charline Van Snick",
+   "channel": "JudoFanatics",
+   "athletes": [],
+   "tech": [
+    "조르기"
+   ],
+   "event": "",
+   "published": "2020-08-02",
+   "added": "2026-12-15",
+   "sec": 99
+  },
+  {
    "id": "M9_7De6A1kk",
    "common": true,
    "type": "tech",
@@ -59699,6 +59895,21 @@
    "sec": 202
   },
   {
+   "id": "w6LP2gsNHU4",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Chocking Techniques Shime Waza Self Defense",
+   "channel": "Morley Coaching",
+   "athletes": [],
+   "tech": [
+    "조르기"
+   ],
+   "event": "",
+   "published": "2018-12-13",
+   "added": "2026-12-15",
+   "sec": 548
+  },
+  {
    "id": "ay9YFoiv9vE",
    "common": true,
    "type": "tech",
@@ -60348,6 +60559,21 @@
    "published": "2018-08-30",
    "added": "2026-12-12",
    "sec": 172
+  },
+  {
+   "id": "ax6iWncqawg",
+   "common": true,
+   "type": "tech",
+   "title": "Juji Gatame Tutorial - Understanding the basics",
+   "channel": "The Judo Coach",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2018-08-29",
+   "added": "2026-12-15",
+   "sec": 911
   },
   {
    "id": "RFcyJQasWYI",
@@ -64549,7 +64775,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-15T04:48:20.569Z",
+ "checkedAt": "2026-12-15T10:55:11.919Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -64688,5 +64914,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 60
+ "nextTechnique": 66
 }
