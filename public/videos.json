@@ -2260,7 +2260,17 @@
   "97WlKm5JTOU",
   "959BJurA144",
   "Zp8dzvSB_V8",
-  "i4gAzMYsnIo"
+  "i4gAzMYsnIo",
+  "0Ayh8ydSJHE",
+  "EJ8Bar6Wsw4",
+  "bZjsdv3FPpQ",
+  "yIWURStNA_k",
+  "3WIbrVGMdgQ",
+  "h0-bIFcVbIM",
+  "_A-4OpSVi1Q",
+  "O5R77n1JEt4",
+  "g9yRorlzn_A",
+  "IvGDGhc08Vk"
  ],
  "videos": [
   {
@@ -2532,6 +2542,18 @@
    "published": "2026-12-09",
    "added": "2026-12-12",
    "sec": 76
+  },
+  {
+   "id": "o4dX5MVnnUA",
+   "type": "match",
+   "title": "3670 🛑 90kg  JAYNE  John USA   Yuko 🛑 Tokyo Grand Slam 2026  1",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-08",
+   "added": "2026-12-15",
+   "sec": 5
   },
   {
    "id": "16v3pGijH_Y",
@@ -3040,6 +3062,20 @@
    "published": "2026-12-06",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "ywhofBqltwI",
+   "type": "match",
+   "title": "Goki TAJIMA  -90  SILVER MEDAL  Tokyo Grand Slam 2026",
+   "channel": "Championship Judo ",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-05",
+   "added": "2026-12-15",
+   "sec": 1285
   },
   {
    "id": "ptx-fEqDZYw",
@@ -5179,6 +5215,21 @@
    "published": "2026-10-17",
    "added": "2026-12-12",
    "sec": 940
+  },
+  {
+   "id": "YwdPdAbvKIg",
+   "common": true,
+   "type": "tech",
+   "title": "\"Competition\" Tani Otoshi: The Safe Way to Drill Judo's Most Dangerous Throw!",
+   "channel": "Judo With Nifo",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2026-10-16",
+   "added": "2026-12-15",
+   "sec": 45
   },
   {
    "id": "xYL-aNAl600",
@@ -12239,6 +12290,21 @@
    "published": "2026-02-26",
    "added": "2026-12-12",
    "sec": 902
+  },
+  {
+   "id": "WazQARHvSsc",
+   "common": true,
+   "type": "tech",
+   "title": "How to break the sleeve grip in Judo | Grip Fighting Basics 🥋 | David Muzhikian #blackbelt #judo",
+   "channel": "David Muzhikian",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-02-25",
+   "added": "2026-12-15",
+   "sec": 50
   },
   {
    "id": "GgJMWwSYxtQ",
@@ -40419,6 +40485,21 @@
    "sec": 775
   },
   {
+   "id": "6HhxKJBC5Co",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Tani Otoshi more effectively without breaking uke’s leg",
+   "channel": "Nick Yonezuka - Cranford JKC",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2022-06-10",
+   "added": "2026-12-15",
+   "sec": 341
+  },
+  {
    "id": "yCf6vh8O3kc",
    "common": true,
    "type": "tech",
@@ -42749,6 +42830,21 @@
    "sec": 43
   },
   {
+   "id": "-gDHA6XrABM",
+   "common": true,
+   "type": "tech",
+   "title": "Tani-Otoshi Variations | Riki Judo Dojo",
+   "channel": "Riki Judo Dojo",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2022-01-17",
+   "added": "2026-12-15",
+   "sec": 293
+  },
+  {
    "id": "x-2ojeg15fM",
    "common": true,
    "type": "tech",
@@ -44236,6 +44332,21 @@
    "published": "2021-11-07",
    "added": "2026-12-12",
    "sec": 173
+  },
+  {
+   "id": "dee8cgWHq7g",
+   "common": true,
+   "type": "tech",
+   "title": "【柔道寝技】相手が腹這いで足を開いている時の返し方を説明しました！",
+   "channel": "奥襟部長",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2021-11-06",
+   "added": "2026-12-15",
+   "sec": 139
   },
   {
    "id": "xQTmMGrPQyk",
@@ -53979,6 +54090,21 @@
    "sec": 33
   },
   {
+   "id": "7IFw6GZHPXQ",
+   "common": true,
+   "type": "tech",
+   "title": "6 Essential Newaza Training Tips - Neil Adams - 9th Dan",
+   "channel": "Neil Adams Judo",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2020-05-06",
+   "added": "2026-12-15",
+   "sec": 667
+  },
+  {
    "id": "LmLT9RTPs9U",
    "common": true,
    "type": "tech",
@@ -62133,6 +62259,21 @@
    "sec": 256
   },
   {
+   "id": "TZigxjbTY0Y",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Tani Otoshi",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2017-01-12",
+   "added": "2026-12-15",
+   "sec": 306
+  },
+  {
    "id": "MQyXL8TCOnw",
    "common": true,
    "type": "tech",
@@ -64408,7 +64549,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-14T22:20:56.757Z",
+ "checkedAt": "2026-12-15T04:48:20.569Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -64547,5 +64688,5 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 54
+ "nextTechnique": 60
 }
