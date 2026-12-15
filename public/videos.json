@@ -2274,7 +2274,21 @@
   "u58liMFOTUQ",
   "4-Dzcffjq1k",
   "3Lt1lFOw3zs",
-  "zVN5HrKT42I"
+  "zVN5HrKT42I",
+  "qwoyNOaDbfY",
+  "QGNKAe9C8wY",
+  "jUVAtOSGDyo",
+  "Mu5W0rG9q5M",
+  "d3M1uK_A9S8",
+  "sYWlMaUPBTA",
+  "M0L-0iAjgE4",
+  "AQJUtHm7vlo",
+  "baULjVCmFgw",
+  "4GeBjr75IQA",
+  "lr-7OKH4AC0",
+  "Rx8YNVNJZkk",
+  "CjZkVTt89Ww",
+  "Ea4o_GmEnOo"
  ],
  "videos": [
   {
@@ -2306,6 +2320,36 @@
    "published": "2026-12-15",
    "added": "2026-12-15",
    "sec": 31
+  },
+  {
+   "id": "3khNy6FhK94",
+   "common": true,
+   "type": "tech",
+   "title": "🥋 MASTER THE UCHIMATA! 🔥 The Ultimate Judo Throw Tutorial 🤯",
+   "channel": "🥋 IPPONVANTA",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-14",
+   "added": "2026-12-16",
+   "sec": 61
+  },
+  {
+   "id": "tYwjt22HGHE",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae Tutorial!!! #judo #tutorial #viral #fy #fyp",
+   "channel": "Judo.089",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2026-12-14",
+   "added": "2026-12-16",
+   "sec": 43
   },
   {
    "id": "_ED4ddj65pE",
@@ -3752,6 +3796,22 @@
    "sec": 33
   },
   {
+   "id": "ux9Q7ugYw-M",
+   "common": true,
+   "type": "tech",
+   "title": "👀Ippon Seoi Nage TUTORIAL | Кочерга, через плечо вставкой — в одном видео👆",
+   "channel": "JudoJV",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2026-11-28",
+   "added": "2026-12-16",
+   "sec": 301
+  },
+  {
    "id": "GdTj3VSIUEE",
    "type": "match",
    "title": "Goki TAJIMA 🇯🇵 🆚️ Nurbek MURTOZOEV 🇺🇿 | quarter-final /-90kg | World Championships 2025  Mixed Teams",
@@ -3931,6 +3991,21 @@
    "published": "2026-11-25",
    "added": "2026-12-12",
    "sec": 13
+  },
+  {
+   "id": "zlWCYbYECZw",
+   "common": true,
+   "type": "tech",
+   "title": "Seoi-nage Explained: How to Throw for Ippon (Judo Shoulder Throw, 2025 Rules)",
+   "channel": "Judo AI Ippon",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-11-24",
+   "added": "2026-12-16",
+   "sec": 444
   },
   {
    "id": "7v1OaAyD8xw",
@@ -7281,6 +7356,21 @@
    "sec": 31
   },
   {
+   "id": "aObCo6zxQl0",
+   "common": true,
+   "type": "tech",
+   "title": "Mastering Kata Guruma | Judo Throw Tutorial with Sensei James",
+   "channel": "40 & FIGHTING",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-09-02",
+   "added": "2026-12-16",
+   "sec": 442
+  },
+  {
    "id": "3WDxJ_HaKwQ",
    "common": true,
    "type": "tech",
@@ -7811,6 +7901,21 @@
    "published": "2026-08-18",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "UFL2Qova9mc",
+   "common": true,
+   "type": "tech",
+   "title": "Drop Seoi Nage Tutorial | Basic Judo Technique",
+   "channel": "Judo Intelligence: Coaching, Talent & Culture",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-08-17",
+   "added": "2026-12-16",
+   "sec": 78
   },
   {
    "id": "Vi-Mhm7a60Q",
@@ -8494,6 +8599,21 @@
    "sec": 30
   },
   {
+   "id": "mw7Kf5MMBsU",
+   "common": true,
+   "type": "tech",
+   "title": "Master Seoi Nage: The Ultimate Step-by-Step Guide #shorts",
+   "channel": "Skool Judo",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-07-14",
+   "added": "2026-12-16",
+   "sec": 46
+  },
+  {
    "id": "o3wpspohU5k",
    "common": true,
    "type": "tech",
@@ -8679,6 +8799,21 @@
    "published": "2026-07-08",
    "added": "2026-12-12",
    "sec": 34
+  },
+  {
+   "id": "i-WBDcGw6HE",
+   "common": true,
+   "type": "tech",
+   "title": "How to do a Modern Kata Guruma / Yoko Otoshi without grabbing the legs (Full Version)",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2026-07-06",
+   "added": "2026-12-16",
+   "sec": 470
   },
   {
    "id": "VLCN_BumugI",
@@ -9091,6 +9226,21 @@
    "published": "2026-06-24",
    "added": "2026-12-12",
    "sec": 1514
+  },
+  {
+   "id": "JUtHwcymYxE",
+   "common": true,
+   "type": "tech",
+   "title": "Coach Crosby's Judo 101: Morote Seoi-nage Tutorial. ",
+   "channel": "Coach Crosby-Martial arts & Life",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-06-23",
+   "added": "2026-12-16",
+   "sec": 186
   },
   {
    "id": "6SsKKFgmJTo",
@@ -12502,6 +12652,22 @@
    "sec": 396
   },
   {
+   "id": "60CEw37CvJU",
+   "common": true,
+   "type": "tech",
+   "title": "Ippon Seoi Nage Judo Throw Tutorial |  One-Arm Shoulder Throw | Yellow Belt Throw Lesson 4",
+   "channel": "Kodokwai Judo Club",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2026-02-20",
+   "added": "2026-12-16",
+   "sec": 193
+  },
+  {
    "id": "uFrIj2c8sRo",
    "common": true,
    "type": "tech",
@@ -15748,6 +15914,22 @@
    "published": "2025-11-09",
    "added": "2026-12-12",
    "sec": 1186
+  },
+  {
+   "id": "TmP-qHcJAH4",
+   "common": true,
+   "type": "tech",
+   "title": "Ippon Seoi Nage Tutorial  #sambo  #judolife #seoinage",
+   "channel": "Taylor Weber",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2025-11-08",
+   "added": "2026-12-16",
+   "sec": 83
   },
   {
    "id": "qByQmnj05-E",
@@ -64946,7 +65128,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-15T16:48:24.497Z",
+ "checkedAt": "2026-12-15T22:27:41.960Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -65085,6 +65267,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 1,
+ "nextTechnique": 7,
  "techniqueLap": 1
 }
