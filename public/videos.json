@@ -2288,7 +2288,19 @@
   "lr-7OKH4AC0",
   "Rx8YNVNJZkk",
   "CjZkVTt89Ww",
-  "Ea4o_GmEnOo"
+  "Ea4o_GmEnOo",
+  "Io8HE5lG3io",
+  "fCP-X1uxcKw",
+  "1O43mlYchkA",
+  "Rbv62VMrzrs",
+  "dH84zKcJG00",
+  "mFffiBIlbQI",
+  "NwbhkH4qT20",
+  "t3S_-ZOH020",
+  "8WLOSf__jCI",
+  "Bn8ncHJfjso",
+  "Cb7njZnp_dc",
+  "PoiQLktvJy0"
  ],
  "videos": [
   {
@@ -4088,6 +4100,21 @@
    "sec": 30
   },
   {
+   "id": "FFwUY7YsMX8",
+   "common": true,
+   "type": "tech",
+   "title": "Uchi-mata Explained: Kuzushi, Tsukuri and Kake (Judo Inner Thigh Throw)",
+   "channel": "Judo AI Waza",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-11-22",
+   "added": "2026-12-16",
+   "sec": 466
+  },
+  {
    "id": "Nr-RUavP5ZU",
    "type": "match",
    "title": "Judo Landesliga 2026 JC Velen-Reken - JC Kaizen Gelsenkirchen - 09. -90kg",
@@ -4284,6 +4311,21 @@
    "published": "2026-11-18",
    "added": "2026-12-12",
    "sec": 39
+  },
+  {
+   "id": "jkWcIfP2Z_g",
+   "common": true,
+   "type": "tech",
+   "title": "Tai-Otoshi Common Mistake:Wrong Kuzushi Direction | Judo # #judo #judotraining #taiotoshi #judocoach",
+   "channel": "Smart Judo",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2026-11-17",
+   "added": "2026-12-16",
+   "sec": 30
   },
   {
    "id": "3V9Ki2wg-D8",
@@ -5203,6 +5245,21 @@
    "published": "2026-10-24",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "wFKxWk6KI9k",
+   "common": true,
+   "type": "tech",
+   "title": "🥋 TAI OTOSHI | Master the Technique",
+   "channel": "El Idrissi Judo Academy",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2026-10-22",
+   "added": "2026-12-16",
+   "sec": 50
   },
   {
    "id": "ahztUPI4xqA",
@@ -6725,6 +6782,21 @@
    "published": "2026-10-01",
    "added": "2026-12-12",
    "sec": 59
+  },
+  {
+   "id": "82fZZIMgn3A",
+   "common": true,
+   "type": "tech",
+   "title": "Secretos detrás de un uchi-mata Japonés",
+   "channel": "Judoka project",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-09-29",
+   "added": "2026-12-16",
+   "sec": 659
   },
   {
    "id": "rxq5nNQJo2w",
@@ -15523,6 +15595,23 @@
    "published": "2025-11-16",
    "added": "2026-12-12",
    "sec": 86
+  },
+  {
+   "id": "6HpZgPbo1ig",
+   "common": true,
+   "type": "tech",
+   "title": "Private Lesson With 2x Judo Olympian Colton Brown: grip fighting, tai otoshi, & sasae",
+   "channel": "Student 1st Martial Arts",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기",
+    "발목받치기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2025-11-15",
+   "added": "2026-12-16",
+   "sec": 3701
   },
   {
    "id": "8cZQyv_vpVE",
@@ -65128,7 +65217,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-15T22:27:41.960Z",
+ "checkedAt": "2026-12-16T03:52:22.279Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -65267,6 +65356,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 7,
+ "nextTechnique": 13,
  "techniqueLap": 1
 }
