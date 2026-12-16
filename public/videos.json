@@ -2324,7 +2324,17 @@
   "jOXfMNO4uPc",
   "9J-dpVxHOmY",
   "N5em6-y_XRY",
-  "zhyqYVhV4m4"
+  "zhyqYVhV4m4",
+  "SrD2z8Dm6uQ",
+  "6kQeNdWT9ic",
+  "2K2qJ_WEjAw",
+  "R34zzZPNRic",
+  "J0JCED0E0_8",
+  "F26VYdX8DjE",
+  "crAgTzACrQ8",
+  "w2Kej7P7r-0",
+  "HpsYwiBWCPQ",
+  "WPshzccqkVs"
  ],
  "videos": [
   {
@@ -7410,6 +7420,21 @@
    "sec": 398
   },
   {
+   "id": "hxZjvmCXGps",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae Tsuri Komi Ashi Judo Throw Tutorial | Lifting Pulling Ankle Block | Yellow Belt Throw Lesson 8",
+   "channel": "Kodokwai Judo Club",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2026-09-05",
+   "added": "2026-12-17",
+   "sec": 51
+  },
+  {
    "id": "taoMO-1n2wo",
    "common": true,
    "type": "tech",
@@ -11277,6 +11302,21 @@
    "sec": 8
   },
   {
+   "id": "FH-szFa4FNU",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae Tsurikomi Ashi Explained – Kuzushi & Entry Masterclass",
+   "channel": "Jukido Academy",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2026-04-22",
+   "added": "2026-12-17",
+   "sec": 901
+  },
+  {
    "id": "loxViHaUECw",
    "common": true,
    "type": "tech",
@@ -12724,6 +12764,21 @@
    "published": "2026-02-28",
    "added": "2026-12-12",
    "sec": 110
+  },
+  {
+   "id": "VGGeicOyiJg",
+   "common": true,
+   "type": "tech",
+   "title": "Sasae Tutorial - 2 Ways + Bonus Material",
+   "channel": "Student 1st Martial Arts",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2026-02-27",
+   "added": "2026-12-17",
+   "sec": 1212
   },
   {
    "id": "FYHRgUOOfK0",
@@ -23783,6 +23838,21 @@
    "published": "2025-03-05",
    "added": "2026-12-12",
    "sec": 255
+  },
+  {
+   "id": "7fgkDpWhM7M",
+   "common": true,
+   "type": "tech",
+   "title": "Okuri ashi barai - more in-depth analysis on Judo Excellence on naeffectivefighting.com",
+   "channel": "Neil Adams Judo",
+   "athletes": [],
+   "tech": [
+    "모두걸기"
+   ],
+   "event": "",
+   "published": "2025-03-04",
+   "added": "2026-12-17",
+   "sec": 31
   },
   {
    "id": "Hl43l-mnKuA",
@@ -65521,7 +65591,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-16T15:50:36.278Z",
+ "checkedAt": "2026-12-16T21:49:11.478Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -65660,6 +65730,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 25,
+ "nextTechnique": 31,
  "techniqueLap": 1
 }
