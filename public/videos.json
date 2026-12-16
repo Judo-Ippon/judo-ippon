@@ -2300,7 +2300,23 @@
   "8WLOSf__jCI",
   "Bn8ncHJfjso",
   "Cb7njZnp_dc",
-  "PoiQLktvJy0"
+  "PoiQLktvJy0",
+  "Swdl5dIlkMM",
+  "_smr1QHdvNo",
+  "XvEtUNupD48",
+  "Mw7By1ruMdU",
+  "0tFCkrg-Mws",
+  "59nSISOvwfE",
+  "SO0vHVZ2xSM",
+  "TnD925nfrBQ",
+  "N7bpf08PUqE",
+  "jWja5X6dbTs",
+  "Nbtnv1UBgik",
+  "LJr4YWU1CWM",
+  "16tiuim5CXU",
+  "31pRskQtH00",
+  "aAFGRozL10w",
+  "xW3LeM38P40"
  ],
  "videos": [
   {
@@ -3752,6 +3768,22 @@
    "sec": 37
   },
   {
+   "id": "nNpgNjdI624",
+   "common": true,
+   "type": "tech",
+   "title": "JUDO : que veulent dire les noms des techniques ? O-soto-gari, O-goshi…",
+   "channel": "Le Judoka TV",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기",
+    "허리껴치기"
+   ],
+   "event": "",
+   "published": "2026-11-29",
+   "added": "2026-12-16",
+   "sec": 705
+  },
+  {
    "id": "fLHLnWtS32k",
    "type": "match",
    "title": "逆転の発想！ここぞで刺さる会心の鬼手！🔥髙橋迅（国士舘）インターハイ柔道90kg級準々決勝 #judo #ippon #柔道 #karate #jiujitsu #インターハイ #高校生 #bjj",
@@ -4902,6 +4934,22 @@
    "sec": 353
   },
   {
+   "id": "B7D9XXOf8io",
+   "type": "match",
+   "title": "🥋 O-soto-gari 大外刈 💥 Sanshiro Murao's Semi-Final Ippon! 🇯🇵",
+   "channel": "Do Judo 柔道",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2026-11-06",
+   "added": "2026-12-16",
+   "sec": 8
+  },
+  {
    "id": "TYAJBij9Uzg",
    "common": true,
    "type": "tech",
@@ -5245,6 +5293,23 @@
    "published": "2026-10-24",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "OHh9rqASDAY",
+   "common": true,
+   "type": "tech",
+   "title": "Effective Judo Combinations 🥋 Ouchi-gari to Kouchi-gari & De-ashi-barai #shorts",
+   "channel": "Judo with Coach Ghazar.",
+   "athletes": [],
+   "tech": [
+    "안다리후리기",
+    "안뒤축후리기",
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2026-10-23",
+   "added": "2026-12-16",
+   "sec": 41
   },
   {
    "id": "wFKxWk6KI9k",
@@ -7748,6 +7813,22 @@
    "sec": 31
   },
   {
+   "id": "ClhGlSrYiW8",
+   "common": true,
+   "type": "tech",
+   "title": "【柔道】大内刈り？内股？それともそれらの連絡技？ #judo #大人柔道 #やわたま",
+   "channel": "柔のたまり場【The Judo Hub】〜やわらのたまりば〜",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기",
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2026-08-24",
+   "added": "2026-12-16",
+   "sec": 30
+  },
+  {
    "id": "HAwapo9Hm-k",
    "common": true,
    "type": "tech",
@@ -7871,6 +7952,21 @@
    "published": "2026-08-20",
    "added": "2026-12-12",
    "sec": 179
+  },
+  {
+   "id": "aoOSw4vy97E",
+   "common": true,
+   "type": "tech",
+   "title": "Ouchi Gari Judo Throw Tutorial | Major Inner Reap for Beginners  |  Yellow Belt Throw Lesson 3",
+   "channel": "Kodokwai Judo Club",
+   "athletes": [],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2026-08-19",
+   "added": "2026-12-16",
+   "sec": 41
   },
   {
    "id": "VCsTCr4PjjI",
@@ -9346,6 +9442,22 @@
    "sec": 344
   },
   {
+   "id": "A90OCY2Vcc4",
+   "type": "tech",
+   "title": "【柔道】村尾三四郎選手 大内刈",
+   "channel": "だいちゃんねる柔道 Daichannel Judo",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2026-06-22",
+   "added": "2026-12-16",
+   "sec": 10
+  },
+  {
    "id": "ZK1UWYDubMc",
    "type": "match",
    "title": "Boris RUTOVIC VS Maxime-Gael NGAYAP HAMBOU | Ulaanbaatar Grand Slam 2026 | BRONZE -90 kg",
@@ -10031,6 +10143,23 @@
    "sec": 77
   },
   {
+   "id": "CmxKHC72yp4",
+   "common": true,
+   "type": "tech",
+   "title": "Full JUDO Lesson: Sasae Tsui Komi Ashi, O Soto Gari, & Hiza Guruma",
+   "channel": "South Mountain Martial Arts",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기",
+    "발목받치기",
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2026-05-27",
+   "added": "2026-12-16",
+   "sec": 699
+  },
+  {
    "id": "7LR4iMeq3TQ",
    "common": true,
    "type": "tech",
@@ -10498,6 +10627,21 @@
    "sec": 33
   },
   {
+   "id": "0ZEMi1UXTBw",
+   "common": true,
+   "type": "tech",
+   "title": "Full JUDO lesson: Shohei Ono style O-Soto Gari!",
+   "channel": "South Mountain Martial Arts",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2026-05-12",
+   "added": "2026-12-16",
+   "sec": 413
+  },
+  {
    "id": "aMLWOOPu4kM",
    "type": "match",
    "title": "90kg級 ナコスティン王未土（東海大学2年）　Istanbul Junior European Cup 2026",
@@ -10523,6 +10667,21 @@
    "published": "2026-05-12",
    "added": "2026-12-12",
    "sec": 323
+  },
+  {
+   "id": "mTsfG5W4Tb0",
+   "common": true,
+   "type": "tech",
+   "title": "TAI OTOSHI FUNDAMENTALS",
+   "channel": "welcomematstevescott",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2026-05-11",
+   "added": "2026-12-16",
+   "sec": 303
   },
   {
    "id": "sU3Z40FmA7s",
@@ -16898,6 +17057,21 @@
    "sec": 49
   },
   {
+   "id": "fgVYLr_MesU",
+   "common": true,
+   "type": "tech",
+   "title": "大外刈り入門｜初心者必見！柔道の崩し、技を徹底解説",
+   "channel": "Takuma Judo in Dubai",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2025-10-09",
+   "added": "2026-12-16",
+   "sec": 215
+  },
+  {
    "id": "cxfVDQN-VZs",
    "common": true,
    "type": "tech",
@@ -18444,6 +18618,22 @@
    "published": "2025-08-13",
    "added": "2026-12-12",
    "sec": 350
+  },
+  {
+   "id": "G6GGHVwCYw0",
+   "common": true,
+   "type": "tech",
+   "title": "Ouchi Gari Stab to Tai Otoshi. This is one of my favorite combinations. #taiotoshi #judo",
+   "channel": "Judo With Nifo",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기",
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2025-08-12",
+   "added": "2026-12-16",
+   "sec": 30
   },
   {
    "id": "SqpDlXwfxw0",
@@ -45414,6 +45604,21 @@
    "sec": 221
   },
   {
+   "id": "Y1PTfdc5FI8",
+   "common": true,
+   "type": "tech",
+   "title": "【柔道】技の解説　逆の大外刈",
+   "channel": "雄貴龍館okiryuukanチャンネル",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2021-10-20",
+   "added": "2026-12-16",
+   "sec": 114
+  },
+  {
    "id": "145jofFiLWk",
    "common": true,
    "type": "tech",
@@ -65217,7 +65422,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-16T03:52:22.279Z",
+ "checkedAt": "2026-12-16T09:59:24.392Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -65356,6 +65561,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 13,
+ "nextTechnique": 19,
  "techniqueLap": 1
 }
