@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2351,7 +2351,12 @@
   "fcvCnCPXBak",
   "HNWJMvebbEE",
   "ymnrt8Hd8L8",
-  "ae5YhoCpuZo"
+  "ae5YhoCpuZo",
+  "rd2uuc9KNzw",
+  "6_gske1ezvE",
+  "vrDaNREdtzM",
+  "XRqi1tF6H9g",
+  "vyqn6xFqezw"
  ],
  "videos": [
   {
@@ -2593,6 +2598,21 @@
    "published": "2026-12-11",
    "added": "2026-12-12",
    "sec": 1391
+  },
+  {
+   "id": "jBtkgRaN4vE",
+   "common": true,
+   "type": "tech",
+   "title": "Utsuri goshi basics",
+   "channel": "Blind Judo Journey with Miles Soloman",
+   "athletes": [],
+   "tech": [
+    "허리옮겨치기"
+   ],
+   "event": "",
+   "published": "2026-12-10",
+   "added": "2026-12-18",
+   "sec": 36
   },
   {
    "id": "D_v500Tq2nY",
@@ -6927,6 +6947,21 @@
    "sec": 44
   },
   {
+   "id": "QjsHJkjOLgU",
+   "common": true,
+   "type": "tech",
+   "title": "【柔道・角田夏実】皆さんからの質問に回答！人生最高の「巴投げ」を本人解説｜TEAM JAPAN Q&A",
+   "channel": "TEAM JAPAN",
+   "athletes": [],
+   "tech": [
+    "배대뒤치기"
+   ],
+   "event": "",
+   "published": "2026-10-01",
+   "added": "2026-12-18",
+   "sec": 651
+  },
+  {
    "id": "r-qHR_nIFiE",
    "common": true,
    "type": "tech",
@@ -7417,6 +7452,21 @@
    "published": "2026-09-09",
    "added": "2026-12-12",
    "sec": 91
+  },
+  {
+   "id": "fRUOZ73MEtM",
+   "common": true,
+   "type": "tech",
+   "title": "Sode Tsurikomi Goshi Watch the Details🔎",
+   "channel": "유도커맨더",
+   "athletes": [],
+   "tech": [
+    "소매들어허리채기"
+   ],
+   "event": "",
+   "published": "2026-09-08",
+   "added": "2026-12-18",
+   "sec": 30
   },
   {
    "id": "0_Q9w0riOkQ",
@@ -19564,6 +19614,21 @@
    "published": "2025-07-23",
    "added": "2026-12-12",
    "sec": 330
+  },
+  {
+   "id": "msJA7sp-oYE",
+   "common": true,
+   "type": "tech",
+   "title": "JUDOの巴投げ！体格差を覆す技！試合映像で解説！",
+   "channel": "Michael Calandra \"The Martial Truth\"",
+   "athletes": [],
+   "tech": [
+    "배대뒤치기"
+   ],
+   "event": "",
+   "published": "2025-07-22",
+   "added": "2026-12-18",
+   "sec": 64
   },
   {
    "id": "yG2w5vlGsoQ",
@@ -35093,6 +35158,22 @@
    "published": "2023-10-11",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "sIbLlMKmfo8",
+   "common": true,
+   "type": "tech",
+   "title": "【柔道寝技】立技から寝技への移行、真捨身の巴投げから草刈（ポイントにはなりません）",
+   "channel": "奥襟部長",
+   "athletes": [],
+   "tech": [
+    "배대뒤치기",
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2023-10-09",
+   "added": "2026-12-18",
+   "sec": 115
   },
   {
    "id": "zTdkEMZk_Gw",
@@ -65851,7 +65932,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-17T09:56:06.695Z",
+ "checkedAt": "2026-12-17T15:49:26.811Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -65990,6 +66071,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 43,
+ "nextTechnique": 49,
  "techniqueLap": 1
 }
