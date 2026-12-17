@@ -2334,7 +2334,13 @@
   "crAgTzACrQ8",
   "w2Kej7P7r-0",
   "HpsYwiBWCPQ",
-  "WPshzccqkVs"
+  "WPshzccqkVs",
+  "aZGVCBC4N4o",
+  "55zZZWpTSqI",
+  "4xSxditTFPk",
+  "YMR_kPp55zM",
+  "cAjwfh8EU1w",
+  "1dZumRYMTYY"
  ],
  "videos": [
   {
@@ -3742,6 +3748,21 @@
    "published": "2026-12-02",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "3ihHuMk-ED0",
+   "common": true,
+   "type": "tech",
+   "title": "HARAI GOSHI COUNTER CUT AGAINST GRAIN OF THROW",
+   "channel": "Welcome Mat Judo Channel",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2026-11-30",
+   "added": "2026-12-17",
+   "sec": 106
   },
   {
    "id": "tuXW_ImIWOY",
@@ -7831,6 +7852,22 @@
    "sec": 81
   },
   {
+   "id": "QVslfbgkT0U",
+   "type": "match",
+   "title": "Sanshiro Murao's Flawless Harai Goshi: A Judo Highlight! 🥋 #judo",
+   "channel": "Judo Impact",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2026-08-25",
+   "added": "2026-12-17",
+   "sec": 11
+  },
+  {
    "id": "7rZQ_asxmCw",
    "common": true,
    "type": "tech",
@@ -10962,6 +10999,21 @@
    "published": "2026-05-03",
    "added": "2026-12-12",
    "sec": 57
+  },
+  {
+   "id": "MvNj4SgmTDk",
+   "common": true,
+   "type": "tech",
+   "title": "단계별로 연습하는 허리후리기 ㅣ Harai goshi tutorial #유도 #judo",
+   "channel": "유관장",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2026-05-02",
+   "added": "2026-12-17",
+   "sec": 46
   },
   {
    "id": "RJtn7mSMt5c",
@@ -14267,6 +14319,21 @@
    "sec": 394
   },
   {
+   "id": "FPZ0e8r4HbA",
+   "common": true,
+   "type": "tech",
+   "title": "Tutorial: Throws: Yoko otoshi and Hiza guruma",
+   "channel": "Oak Lawn Judo",
+   "athletes": [],
+   "tech": [
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2025-12-19",
+   "added": "2026-12-17",
+   "sec": 84
+  },
+  {
    "id": "MAy2fX8AUR4",
    "type": "match",
    "title": "Murao’s “triple threat” inside attack system",
@@ -14728,6 +14795,22 @@
    "published": "2025-12-05",
    "added": "2026-12-12",
    "sec": 34
+  },
+  {
+   "id": "9fnq1VeihLw",
+   "type": "tech",
+   "title": "Luka Maisuradze's amazing Harai Tsurikomi Ashi #shorts #judo",
+   "channel": "Cot Judo",
+   "athletes": [
+    "마이수라제"
+   ],
+   "tech": [
+    "무릎받치기"
+   ],
+   "event": "",
+   "published": "2025-12-04",
+   "added": "2026-12-17",
+   "sec": 18
   },
   {
    "id": "Qho0vfZZgKI",
@@ -17315,6 +17398,21 @@
    "published": "2025-10-04",
    "added": "2026-12-12",
    "sec": 503
+  },
+  {
+   "id": "3V1NbRxTOLs",
+   "common": true,
+   "type": "tech",
+   "title": "Takedown technique na Knee Wheel -- JUDO'S HIZA-GURUMA | Amazing",
+   "channel": "JUPERO SPORTS",
+   "athletes": [],
+   "tech": [
+    "무릎대돌리기"
+   ],
+   "event": "",
+   "published": "2025-10-03",
+   "added": "2026-12-17",
+   "sec": 31
   },
   {
    "id": "hARLEH5iYPI",
@@ -35431,6 +35529,23 @@
    "published": "2023-08-31",
    "added": "2026-12-12",
    "sec": 10
+  },
+  {
+   "id": "NvHWjZKy6yk",
+   "common": true,
+   "type": "tech",
+   "title": "Ko-soto-gari Harai-tsuri-komi-ashi Combination - Renraku No Kata pointers",
+   "channel": "Judoroland",
+   "athletes": [],
+   "tech": [
+    "발뒤축후리기",
+    "무릎받치기",
+    "본"
+   ],
+   "event": "",
+   "published": "2023-08-30",
+   "added": "2026-12-17",
+   "sec": 70
   },
   {
    "id": "YFNs8ByP7K0",
@@ -65591,7 +65706,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-16T21:49:11.478Z",
+ "checkedAt": "2026-12-17T03:50:19.122Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -65730,6 +65845,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 31,
+ "nextTechnique": 37,
  "techniqueLap": 1
 }
