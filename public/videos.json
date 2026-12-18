@@ -2375,7 +2375,9 @@
   "fhnW1ZTxicE",
   "lOS16w5kuj4",
   "_sxXfLjf4CQ",
-  "fkmNNjQ2Jqc"
+  "fkmNNjQ2Jqc",
+  "PzsUrjHHWAg",
+  "D7dJEKFgYGw"
  ],
  "videos": [
   {
@@ -2633,6 +2635,18 @@
    "published": "2026-12-12",
    "added": "2026-12-12",
    "sec": 347
+  },
+  {
+   "id": "F5TSp6NzAGI",
+   "type": "match",
+   "title": "성동구 유도대회 남일반 청년부 -90kg 1위 이준석 축하합니다!!",
+   "channel": "유도하는호랭이",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-11",
+   "added": "2026-12-19",
+   "sec": 16
   },
   {
    "id": "4gcVgC34pAg",
@@ -11525,6 +11539,18 @@
    "published": "2026-04-28",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "eTRke3mYYVo",
+   "type": "match",
+   "title": "2023年IH 柔道男子 90kg級 決勝 川端倖明 国士舘(東京) vs ナコスティン王未土 東海大相模(神奈川)",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-04-27",
+   "added": "2026-12-19",
+   "sec": 77
   },
   {
    "id": "gpejIMH3GM4",
@@ -27792,6 +27818,22 @@
    "sec": 365
   },
   {
+   "id": "wEhsH2Xq2z0",
+   "common": true,
+   "type": "tech",
+   "title": "Ippon Seoi Nage Step By Step #martialarts #judo",
+   "channel": "Five Points Academy",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2024-11-13",
+   "added": "2026-12-19",
+   "sec": 41
+  },
+  {
    "id": "3pSlcQqo4Uc",
    "common": true,
    "type": "tech",
@@ -34777,6 +34819,21 @@
    "sec": 34
   },
   {
+   "id": "RwOYt7cCYPk",
+   "common": true,
+   "type": "tech",
+   "title": "Judo kata-guruma Urozboev tutorial #martialarts #judo #judoismylife #judotraining #kataguruma",
+   "channel": "bornwarrior66",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2023-11-28",
+   "added": "2026-12-19",
+   "sec": 32
+  },
+  {
    "id": "MsJnPzIXp8Q",
    "common": true,
    "type": "tech",
@@ -34980,6 +35037,21 @@
    "published": "2023-11-16",
    "added": "2026-12-12",
    "sec": 60
+  },
+  {
+   "id": "j2GddCAQUoE",
+   "common": true,
+   "type": "tech",
+   "title": "In depth Judo Throw Tutorial: Drop Kata Guruma",
+   "channel": "Jesse Butler",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2023-11-15",
+   "added": "2026-12-19",
+   "sec": 521
   },
   {
    "id": "r1_Gv4OXsUU",
@@ -35328,6 +35400,21 @@
    "published": "2023-10-30",
    "added": "2026-12-12",
    "sec": 1441
+  },
+  {
+   "id": "1pBPSLeU_5E",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Technique - Le redoutable Kata Guruma de Jimmy Guillou",
+   "channel": "Ahmed On Line",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2023-10-28",
+   "added": "2026-12-19",
+   "sec": 245
   },
   {
    "id": "bulEvadZ_eo",
@@ -40969,6 +41056,21 @@
    "sec": 41
   },
   {
+   "id": "07dyD4zRkbs",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Kata Guruma with Animations (Kata guruma no leg for IJF judo)",
+   "channel": "Just Judo",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2022-10-30",
+   "added": "2026-12-19",
+   "sec": 99
+  },
+  {
    "id": "fR3BBEG2Pow",
    "common": true,
    "type": "tech",
@@ -43623,6 +43725,21 @@
    "sec": 134
   },
   {
+   "id": "WJigVFTy4JE",
+   "common": true,
+   "type": "tech",
+   "title": "Judo. Kata guruma variations",
+   "channel": "JUDO",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2022-03-15",
+   "added": "2026-12-19",
+   "sec": 222
+  },
+  {
    "id": "wcJ0BfqD-V4",
    "common": true,
    "type": "tech",
@@ -45105,6 +45222,21 @@
    "published": "2021-12-23",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "d7itqtriyMU",
+   "common": true,
+   "type": "tech",
+   "title": "How To Do Kata Guruma || IJF Approved feat Danny Harper",
+   "channel": "The Judo Way of Life",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2021-12-22",
+   "added": "2026-12-19",
+   "sec": 337
   },
   {
    "id": "wIDq1TSCaUE",
@@ -66621,7 +66753,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-18T15:46:26.577Z",
+ "checkedAt": "2026-12-18T21:44:37.336Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -66760,6 +66892,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 2,
+ "nextTechnique": 8,
  "techniqueLap": 2
 }
