@@ -2365,9 +2365,47 @@
   "7vnPmONs6lQ",
   "rLa8dIpbI_Y",
   "ZtOCK7mx1Dw",
-  "UaqmGpbp3Bg"
+  "UaqmGpbp3Bg",
+  "KT-zwQJ7qOs",
+  "oIdn3Rywcio",
+  "wTYMi2FDl5c",
+  "f-qYlf6KgLM",
+  "0FFUfirNRvE",
+  "DCHC-ZnsR5I",
+  "fhnW1ZTxicE"
  ],
  "videos": [
+  {
+   "id": "tHNETOLs5L4",
+   "common": true,
+   "type": "tech",
+   "title": "업어치기 이렇게 하면 흑우 된다 DO SEOI-NAGE LIKE THIS AND YOU'RE A SUCKER",
+   "channel": "HanpanTV",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-18",
+   "added": "2026-12-18",
+   "sec": 91
+  },
+  {
+   "id": "sowTRcyc0fc",
+   "common": true,
+   "type": "tech",
+   "title": "海老沼 匡「一本背負投」／ EBINUMA Masashi ''Ippon-seoi-nage''",
+   "channel": "KODOKAN",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-18",
+   "added": "2026-12-18",
+   "sec": 630
+  },
   {
    "id": "u6kr0d6UMys",
    "type": "match",
@@ -2381,6 +2419,21 @@
    "published": "2026-12-17",
    "added": "2026-12-17",
    "sec": 1009
+  },
+  {
+   "id": "jJZNX8uz5pU",
+   "common": true,
+   "type": "tech",
+   "title": "How to Break a Lapel Grip in Judo | 유도 잡기 싸움, 서로 가슴깃을 잡았을 때 깃 뜯는 법",
+   "channel": "PROJECT DOJO | JUDO CLASS",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-12-16",
+   "added": "2026-12-18",
+   "sec": 401
   },
   {
    "id": "FSz9euy6NZs",
@@ -5800,6 +5853,18 @@
    "published": "2026-10-13",
    "added": "2026-12-12",
    "sec": 36
+  },
+  {
+   "id": "K-eopq_219c",
+   "type": "match",
+   "title": "Top 5 Ippons -90kg | Judo | World Championships Baku 2026 🏆🥇#judo #worldchampionships",
+   "channel": "PoseizorSport",
+   "athletes": [],
+   "tech": [],
+   "event": "바쿠 세계선수권 2026",
+   "published": "2026-10-12",
+   "added": "2026-12-18",
+   "sec": 22
   },
   {
    "id": "ix8V9-qrFtU",
@@ -11088,6 +11153,21 @@
    "sec": 10
   },
   {
+   "id": "dxxqAfD0yyU",
+   "common": true,
+   "type": "tech",
+   "title": "The Biggest Mistake Made In Grip Fighting On The International Level",
+   "channel": "Dr. Rhadi Ferguson | Olympian | Judo Coach",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-05-06",
+   "added": "2026-12-18",
+   "sec": 121
+  },
+  {
    "id": "kvFKi5-DWw4",
    "common": true,
    "type": "tech",
@@ -13355,6 +13435,21 @@
    "published": "2026-02-16",
    "added": "2026-12-12",
    "sec": 34
+  },
+  {
+   "id": "xYRmmr76ysM",
+   "common": true,
+   "type": "tech",
+   "title": "fallon roll Turnover step by step guide - European Silver medalist",
+   "channel": "Blind Judo Journey with Miles Soloman",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2026-02-15",
+   "added": "2026-12-18",
+   "sec": 381
   },
   {
    "id": "WfSJcVtHPS4",
@@ -23205,6 +23300,21 @@
    "sec": 31
   },
   {
+   "id": "7ieL7c69R8s",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Groundwork Made Easy: Perfect the Turtle Turnover Technique #judo  #martialarts",
+   "channel": "Shoshinkan Las Vegas",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2025-04-09",
+   "added": "2026-12-18",
+   "sec": 42
+  },
+  {
    "id": "7WbH8sEIUbk",
    "common": true,
    "type": "tech",
@@ -23726,6 +23836,21 @@
    "published": "2025-03-19",
    "added": "2026-12-12",
    "sec": 316
+  },
+  {
+   "id": "qmzE5MtT_U0",
+   "common": true,
+   "type": "tech",
+   "title": "柔道寝技解説！パワー型選手の浪漫！力で相手をひっくり返す技術！ #柔道 #乱取稽古 #柔のたまり場",
+   "channel": "柔のたまり場【The Judo Hub】〜やわらのたまりば〜",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2025-03-18",
+   "added": "2026-12-18",
+   "sec": 45
   },
   {
    "id": "U9cOWouSFJA",
@@ -62963,6 +63088,21 @@
    "sec": 46
   },
   {
+   "id": "N_FUlMy45Do",
+   "common": true,
+   "type": "tech",
+   "title": "Turtle turnover REVERSAL    Komuro Sensei lesson",
+   "channel": "Judo Life",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2018-01-30",
+   "added": "2026-12-18",
+   "sec": 45
+  },
+  {
    "id": "Mwz5At87OxE",
    "common": true,
    "type": "tech",
@@ -63773,6 +63913,22 @@
    "sec": 389
   },
   {
+   "id": "fWLQWo4m5r0",
+   "common": true,
+   "type": "tech",
+   "title": "Juji Gatame Turnover Drill",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "굳히기",
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2016-12-22",
+   "added": "2026-12-18",
+   "sec": 168
+  },
+  {
    "id": "XLabCFUroCI",
    "common": true,
    "type": "tech",
@@ -63866,6 +64022,22 @@
    "published": "2016-08-12",
    "added": "2026-12-12",
    "sec": 97
+  },
+  {
+   "id": "FR1F2TcRF3U",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Technique: Turnover into Sankaku-Jime and Holding technique (2016)",
+   "channel": "Cairns Judo",
+   "athletes": [],
+   "tech": [
+    "굳히기",
+    "조르기"
+   ],
+   "event": "",
+   "published": "2016-08-11",
+   "added": "2026-12-18",
+   "sec": 39
   },
   {
    "id": "cnu3I46wDoA",
@@ -66033,7 +66205,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-17T21:47:35.703Z",
+ "checkedAt": "2026-12-18T03:55:02.396Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -66172,6 +66344,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 55,
+ "nextTechnique": 61,
  "techniqueLap": 1
 }
