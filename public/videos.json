@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2374,7 +2374,8 @@
   "DCHC-ZnsR5I",
   "fhnW1ZTxicE",
   "lOS16w5kuj4",
-  "_sxXfLjf4CQ"
+  "_sxXfLjf4CQ",
+  "fkmNNjQ2Jqc"
  ],
  "videos": [
   {
@@ -5381,6 +5382,21 @@
    "published": "2026-10-31",
    "ko": "-90kg급 파이널 블록",
    "sec": 993
+  },
+  {
+   "id": "lEt7YfhU5Do",
+   "common": true,
+   "type": "tech",
+   "title": "JUDO SELF-DEFENSE: Nage no Kata Meets Goshin Jitsu | Traditional Judo Techniques",
+   "channel": "El Idrissi Judo Academy",
+   "athletes": [],
+   "tech": [
+    "본"
+   ],
+   "event": "",
+   "published": "2026-10-30",
+   "added": "2026-12-19",
+   "sec": 40
   },
   {
    "id": "lj0ri-SKY7Q",
@@ -12175,6 +12191,21 @@
    "published": "2026-04-07",
    "added": "2026-12-12",
    "sec": 72
+  },
+  {
+   "id": "k55E5ZhisNM",
+   "common": true,
+   "type": "tech",
+   "title": "なぜ背負い投げは3度目でハマるのか？駆け引き解説",
+   "channel": "Mr. Vamosboy /ヒキテシボリ",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-04-05",
+   "added": "2026-12-19",
+   "sec": 648
   },
   {
    "id": "s54DRlvSeYg",
@@ -27899,6 +27930,22 @@
    "sec": 284
   },
   {
+   "id": "sghQgZ259_I",
+   "type": "tech",
+   "title": "De-ashi-barai / 出足払 🔥Sanshiro Murao / 村尾 三四郎🇯🇵",
+   "channel": "Do Judo 柔道",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "나오는발차기"
+   ],
+   "event": "",
+   "published": "2024-11-05",
+   "added": "2026-12-19",
+   "sec": 15
+  },
+  {
    "id": "nDCmYnmk06o",
    "common": true,
    "type": "tech",
@@ -29076,6 +29123,22 @@
    "published": "2024-08-03",
    "added": "2026-12-12",
    "sec": 297
+  },
+  {
+   "id": "JTFZaRCjQ58",
+   "type": "match",
+   "title": "【五輪柔道】”また誤審の声”村尾三四郎、決勝の内股は一本だ！動画とルールブックで確認すると…",
+   "channel": "News Buzz AI",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2024-08-01",
+   "added": "2026-12-19",
+   "sec": 41
   },
   {
    "id": "nIErQIjBMTE",
@@ -37784,6 +37847,18 @@
    "published": "2023-05-24",
    "added": "2026-12-12",
    "sec": 332
+  },
+  {
+   "id": "sfw0K2eGSlY",
+   "type": "match",
+   "title": "【🥋現地観戦】世界柔道選手権2023ドーハ大会　男子90キロ級‼️3位決定戦",
+   "channel": "マリ族チャンネルmarizokuchannel",
+   "athletes": [],
+   "tech": [],
+   "event": "세계선수권 2023",
+   "published": "2023-05-23",
+   "added": "2026-12-19",
+   "sec": 660
   },
   {
    "id": "ZX__q9qLs10",
@@ -60625,6 +60700,20 @@
    "sec": 331
   },
   {
+   "id": "2N-tH_q1tCE",
+   "type": "match",
+   "title": "【村尾三四郎】MURAO SANSHIRO【１８歳】",
+   "channel": "Japanese Judo 日本柔道",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2019-06-16",
+   "added": "2026-12-19",
+   "sec": 172
+  },
+  {
    "id": "O6WMPrLXiR0",
    "common": true,
    "type": "tech",
@@ -64013,6 +64102,18 @@
    "sec": 52
   },
   {
+   "id": "Lii5ZC6r-gY",
+   "type": "match",
+   "title": "2017年 柔道 男子個人90kg 小和瀬 竜司vs門田 知也 2回戦",
+   "channel": "インハイtv",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2017-08-15",
+   "added": "2026-12-19",
+   "sec": 384
+  },
+  {
    "id": "rvVNZodIbTo",
    "type": "match",
    "title": "2017年 柔道男子 個人 準々決勝 90Kg 多田vs村尾1",
@@ -66402,6 +66503,18 @@
    "sec": 145
   },
   {
+   "id": "mupI9Yd2t8k",
+   "type": "match",
+   "title": "JUDO 山本宜秀 × 西山大希 90kg級　3回戦　講道館杯2011-1112",
+   "channel": "tv2ne1",
+   "athletes": [],
+   "tech": [],
+   "event": "고도칸컵 2011",
+   "published": "2011-11-12",
+   "added": "2026-12-19",
+   "sec": 56
+  },
+  {
    "id": "ZUtv8P032pI",
    "type": "tech",
    "title": "ilias iliadis world champion 2011 brilliant throwing demo at www.pro-judo-camp.com",
@@ -66508,7 +66621,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-18T09:55:09.434Z",
+ "checkedAt": "2026-12-18T15:46:26.577Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -66647,6 +66760,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 67,
- "techniqueLap": 1
+ "nextTechnique": 2,
+ "techniqueLap": 2
 }
