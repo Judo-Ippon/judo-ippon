@@ -2382,6 +2382,38 @@
  ],
  "videos": [
   {
+   "id": "WxzXNrTIskw",
+   "common": true,
+   "type": "tech",
+   "title": "초보자를 위한 업어치기 완벽 가이드 1탄",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-19",
+   "added": "2026-12-19",
+   "sec": 394
+  },
+  {
+   "id": "4qjCg-dAI0w",
+   "common": true,
+   "type": "tech",
+   "title": "【投の形】腰技の全体の流れがわかる｜浮腰・払腰・釣込腰を通して実演しました",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "허리후리기",
+    "허리채기",
+    "본"
+   ],
+   "event": "",
+   "published": "2026-12-19",
+   "added": "2026-12-19",
+   "sec": 481
+  },
+  {
    "id": "tHNETOLs5L4",
    "common": true,
    "type": "tech",
@@ -66428,6 +66460,21 @@
    "sec": 481
   },
   {
+   "id": "N-7F-po7ULE",
+   "common": true,
+   "type": "tech",
+   "title": "Judo basics tutorial: Osoto-otoshi",
+   "channel": "Active Sussex",
+   "athletes": [],
+   "tech": [
+    "밭다리걸기"
+   ],
+   "event": "",
+   "published": "2013-04-10",
+   "added": "2026-12-19",
+   "sec": 60
+  },
+  {
    "id": "HnPLZwcAx18",
    "type": "match",
    "title": "Ilias Iliadis (GRE) - Christophe Lambert (GER) [-90kg]",
@@ -66784,7 +66831,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-19T03:49:40.889Z",
+ "checkedAt": "2026-12-19T09:44:57.325Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -66923,6 +66970,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 14,
+ "nextTechnique": 20,
  "techniqueLap": 2
 }
