@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2378,7 +2378,8 @@
   "fkmNNjQ2Jqc",
   "PzsUrjHHWAg",
   "D7dJEKFgYGw",
-  "3VS7W_osU7o"
+  "3VS7W_osU7o",
+  "PVTkhvx73ZQ"
  ],
  "videos": [
   {
@@ -64384,6 +64385,21 @@
    "sec": 134
   },
   {
+   "id": "yYcufUMAlMU",
+   "common": true,
+   "type": "tech",
+   "title": "KO SOTO GARI - 100 techniques du Judo - SKILBILL",
+   "channel": "SkilBill App",
+   "athletes": [],
+   "tech": [
+    "발뒤축후리기"
+   ],
+   "event": "",
+   "published": "2017-07-03",
+   "added": "2026-12-20",
+   "sec": 275
+  },
+  {
    "id": "UvlMWMhVQEk",
    "common": true,
    "type": "tech",
@@ -64738,6 +64754,21 @@
    "published": "2016-03-13",
    "added": "2026-12-18",
    "sec": 394
+  },
+  {
+   "id": "RC-3zVP4VOQ",
+   "common": true,
+   "type": "tech",
+   "title": "Crazy judo technique Kosoto Gake",
+   "channel": "Judo On Line",
+   "athletes": [],
+   "tech": [
+    "발뒤축걸기"
+   ],
+   "event": "",
+   "published": "2016-01-26",
+   "added": "2026-12-20",
+   "sec": 201
   },
   {
    "id": "5hlb3VlukSE",
@@ -66831,7 +66862,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-19T09:44:57.325Z",
+ "checkedAt": "2026-12-19T15:41:41.179Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -66970,6 +67001,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 20,
+ "nextTechnique": 26,
  "techniqueLap": 2
 }
