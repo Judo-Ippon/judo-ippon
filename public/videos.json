@@ -2381,9 +2381,49 @@
   "3VS7W_osU7o",
   "PVTkhvx73ZQ",
   "riblFoOyp_w",
-  "Orix4ZRgFrs"
+  "Orix4ZRgFrs",
+  "IDgMR1BJn98"
  ],
  "videos": [
+  {
+   "id": "Wx7iHBBMjDE",
+   "type": "match",
+   "title": "🥇 Goki TAJIMA 🇯🇵 wins -90kg GOLD vs MAISURADZE 🇬🇪 | Dushanbe World Judo Masters 2026",
+   "channel": "Ippon & Beyond",
+   "athletes": [
+    "마이수라제",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "두샨베 마스터스 2026",
+   "published": "2026-12-20",
+   "added": "2026-12-21",
+   "sec": 338
+  },
+  {
+   "id": "jvZ0IfvbNjc",
+   "type": "match",
+   "title": "🥉 Mansur LORSANOV 🇷🇺 wins -90kg BRONZE vs MITROVIC 🇫🇷 | Dushanbe World Judo Masters 2026",
+   "channel": "Ippon & Beyond",
+   "athletes": [],
+   "tech": [],
+   "event": "두샨베 마스터스 2026",
+   "published": "2026-12-20",
+   "added": "2026-12-21",
+   "sec": 487
+  },
+  {
+   "id": "b-SVAX3ufZs",
+   "type": "match",
+   "title": "🥉 Guilherme SCHIMIDT 🇧🇷 wins -90kg BRONZE vs JAVAKHISHVILI 🇬🇪 | Dushanbe Masters 2026",
+   "channel": "Ippon & Beyond",
+   "athletes": [],
+   "tech": [],
+   "event": "두샨베 마스터스 2026",
+   "published": "2026-12-20",
+   "added": "2026-12-21",
+   "sec": 241
+  },
   {
    "id": "RCBupPF8sv0",
    "type": "match",
@@ -4243,6 +4283,20 @@
    "published": "2026-11-27",
    "added": "2026-12-12",
    "sec": 301
+  },
+  {
+   "id": "4hQKJhB5QpI",
+   "type": "match",
+   "title": "Lasha Bekauri🇬🇪❤️",
+   "channel": "Judoedits🥋",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-11-26",
+   "added": "2026-12-21",
+   "sec": 49
   },
   {
    "id": "KkCqfU3bJEU",
@@ -43757,6 +43811,21 @@
    "sec": 51
   },
   {
+   "id": "ormHa_U01H8",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Tani-otoshi technique",
+   "channel": "JUDO",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2022-03-22",
+   "added": "2026-12-21",
+   "sec": 243
+  },
+  {
    "id": "q3Dr7X006eE",
    "common": true,
    "type": "tech",
@@ -62672,6 +62741,18 @@
    "sec": 155
   },
   {
+   "id": "MnCTvwUl2zk",
+   "type": "match",
+   "title": "[실업유도] 이성호 국군체육부대 vs 이규원 용인시청 -90kg 준결승",
+   "channel": "주바코",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2018-08-15",
+   "added": "2026-12-21",
+   "sec": 181
+  },
+  {
    "id": "NjqpQh0GnUw",
    "type": "match",
    "title": "[실업유도] 이규원 용인시청 vs 이용만 경찰체육단  -90kg 16강",
@@ -66969,7 +67050,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-20T15:46:13.137Z",
+ "checkedAt": "2026-12-20T21:54:33.150Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67108,6 +67189,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 50,
+ "nextTechnique": 56,
  "techniqueLap": 2
 }
