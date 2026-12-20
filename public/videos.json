@@ -23757,6 +23757,21 @@
    "sec": 704
   },
   {
+   "id": "WJWshiZdlT8",
+   "common": true,
+   "type": "tech",
+   "title": "Harai Goshi (BEST Entry Ever - I'M NOT KIDDING!) by David Loshelder",
+   "channel": "DadBod Judo ",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2025-04-07",
+   "added": "2026-12-20",
+   "sec": 412
+  },
+  {
    "id": "mB5phMtTn7g",
    "common": true,
    "type": "tech",
@@ -66863,7 +66878,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-19T21:40:41.435Z",
+ "checkedAt": "2026-12-20T03:49:49.602Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67002,6 +67017,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 32,
+ "nextTechnique": 38,
  "techniqueLap": 2
 }
