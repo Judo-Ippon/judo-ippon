@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2383,9 +2383,24 @@
   "riblFoOyp_w",
   "Orix4ZRgFrs",
   "IDgMR1BJn98",
-  "i9siuQVBIGs"
+  "i9siuQVBIGs",
+  "xORDOjXNaMU"
  ],
  "videos": [
+  {
+   "id": "Hyi8VciFOQQ",
+   "type": "match",
+   "title": "Goki TAJIMA (JPN) - Winner in the -90kg",
+   "channel": "International Judo Federation",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-21",
+   "added": "2026-12-22",
+   "sec": 414
+  },
   {
    "id": "hoMwYVLb7NU",
    "type": "match",
@@ -21583,6 +21598,20 @@
    "published": "2025-06-21",
    "added": "2026-12-12",
    "sec": 210
+  },
+  {
+   "id": "YZV3TJp6doo",
+   "type": "match",
+   "title": "500 90kg Goki TAJIMA JPN  🛑 Judo 2025 World Senior Championships Hungary",
+   "channel": "JudoMen 🛑 COTOLUPENCO",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권 2025",
+   "published": "2025-06-20",
+   "added": "2026-12-22",
+   "sec": 10
   },
   {
    "id": "K3lJQKKy3dA",
@@ -67164,7 +67193,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-21T10:08:33.439Z",
+ "checkedAt": "2026-12-21T15:56:39.503Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67303,6 +67332,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 68,
- "techniqueLap": 2
+ "nextTechnique": 3,
+ "techniqueLap": 3
 }
