@@ -2382,9 +2382,80 @@
   "PVTkhvx73ZQ",
   "riblFoOyp_w",
   "Orix4ZRgFrs",
-  "IDgMR1BJn98"
+  "IDgMR1BJn98",
+  "i9siuQVBIGs"
  ],
  "videos": [
+  {
+   "id": "hoMwYVLb7NU",
+   "type": "match",
+   "title": "【優勝】90kg級 田嶋剛希（パーク２４）",
+   "channel": "柔道 練習、試合の動画",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-21",
+   "added": "2026-12-21",
+   "sec": 429
+  },
+  {
+   "id": "WyW9vUqn7XE",
+   "type": "match",
+   "title": "🥇 Goki Tajima 🇯🇵 WINS GOLD! -90kg Masters Champion | Luka Maisuradze 🇬🇪 Takes Silver",
+   "channel": "Judo ki vines",
+   "athletes": [
+    "마이수라제",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "마스터스",
+   "published": "2026-12-21",
+   "added": "2026-12-21",
+   "sec": 17
+  },
+  {
+   "id": "BXK11fCV0_s",
+   "type": "match",
+   "title": "🥇 Goki Tajima 🇯🇵 WINS GOLD! -90kg Masters Champion | Luka Maisuradze 🇬🇪 Takes Silver",
+   "channel": "Judo ki vines",
+   "athletes": [
+    "마이수라제",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "마스터스",
+   "published": "2026-12-21",
+   "added": "2026-12-21",
+   "sec": 17
+  },
+  {
+   "id": "PJLkvArz7ug",
+   "type": "match",
+   "title": "🇫🇷 Aleksa Mitrovic | Best of Dushanbe World Judo Masters 2026 | -90 kg #Shorts",
+   "channel": "Ippon & Beyond 魂のチャンピオン",
+   "athletes": [],
+   "tech": [],
+   "event": "두샨베 마스터스 2026",
+   "published": "2026-12-21",
+   "added": "2026-12-21",
+   "sec": 94
+  },
+  {
+   "id": "2CteVvtc4CY",
+   "type": "match",
+   "title": "【金メダル獲得】誰も止められない！田嶋剛希が世界の強豪を撃破｜ワールドマスターズ2026 男子90kg級",
+   "channel": "柔道ワールドクラッシュ",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-20",
+   "added": "2026-12-21",
+   "sec": 850
+  },
   {
    "id": "Wx7iHBBMjDE",
    "type": "match",
@@ -3279,6 +3350,20 @@
    "event": "도쿄 그랜드슬램 2026",
    "published": "2026-12-07",
    "sec": 1447
+  },
+  {
+   "id": "V4P-PToGNq0",
+   "type": "match",
+   "title": "村尾神四郎　東京GS2026　軸はとんでもない！",
+   "channel": "柔道ハイライト",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-06",
+   "added": "2026-12-21",
+   "sec": 521
   },
   {
    "id": "YKE-nPYUOjo",
@@ -31913,20 +31998,6 @@
    "sec": 33
   },
   {
-   "id": "elKUbgQo9g4",
-   "type": "match",
-   "title": "田嶋剛希選手パーク２４㈱ 　グランドスラム・トビリシ2024　90㎏級",
-   "channel": "柔道 練習、試合の動画",
-   "athletes": [
-    "다지마 고키"
-   ],
-   "tech": [],
-   "event": "그랜드슬램 2024",
-   "published": "2024-03-27",
-   "added": "2026-12-12",
-   "sec": 310
-  },
-  {
    "id": "lSRFX4ANe0k",
    "common": true,
    "type": "tech",
@@ -47455,6 +47526,21 @@
    "published": "2021-10-05",
    "added": "2026-12-12",
    "sec": 42
+  },
+  {
+   "id": "MeN1YgxYcg8",
+   "common": true,
+   "type": "tech",
+   "title": "濵田尚里の秒速寝技！試合開始8秒で「参った」奪う技術が凄すぎ",
+   "channel": "寝技の時間",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2021-10-04",
+   "added": "2026-12-21",
+   "sec": 332
   },
   {
    "id": "ZITg8ZE3aEs",
@@ -67078,7 +67164,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-21T04:00:56.889Z",
+ "checkedAt": "2026-12-21T10:08:33.439Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67217,6 +67303,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 62,
+ "nextTechnique": 68,
  "techniqueLap": 2
 }
