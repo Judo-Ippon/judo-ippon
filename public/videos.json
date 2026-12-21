@@ -2384,9 +2384,25 @@
   "Orix4ZRgFrs",
   "IDgMR1BJn98",
   "i9siuQVBIGs",
-  "xORDOjXNaMU"
+  "xORDOjXNaMU",
+  "wc25Y74gCKc"
  ],
  "videos": [
+  {
+   "id": "Gfq49Iq2aI4",
+   "type": "match",
+   "title": "Murao: de 5 derrotas para Bekauri ao ippon em 38s | JudoDash",
+   "channel": "JudoDash AI",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-21",
+   "added": "2026-12-22",
+   "sec": 53
+  },
   {
    "id": "Hyi8VciFOQQ",
    "type": "match",
@@ -2586,6 +2602,21 @@
    "sec": 752
   },
   {
+   "id": "VqOUY-QVzVo",
+   "common": true,
+   "type": "tech",
+   "title": "Uchimata Tutorial!!!!!!! #judo #tutorial #viral #fy #fyp",
+   "channel": "Judo.089",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-19",
+   "added": "2026-12-22",
+   "sec": 61
+  },
+  {
    "id": "FOShCuIm_n4",
    "type": "match",
    "title": "Il pourrait bien faire tomber Sanshiro Murao… 👀 | Analyse Judo",
@@ -2690,6 +2721,21 @@
    "published": "2026-12-16",
    "added": "2026-12-18",
    "sec": 401
+  },
+  {
+   "id": "j8Yt6OD9XZM",
+   "common": true,
+   "type": "tech",
+   "title": "Pivot & Turn Like a Ninja! 🥋 Hip Throw Basics | Jet’s Judo Lesson 8 #Shorts",
+   "channel": "Kidsotech",
+   "athletes": [],
+   "tech": [
+    "허리껴치기"
+   ],
+   "event": "",
+   "published": "2026-12-15",
+   "added": "2026-12-22",
+   "sec": 48
   },
   {
    "id": "FSz9euy6NZs",
@@ -4535,6 +4581,21 @@
    "published": "2026-11-25",
    "added": "2026-12-12",
    "sec": 13
+  },
+  {
+   "id": "yvSgxCPbomA",
+   "common": true,
+   "type": "tech",
+   "title": "Tai-Otoshi: Common Foot Position Mistake | Part 2 #judo #judotraining #martialarts #taiotoshi",
+   "channel": "Smart Judo",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2026-11-24",
+   "added": "2026-12-22",
+   "sec": 32
   },
   {
    "id": "zlWCYbYECZw",
@@ -13358,6 +13419,21 @@
    "published": "2026-03-02",
    "added": "2026-12-12",
    "sec": 120
+  },
+  {
+   "id": "CL0Hm9oWNIs",
+   "common": true,
+   "type": "tech",
+   "title": "Learn 3 Tai Otoshi Variations in 3 Minutes",
+   "channel": "DadBod Judo ",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기"
+   ],
+   "event": "",
+   "published": "2026-03-01",
+   "added": "2026-12-22",
+   "sec": 178
   },
   {
    "id": "QVoCz9tgLSQ",
@@ -67193,7 +67269,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-21T15:56:39.503Z",
+ "checkedAt": "2026-12-21T21:50:12.041Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67332,6 +67408,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 3,
+ "nextTechnique": 9,
  "techniqueLap": 3
 }
