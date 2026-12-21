@@ -2500,6 +2500,20 @@
    "sec": 752
   },
   {
+   "id": "FOShCuIm_n4",
+   "type": "match",
+   "title": "Il pourrait bien faire tomber Sanshiro Murao… 👀 | Analyse Judo",
+   "channel": "JudoLabo",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-19",
+   "added": "2026-12-21",
+   "sec": 101
+  },
+  {
    "id": "WxzXNrTIskw",
    "common": true,
    "type": "tech",
@@ -4052,6 +4066,20 @@
    "published": "2026-12-02",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "eGGeX5WdMKg",
+   "type": "match",
+   "title": "한 발로 조국을 위해 끝까지 싸운 베카우리",
+   "channel": "제로브레인",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-01",
+   "added": "2026-12-21",
+   "sec": 45
   },
   {
    "id": "3ihHuMk-ED0",
@@ -67050,7 +67078,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-20T21:54:33.150Z",
+ "checkedAt": "2026-12-21T04:00:56.889Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67189,6 +67217,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 56,
+ "nextTechnique": 62,
  "techniqueLap": 2
 }
