@@ -2393,9 +2393,41 @@
   "VuoEYUUOViU",
   "VUUkfvO1OoA",
   "8B-GlNoXzcg",
-  "wC8VVPKbIzM"
+  "wC8VVPKbIzM",
+  "qEznD02XrXQ"
  ],
  "videos": [
+  {
+   "id": "WCVYTxqL5bg",
+   "common": true,
+   "type": "tech",
+   "title": "양팔 업어치기 기본기 4탄 Morote seoi nage Basics Part4",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-22",
+   "sec": 49
+  },
+  {
+   "id": "Rt5mBlcOGtQ",
+   "common": true,
+   "type": "tech",
+   "title": "【投の形「腰技」】左右払腰の全体の流れがわかる#柔道 #投の形 #腰技 #払腰 #形 #昇段審査 #柔道形 #柔道上達 #judo #Nage-no-kata #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "허리후리기",
+    "본"
+   ],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-22",
+   "sec": 39
+  },
   {
    "id": "Gfq49Iq2aI4",
    "type": "match",
@@ -67291,7 +67323,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-22T03:57:38.934Z",
+ "checkedAt": "2026-12-22T09:57:00.232Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67430,6 +67462,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 15,
+ "nextTechnique": 21,
  "techniqueLap": 3
 }
