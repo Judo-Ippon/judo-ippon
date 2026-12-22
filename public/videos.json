@@ -2385,7 +2385,15 @@
   "IDgMR1BJn98",
   "i9siuQVBIGs",
   "xORDOjXNaMU",
-  "wc25Y74gCKc"
+  "wc25Y74gCKc",
+  "-DGCMwDAVjk",
+  "Jyz_ahiP8rs",
+  "fyuJbuR0igU",
+  "qnEMQ2U75tE",
+  "VuoEYUUOViU",
+  "VUUkfvO1OoA",
+  "8B-GlNoXzcg",
+  "wC8VVPKbIzM"
  ],
  "videos": [
   {
@@ -65826,6 +65834,20 @@
    "sec": 302
   },
   {
+   "id": "0at1dgC11v8",
+   "type": "match",
+   "title": "Judo 2015 Grand Slam Baku: van t End (NED) - Baker (JPN) [-90kg] final",
+   "channel": "judo “match15” fan",
+   "athletes": [
+    "판트 엔트"
+   ],
+   "tech": [],
+   "event": "바쿠 그랜드슬램 2015",
+   "published": "2015-05-12",
+   "added": "2026-12-22",
+   "sec": 98
+  },
+  {
    "id": "k4ZHvtmOrwY",
    "type": "match",
    "title": "【男子90kg級決勝　ベイカー茉秋vs吉田優也】平成27年全日本選抜柔道体重別選手権大会｜柔道チャンネル",
@@ -67269,7 +67291,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-21T21:50:12.041Z",
+ "checkedAt": "2026-12-22T03:57:38.934Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67408,6 +67430,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 9,
+ "nextTechnique": 15,
  "techniqueLap": 3
 }
