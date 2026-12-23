@@ -6183,6 +6183,21 @@
    "sec": 2020
   },
   {
+   "id": "HBXZcjmO5wE",
+   "type": "match",
+   "title": "Sanshiro Murao🇯🇵 vs Lasha Bekauri🇬🇪 -90kg round of 16",
+   "channel": "Judo watch",
+   "athletes": [
+    "베카우리",
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-10-31",
+   "added": "2026-12-23",
+   "sec": 98
+  },
+  {
    "id": "nIHT4NxZvvk",
    "type": "match",
    "title": "🏆 Final -90 Kg | Ivaylo IVANOV (BUL) vs Mihail LATISEV (MDA) | Abu Dhabi Grand Slam 2026 🏆",
@@ -29377,6 +29392,21 @@
    "published": "2024-09-28",
    "added": "2026-12-12",
    "sec": 176
+  },
+  {
+   "id": "olxknftAAug",
+   "common": true,
+   "type": "tech",
+   "title": "3 Hip Variations of Sode Tsurikomi Goshi",
+   "channel": "The Judo Way of Life",
+   "athletes": [],
+   "tech": [
+    "소매들어허리채기"
+   ],
+   "event": "",
+   "published": "2024-09-26",
+   "added": "2026-12-23",
+   "sec": 147
   },
   {
    "id": "Fx5Lvk-qOyA",
@@ -67749,7 +67779,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-23T03:58:22.997Z",
+ "checkedAt": "2026-12-23T09:57:36.046Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67888,6 +67918,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 39,
+ "nextTechnique": 45,
  "techniqueLap": 3
 }
