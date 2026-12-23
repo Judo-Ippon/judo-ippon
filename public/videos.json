@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2403,6 +2403,65 @@
   "eIZRZZeBV9Q"
  ],
  "videos": [
+  {
+   "id": "WSlIAHJu9WI",
+   "type": "match",
+   "title": "【速報】田嶋剛希が世界選手権代表に内定！男子90キロ級は日本から2人派遣決定…世界王者の再挑戦に注目集まる！",
+   "channel": "JAPAN NEWS TODAY 🇯🇵",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-12-23",
+   "added": "2026-12-24",
+   "sec": 356
+  },
+  {
+   "id": "IEQ8tf-DYv0",
+   "type": "match",
+   "title": "🔥🥋【柔道界に激震‼️】田嶋剛希が2027年世界選手権代表に内定！90kg級で異例の2人派遣決定…村尾三四郎と最強タッグ結成へ！世界制覇の可能性がヤバすぎる🏆🌍",
+   "channel": "🇯🇵 JP Pulse",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권 2027",
+   "published": "2026-12-23",
+   "added": "2026-12-24",
+   "sec": 590
+  },
+  {
+   "id": "Wp-o0YYvLOU",
+   "type": "match",
+   "title": "田嶋剛希、世界柔道代表に電撃追加！阿部詩ら7人決定、村尾三四郎と90キロ級2人派遣へ",
+   "channel": "Japan Sports",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-12-23",
+   "added": "2026-12-24",
+   "sec": 499
+  },
+  {
+   "id": "AOcpoJSOjTA",
+   "type": "match",
+   "title": "柔道日本代表に田嶋剛希が追加内定！村尾三四郎との90キロ級代表争いに注目",
+   "channel": "JAPANスポーツLIVE",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-23",
+   "added": "2026-12-24",
+   "sec": 154
+  },
   {
    "id": "JxDjRnPX8kA",
    "type": "match",
@@ -67779,7 +67838,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-23T09:57:36.046Z",
+ "checkedAt": "2026-12-23T15:56:33.802Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67918,6 +67977,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 45,
+ "nextTechnique": 51,
  "techniqueLap": 3
 }
