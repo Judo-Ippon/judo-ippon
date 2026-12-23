@@ -2398,9 +2398,347 @@
   "CHf7wl7-q5E",
   "6KqqBb84O84",
   "Z-CL_r2zASY",
-  "ww-kx2PP__A"
+  "ww-kx2PP__A",
+  "A29JORhDW1k",
+  "eIZRZZeBV9Q"
  ],
  "videos": [
+  {
+   "id": "JxDjRnPX8kA",
+   "type": "match",
+   "title": "EREN DÜRÜKTAŞ - İBRAHİM MUHAMMED SIRIM 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 99
+  },
+  {
+   "id": "OckNeG5pfps",
+   "type": "match",
+   "title": "DORUK KARABAŞLI - KEREM YILMAZ 90KG First Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 262
+  },
+  {
+   "id": "w1vTrsKShH0",
+   "type": "match",
+   "title": "ATİLLA DİNÇ - Hamza Poyraz KAYA 90KG Quarter Final",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 195
+  },
+  {
+   "id": "9L-VIwPvtQQ",
+   "type": "match",
+   "title": "AHMET BUĞRA KISA - Hamza Poyraz KAYA 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 153
+  },
+  {
+   "id": "7upmS36EwAo",
+   "type": "match",
+   "title": "DORUK KARABAŞLI - SAADETTİN EFE GELENOĞLU 90KG Repechage 3",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 90
+  },
+  {
+   "id": "xryprTVhAU8",
+   "type": "match",
+   "title": "FATİH TANUR ÇOŞKUN - OSMAN DÜZGÜN 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 124
+  },
+  {
+   "id": "uROtC8LloEA",
+   "type": "match",
+   "title": "Abdul Khalim Reshiev - FUAT TAHA ARSLAN 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 98
+  },
+  {
+   "id": "sYl7oKH2roE",
+   "type": "match",
+   "title": "BERAT MAHİR ÖZYER - SAADETTİN EFE GELENOĞLU 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 84
+  },
+  {
+   "id": "eCbcjjvwoio",
+   "type": "match",
+   "title": "ÖMER FARUK AKDEMİR - DORUK KARABAŞLI 90KG Repechage Final",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 290
+  },
+  {
+   "id": "mPPnxuVMbXg",
+   "type": "match",
+   "title": "İBRAHİM MUHAMMED SIRIM - Hamza Poyraz KAYA 90KG Repechage 3",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 191
+  },
+  {
+   "id": "r0sU3Mzb19g",
+   "type": "match",
+   "title": "İSLAM ALTIN - SAADETTİN EFE GELENOĞLU 90KG Third Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 294
+  },
+  {
+   "id": "O0WBEoNdOP4",
+   "type": "match",
+   "title": "Abdul Khalim Reshiev - ABDULKADİR AFŞİN 90KG Repechage 3",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 442
+  },
+  {
+   "id": "VvqJ36wtKnk",
+   "type": "match",
+   "title": "DORUK KARABAŞLI - ALPER KIVANÇ İTAH 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 142
+  },
+  {
+   "id": "zDWgfv6qUEA",
+   "type": "match",
+   "title": "FATİH TANUR ÇOŞKUN - DORUK KARABAŞLI 90KG Repechage 2",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 358
+  },
+  {
+   "id": "Kg5WE74kPuk",
+   "type": "match",
+   "title": "ABDULKADİR AFŞİN - HAMZA DURMAZ 90KG Third Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 342
+  },
+  {
+   "id": "PVSkrzN8jfU",
+   "type": "match",
+   "title": "POLAT ŞENTÜRK - BERAT BUĞRA AYKAÇ 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 526
+  },
+  {
+   "id": "yayWeo_eQhw",
+   "type": "match",
+   "title": "ÖMER FARUK AKDEMİR - YUSUF ÖZEL 90KG Repechage 3",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 508
+  },
+  {
+   "id": "eToYZD3Ua64",
+   "type": "match",
+   "title": "YUSUF İHSAN DOĞRU - Ramazan Karabacak 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 301
+  },
+  {
+   "id": "gZPPKJJgXqk",
+   "type": "match",
+   "title": "Abdul Khalim Reshiev - FATİH DURSUN 90KG Third Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 252
+  },
+  {
+   "id": "UJehleSUTCg",
+   "type": "match",
+   "title": "FATİH DURSUN - ABDULKADİR AFŞİN 90KG Quarter Final",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 571
+  },
+  {
+   "id": "bvTFifpclfI",
+   "type": "match",
+   "title": "Ramazan Karabacak - TUFAN BERKAY AKSOY 90KG First Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 298
+  },
+  {
+   "id": "JvH_yJaOHBc",
+   "type": "match",
+   "title": "ATİLLA DİNÇ - FATİH DURSUN 90KG Semi Final",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 384
+  },
+  {
+   "id": "o6jjgTrHB70",
+   "type": "match",
+   "title": "ALİ ARDA KARA - İSLAM ALTIN 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 526
+  },
+  {
+   "id": "vrlk86hIYb4",
+   "type": "match",
+   "title": "ADEM YİĞİT TÜFEKLİ - ABDULKADİR AFŞİN 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 242
+  },
+  {
+   "id": "PKbmEyiM89Y",
+   "type": "match",
+   "title": "FATİH DURSUN - Abdulmalik Reshiev 90KG Final",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 178
+  },
+  {
+   "id": "HLqout7pRhQ",
+   "type": "match",
+   "title": "YUSUF ÖZEL - POLAT ŞENTÜRK 90KG Third Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 573
+  },
+  {
+   "id": "v-fIKncNl5k",
+   "type": "match",
+   "title": "YİĞİT ÖZMEN - Abdulmalik Reshiev 90KG Second Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 114
+  },
+  {
+   "id": "GZPKAmFD1Ag",
+   "type": "match",
+   "title": "İBRAHİM MUHAMMED SIRIM - ABDULKADİR AFŞİN 90KG Repechage Final",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-23",
+   "sec": 341
+  },
   {
    "id": "Ku8DKZR-G7w",
    "type": "match",
@@ -67334,6 +67672,21 @@
    "sec": 260
   },
   {
+   "id": "lFut-EkIjJ4",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Throws for Beginners: Basics of O-Goshi",
+   "channel": "Kaze Uta Budo Kai / Windsong Dojo",
+   "athletes": [],
+   "tech": [
+    "허리껴치기"
+   ],
+   "event": "",
+   "published": "2010-06-09",
+   "added": "2026-12-23",
+   "sec": 170
+  },
+  {
    "id": "p7FP0D_4pbw",
    "type": "match",
    "title": "Judo video- [-90kg] Ilias Iliadis (GRE) -- Mark Huizinga (NED).mp4",
@@ -67396,7 +67749,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-22T21:47:15.409Z",
+ "checkedAt": "2026-12-23T03:58:22.997Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67535,6 +67888,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 33,
+ "nextTechnique": 39,
  "techniqueLap": 3
 }
