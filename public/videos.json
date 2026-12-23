@@ -2400,7 +2400,11 @@
   "Z-CL_r2zASY",
   "ww-kx2PP__A",
   "A29JORhDW1k",
-  "eIZRZZeBV9Q"
+  "eIZRZZeBV9Q",
+  "PGB13GcU4Zw",
+  "3-yb5hsBGRo",
+  "jYcGcJHdtMQ",
+  "l2csSZXF2Cc"
  ],
  "videos": [
   {
@@ -2461,6 +2465,33 @@
    "published": "2026-12-23",
    "added": "2026-12-24",
    "sec": 154
+  },
+  {
+   "id": "rUJL4VfP3ik",
+   "type": "match",
+   "title": "İSLAM ALTIN - ORHAN EMİR YALÇINKAYA 90KG First Round",
+   "channel": "Türkiye Judo Federasyonu",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-24",
+   "sec": 82
+  },
+  {
+   "id": "QkuVKgvZWik",
+   "common": true,
+   "type": "tech",
+   "title": "유도 기무라 안오금띄기 실전 기술ㅣKimura Sumi-Gaeshi",
+   "channel": "PROJECT DOJO | JUDO CLASS",
+   "athletes": [],
+   "tech": [
+    "안오금띄기"
+   ],
+   "event": "",
+   "published": "2026-12-22",
+   "added": "2026-12-24",
+   "sec": 482
   },
   {
    "id": "JxDjRnPX8kA",
@@ -67838,7 +67869,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-23T15:56:33.802Z",
+ "checkedAt": "2026-12-23T21:48:43.264Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -67977,6 +68008,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 51,
+ "nextTechnique": 57,
  "techniqueLap": 3
 }
