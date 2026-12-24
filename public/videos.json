@@ -32598,6 +32598,22 @@
    "sec": 432
   },
   {
+   "id": "jbfPRk5MgyU",
+   "common": true,
+   "type": "tech",
+   "title": "Full Judo Lesson/Class: learning to counter the Osoto gari and Ne Waza Turnover",
+   "channel": "Lakea Vargas",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기",
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2024-03-28",
+   "added": "2026-12-24",
+   "sec": 697
+  },
+  {
    "id": "TDYlZQ4JLPY",
    "common": true,
    "type": "tech",
@@ -67869,7 +67885,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-23T21:48:43.264Z",
+ "checkedAt": "2026-12-24T03:58:44.937Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68008,6 +68024,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 57,
+ "nextTechnique": 63,
  "techniqueLap": 3
 }
