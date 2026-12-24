@@ -2405,9 +2405,24 @@
   "3-yb5hsBGRo",
   "jYcGcJHdtMQ",
   "l2csSZXF2Cc",
-  "XPsFAuJC7dc"
+  "XPsFAuJC7dc",
+  "_33aKydoomo"
  ],
  "videos": [
+  {
+   "id": "xb300Kx8HiE",
+   "type": "match",
+   "title": "🇯🇵 🥇 Goki Tajima | Best of Dushanbe World Judo Masters 2026 | -90 kg #Shorts",
+   "channel": "Ippon & Beyond",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "두샨베 마스터스 2026",
+   "published": "2026-12-24",
+   "added": "2026-12-25",
+   "sec": 136
+  },
   {
    "id": "cPR19IvDLP4",
    "common": true,
@@ -11362,6 +11377,21 @@
    "published": "2026-06-06",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "DmBBhuHOzY4",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Sukui Nage - Judo Pro Tip",
+   "channel": "The School Of Self Defense",
+   "athletes": [],
+   "tech": [
+    "다리들어메치기"
+   ],
+   "event": "",
+   "published": "2026-06-05",
+   "added": "2026-12-25",
+   "sec": 354
   },
   {
    "id": "aJh0LFCMlBo",
@@ -40818,6 +40848,21 @@
    "sec": 30
   },
   {
+   "id": "HNV8awf0L3Q",
+   "common": true,
+   "type": "tech",
+   "title": "➡️ KATA-GURUMA OF JUDO TECHNIQUES #judo #judofamily",
+   "channel": "JUDOKA /ALL ROUNDER",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2023-02-04",
+   "added": "2026-12-25",
+   "sec": 31
+  },
+  {
    "id": "qKC5I0aibzE",
    "type": "match",
    "title": "격투기선수90kg vs 레슬링 세계1등 70kg",
@@ -61723,6 +61768,21 @@
    "sec": 52
   },
   {
+   "id": "z_sAYwbR38I",
+   "common": true,
+   "type": "tech",
+   "title": "Les secrets de Kata Guruma: tuto, formes autorisées et interdites",
+   "channel": "Dojo En Ligne",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2019-07-04",
+   "added": "2026-12-25",
+   "sec": 668
+  },
+  {
    "id": "JlNm7xb12OY",
    "common": true,
    "type": "tech",
@@ -67943,7 +68003,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-24T15:56:26.257Z",
+ "checkedAt": "2026-12-24T21:46:52.850Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68082,6 +68142,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 4,
+ "nextTechnique": 10,
  "techniqueLap": 4
 }
