@@ -2408,6 +2408,22 @@
  ],
  "videos": [
   {
+   "id": "cPR19IvDLP4",
+   "common": true,
+   "type": "tech",
+   "title": "【投の形「腰技」】左右釣込腰の全体の流れがわかる#柔道 #投の形 #腰技 #釣込腰 #形 #昇段審査 #柔道形 #柔道上達 #judo #Nage-no-kata #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "허리채기",
+    "본"
+   ],
+   "event": "",
+   "published": "2026-12-24",
+   "added": "2026-12-24",
+   "sec": 44
+  },
+  {
    "id": "WSlIAHJu9WI",
    "type": "match",
    "title": "【速報】田嶋剛希が世界選手権代表に内定！男子90キロ級は日本から2人派遣決定…世界王者の再挑戦に注目集まる！",
@@ -2984,6 +3000,20 @@
    "published": "2026-12-21",
    "added": "2026-12-21",
    "sec": 94
+  },
+  {
+   "id": "PLtTbBNiqsg",
+   "type": "match",
+   "title": "Goki TAJIMA  -90  CHAMPION  Dushanbe World Judo Masters 2026",
+   "channel": "Championship Judo ",
+   "athletes": [
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "두샨베 마스터스 2026",
+   "published": "2026-12-20",
+   "added": "2026-12-24",
+   "sec": 1339
   },
   {
    "id": "2CteVvtc4CY",
@@ -67885,7 +67915,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-24T03:58:44.937Z",
+ "checkedAt": "2026-12-24T09:57:42.222Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68024,6 +68054,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 63,
+ "nextTechnique": 69,
  "techniqueLap": 3
 }
