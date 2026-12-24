@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2404,7 +2404,8 @@
   "PGB13GcU4Zw",
   "3-yb5hsBGRo",
   "jYcGcJHdtMQ",
-  "l2csSZXF2Cc"
+  "l2csSZXF2Cc",
+  "XPsFAuJC7dc"
  ],
  "videos": [
   {
@@ -3142,6 +3143,21 @@
    "published": "2026-12-20",
    "added": "2026-12-20",
    "sec": 752
+  },
+  {
+   "id": "RYK9nyk9sik",
+   "common": true,
+   "type": "tech",
+   "title": "TUTORIAL SEOI OTOSHI CON UNINTENTODEJUDOKA",
+   "channel": "unintentodejudoka",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-19",
+   "added": "2026-12-25",
+   "sec": 172
   },
   {
    "id": "VqOUY-QVzVo",
@@ -27770,6 +27786,18 @@
    "published": "2025-01-03",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "Xj6645MoYio",
+   "type": "match",
+   "title": "Eljan Hajiyev -90kg#fyp#judo#ipon#wazari#japan#azerbaijan#europe",
+   "channel": "JUDO_WORLD ",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2025-01-01",
+   "added": "2026-12-25",
+   "sec": 13
   },
   {
    "id": "CKSBbSW6_6c",
@@ -67915,7 +67943,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-24T09:57:42.222Z",
+ "checkedAt": "2026-12-24T15:56:26.257Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68054,6 +68082,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 69,
- "techniqueLap": 3
+ "nextTechnique": 4,
+ "techniqueLap": 4
 }
