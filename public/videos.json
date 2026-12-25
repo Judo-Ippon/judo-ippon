@@ -2406,7 +2406,10 @@
   "jYcGcJHdtMQ",
   "l2csSZXF2Cc",
   "XPsFAuJC7dc",
-  "_33aKydoomo"
+  "_33aKydoomo",
+  "AGfLxC8z0cA",
+  "ds9n5qZFPjs",
+  "6x5gZj0o4KE"
  ],
  "videos": [
   {
@@ -4711,21 +4714,6 @@
    "published": "2026-12-03",
    "added": "2026-12-16",
    "sec": 6
-  },
-  {
-   "id": "VmOFPr7r1LQ",
-   "type": "match",
-   "title": "決勝は魂のぶつかり合い！村尾三四郎が田嶋剛希との死闘を制しチャンピオンに輝いた日｜なぜ村尾三四郎は負けなかったのか？",
-   "channel": "柔道魂-JP",
-   "athletes": [
-    "무라오 산시로",
-    "다지마 고키"
-   ],
-   "tech": [],
-   "event": "",
-   "published": "2026-12-03",
-   "added": "2026-12-13",
-   "sec": 873
   },
   {
    "id": "14V5Gf9ZoBk",
@@ -32762,6 +32750,21 @@
    "published": "2024-03-28",
    "added": "2026-12-12",
    "sec": 33
+  },
+  {
+   "id": "sK0NrFneagg",
+   "common": true,
+   "type": "tech",
+   "title": "質問【石川先生の内股の入り方知りたい】　#柔道　#judo #shorts",
+   "channel": "石川道場TV",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2024-03-27",
+   "added": "2026-12-25",
+   "sec": 31
   },
   {
    "id": "lSRFX4ANe0k",
@@ -68003,7 +68006,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-24T21:46:52.850Z",
+ "checkedAt": "2026-12-25T03:59:25.317Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68142,6 +68145,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 10,
+ "nextTechnique": 16,
  "techniqueLap": 4
 }
