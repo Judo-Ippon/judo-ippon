@@ -2409,9 +2409,37 @@
   "_33aKydoomo",
   "AGfLxC8z0cA",
   "ds9n5qZFPjs",
-  "6x5gZj0o4KE"
+  "6x5gZj0o4KE",
+  "yi6Md_Ucsw0"
  ],
  "videos": [
+  {
+   "id": "vy8Iy2cuZSI",
+   "type": "match",
+   "title": "🇯🇵 HARUYA KAIHORI (?) vs TSUYOSHI HINOYAMA (?) 🇯🇵 | -90 KG 🥇 GOLD WINNER | Kodokan Cup 2026",
+   "channel": "Ippon & Beyond",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-25",
+   "added": "2026-12-25",
+   "sec": 370
+  },
+  {
+   "id": "1vLAWRIb6r0",
+   "common": true,
+   "type": "tech",
+   "title": "海老沼 匡「内股」／ EBINUMA Masashi ''Uchi-mata''",
+   "channel": "KODOKAN",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-25",
+   "added": "2026-12-25",
+   "sec": 759
+  },
   {
    "id": "xb300Kx8HiE",
    "type": "match",
@@ -44350,6 +44378,21 @@
    "sec": 1765
   },
   {
+   "id": "nk9Ot6hr6us",
+   "common": true,
+   "type": "tech",
+   "title": "【内柴正人】小内刈の打込み",
+   "channel": "Masato Uchishiba",
+   "athletes": [],
+   "tech": [
+    "안뒤축후리기"
+   ],
+   "event": "",
+   "published": "2022-04-15",
+   "added": "2026-12-25",
+   "sec": 132
+  },
+  {
    "id": "NxBI64l_K04",
    "common": true,
    "type": "tech",
@@ -46814,6 +46857,21 @@
    "published": "2021-11-27",
    "added": "2026-12-12",
    "sec": 54
+  },
+  {
+   "id": "TvB-IM-QO_0",
+   "common": true,
+   "type": "tech",
+   "title": "（Judo 柔道）大内刈りの基本的なコツ",
+   "channel": "Akira Peach Jesus Café House",
+   "athletes": [],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2021-11-25",
+   "added": "2026-12-25",
+   "sec": 63
   },
   {
    "id": "6FzxXb4N1Xg",
@@ -68006,7 +68064,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-25T03:59:25.317Z",
+ "checkedAt": "2026-12-25T09:55:10.046Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68145,6 +68203,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 16,
+ "nextTechnique": 22,
  "techniqueLap": 4
 }
