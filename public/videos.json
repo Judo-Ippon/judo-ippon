@@ -2412,9 +2412,22 @@
   "6x5gZj0o4KE",
   "yi6Md_Ucsw0",
   "pB5LFQ9mApw",
-  "Vh9QfB8i0N0"
+  "Vh9QfB8i0N0",
+  "2RjTKVKRABw"
  ],
  "videos": [
+  {
+   "id": "aARxEUAr70o",
+   "type": "match",
+   "title": "Dushanbe World Judo 2026 • 73kg MITRU . 81kg STERPU si PELIVAN . 90kg LATISEV . 100kg GHIMBOVSCHI",
+   "channel": "COTOLUPENCO  SERGEI",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-25",
+   "added": "2026-12-26",
+   "sec": 2671
+  },
   {
    "id": "_YqI55PNkC8",
    "common": true,
@@ -66580,6 +66593,21 @@
    "sec": 86
   },
   {
+   "id": "_k6iR4SHULs",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Lesson 3 - Sasae Tsurikomi Ashi",
+   "channel": "Judo Master",
+   "athletes": [],
+   "tech": [
+    "발목받치기"
+   ],
+   "event": "",
+   "published": "2015-06-16",
+   "added": "2026-12-26",
+   "sec": 692
+  },
+  {
    "id": "97WMrPZN9U4",
    "common": true,
    "type": "tech",
@@ -68081,7 +68109,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-25T15:51:37.525Z",
+ "checkedAt": "2026-12-25T21:44:34.706Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68220,6 +68248,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 28,
+ "nextTechnique": 34,
  "techniqueLap": 4
 }
