@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2410,9 +2410,26 @@
   "AGfLxC8z0cA",
   "ds9n5qZFPjs",
   "6x5gZj0o4KE",
-  "yi6Md_Ucsw0"
+  "yi6Md_Ucsw0",
+  "pB5LFQ9mApw",
+  "Vh9QfB8i0N0"
  ],
  "videos": [
+  {
+   "id": "_YqI55PNkC8",
+   "common": true,
+   "type": "tech",
+   "title": "부산체고 유도부 업어치기 특훈",
+   "channel": "우아유도관",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-25",
+   "added": "2026-12-26",
+   "sec": 50
+  },
   {
    "id": "vy8Iy2cuZSI",
    "type": "match",
@@ -68064,7 +68081,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-25T09:55:10.046Z",
+ "checkedAt": "2026-12-25T15:51:37.525Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68203,6 +68220,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 22,
+ "nextTechnique": 28,
  "techniqueLap": 4
 }
