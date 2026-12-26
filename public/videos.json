@@ -2414,9 +2414,25 @@
   "pB5LFQ9mApw",
   "Vh9QfB8i0N0",
   "2RjTKVKRABw",
-  "6-MgOmujW6I"
+  "6-MgOmujW6I",
+  "7oUdJYMIfQw"
  ],
  "videos": [
+  {
+   "id": "cTb9pGScn3Y",
+   "common": true,
+   "type": "tech",
+   "title": "소매들어허리채기의 핵심 원리 완벽 가이드",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "소매들어허리채기"
+   ],
+   "event": "",
+   "published": "2026-12-26",
+   "added": "2026-12-26",
+   "sec": 256
+  },
   {
    "id": "aARxEUAr70o",
    "type": "match",
@@ -68167,7 +68183,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-26T03:54:07.527Z",
+ "checkedAt": "2026-12-26T09:45:59.825Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68306,6 +68322,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 40,
+ "nextTechnique": 46,
  "techniqueLap": 4
 }
