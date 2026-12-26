@@ -2413,7 +2413,8 @@
   "yi6Md_Ucsw0",
   "pB5LFQ9mApw",
   "Vh9QfB8i0N0",
-  "2RjTKVKRABw"
+  "2RjTKVKRABw",
+  "6-MgOmujW6I"
  ],
  "videos": [
   {
@@ -41190,6 +41191,21 @@
    "sec": 132
   },
   {
+   "id": "FGOCRjqUm_w",
+   "common": true,
+   "type": "tech",
+   "title": "HARAI GOSHI BASICS",
+   "channel": "welcomematstevescott",
+   "athletes": [],
+   "tech": [
+    "허리후리기"
+   ],
+   "event": "",
+   "published": "2023-01-18",
+   "added": "2026-12-26",
+   "sec": 132
+  },
+  {
    "id": "D42ggQf2AUA",
    "common": true,
    "type": "tech",
@@ -63756,6 +63772,18 @@
    "sec": 155
   },
   {
+   "id": "_uC23qnp4U4",
+   "type": "match",
+   "title": "[실업유도] 이성호 국군체육부대 vs 이홍규 양평구청  -90kg 8강",
+   "channel": "주바코",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2018-08-15",
+   "added": "2026-12-26",
+   "sec": 486
+  },
+  {
    "id": "MnCTvwUl2zk",
    "type": "match",
    "title": "[실업유도] 이성호 국군체육부대 vs 이규원 용인시청 -90kg 준결승",
@@ -67865,6 +67893,21 @@
    "sec": 425
   },
   {
+   "id": "8uMpScY5cGs",
+   "common": true,
+   "type": "tech",
+   "title": "Hane Goshi (Mr. Shin's Tournament Technique)",
+   "channel": "WINNING",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2012-01-31",
+   "added": "2026-12-26",
+   "sec": 90
+  },
+  {
    "id": "nPTL7jp6ERE",
    "type": "tech",
    "ko": "하위징아 기술 강의 2: 업어치기",
@@ -67988,6 +68031,21 @@
    "sec": 56
   },
   {
+   "id": "G_ch87WDuzk",
+   "common": true,
+   "type": "tech",
+   "title": "Judo: Hane-Goshi, a Brief Tutorial",
+   "channel": "carlsonics",
+   "athletes": [],
+   "tech": [
+    "허리튀기"
+   ],
+   "event": "",
+   "published": "2011-08-17",
+   "added": "2026-12-26",
+   "sec": 85
+  },
+  {
    "id": "ZUtv8P032pI",
    "type": "tech",
    "title": "ilias iliadis world champion 2011 brilliant throwing demo at www.pro-judo-camp.com",
@@ -68109,7 +68167,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-25T21:44:34.706Z",
+ "checkedAt": "2026-12-26T03:54:07.527Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68248,6 +68306,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 34,
+ "nextTechnique": 40,
  "techniqueLap": 4
 }
