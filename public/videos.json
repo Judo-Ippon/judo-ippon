@@ -2415,7 +2415,8 @@
   "Vh9QfB8i0N0",
   "2RjTKVKRABw",
   "6-MgOmujW6I",
-  "7oUdJYMIfQw"
+  "7oUdJYMIfQw",
+  "4wodFSWdF14"
  ],
  "videos": [
   {
@@ -7841,6 +7842,21 @@
    "published": "2026-10-06",
    "added": "2026-12-12",
    "sec": 1761
+  },
+  {
+   "id": "BjqfJ8FiLUA",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Champion Secret Grip ( Harasawa)",
+   "channel": "The Judo Nomad l Julien Brulard ",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-10-05",
+   "added": "2026-12-27",
+   "sec": 35
   },
   {
    "id": "bv4BPrP1VhA",
@@ -27555,6 +27571,21 @@
    "published": "2025-01-16",
    "added": "2026-12-12",
    "sec": 255
+  },
+  {
+   "id": "8mxZN7EFBB8",
+   "common": true,
+   "type": "tech",
+   "title": "Do THIS to fix your Tani Otoshi!!!",
+   "channel": "TRITAC Martial Arts",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2025-01-14",
+   "added": "2026-12-27",
+   "sec": 46
   },
   {
    "id": "fAIAFqNqVes",
@@ -68213,7 +68244,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-26T15:42:24.305Z",
+ "checkedAt": "2026-12-26T21:42:02.106Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68352,6 +68383,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 52,
+ "nextTechnique": 58,
  "techniqueLap": 4
 }
