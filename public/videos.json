@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2432,6 +2432,21 @@
    "published": "2026-12-26",
    "added": "2026-12-26",
    "sec": 256
+  },
+  {
+   "id": "H0jejpg9kms",
+   "type": "match",
+   "title": "無差別の決勝に90キロ級が2人、田嶋剛希と村尾三四郎の最後の28秒 #shorts #柔道 #田嶋剛希",
+   "channel": "ABST",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-25",
+   "added": "2026-12-27",
+   "sec": 59
   },
   {
    "id": "aARxEUAr70o",
@@ -26636,6 +26651,21 @@
    "published": "2025-02-12",
    "added": "2026-12-12",
    "sec": 250
+  },
+  {
+   "id": "lJX6U4BrnzM",
+   "common": true,
+   "type": "tech",
+   "title": "A quick guide to Tomoe-nage!",
+   "channel": "The Judo Journal",
+   "athletes": [],
+   "tech": [
+    "배대뒤치기"
+   ],
+   "event": "",
+   "published": "2025-02-11",
+   "added": "2026-12-27",
+   "sec": 100
   },
   {
    "id": "ODvoiuymI_M",
@@ -68183,7 +68213,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-26T09:45:59.825Z",
+ "checkedAt": "2026-12-26T15:42:24.305Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68322,6 +68352,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 46,
+ "nextTechnique": 52,
  "techniqueLap": 4
 }
