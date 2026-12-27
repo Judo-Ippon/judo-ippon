@@ -10971,6 +10971,21 @@
    "sec": 344
   },
   {
+   "id": "SkEmkqfSk08",
+   "common": true,
+   "type": "tech",
+   "title": "Judo Secrets: Master the Pin Control for Victory! #shorts",
+   "channel": "Skool Judo",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2026-06-22",
+   "added": "2026-12-27",
+   "sec": 32
+  },
+  {
    "id": "A90OCY2Vcc4",
    "type": "tech",
    "title": "【柔道】村尾三四郎選手 大内刈",
@@ -63849,6 +63864,18 @@
    "sec": 155
   },
   {
+   "id": "nq8yKUnkPfI",
+   "type": "match",
+   "title": "[실업유도] 홍석웅 용인시청 vs 문규준 국군체육부대  -90kg 16강",
+   "channel": "주바코",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2018-08-15",
+   "added": "2026-12-27",
+   "sec": 304
+  },
+  {
    "id": "_uC23qnp4U4",
    "type": "match",
    "title": "[실업유도] 이성호 국군체육부대 vs 이홍규 양평구청  -90kg 8강",
@@ -68197,6 +68224,21 @@
    "sec": 393
   },
   {
+   "id": "G8dq8HJspEw",
+   "common": true,
+   "type": "tech",
+   "title": "柔道教室　送り襟絞め（首を二倍に編）",
+   "channel": "ssjmn078",
+   "athletes": [],
+   "tech": [
+    "조르기"
+   ],
+   "event": "",
+   "published": "2010-05-21",
+   "added": "2026-12-27",
+   "sec": 110
+  },
+  {
    "id": "F1qh4Pq2p7k",
    "type": "match",
    "ko": "데니소프 vs 리파르텔리아니",
@@ -68244,7 +68286,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-26T21:42:02.106Z",
+ "checkedAt": "2026-12-27T03:57:30.699Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68383,6 +68425,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 58,
+ "nextTechnique": 64,
  "techniqueLap": 4
 }
