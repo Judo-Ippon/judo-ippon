@@ -2416,9 +2416,55 @@
   "2RjTKVKRABw",
   "6-MgOmujW6I",
   "7oUdJYMIfQw",
-  "4wodFSWdF14"
+  "4wodFSWdF14",
+  "j2bIJa6YITc",
+  "oCawjDSbEOk"
  ],
  "videos": [
+  {
+   "id": "IKK76eeFbEI",
+   "common": true,
+   "type": "tech",
+   "title": "업어치기를 왜 이렇게 잘하는건데?",
+   "channel": "왼쪽유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-27",
+   "added": "2026-12-27",
+   "sec": 47
+  },
+  {
+   "id": "8ohPx-ThJ6M",
+   "common": true,
+   "type": "tech",
+   "title": "技に入りやすくなる釣り手の基本「手首を使う」#柔道 #釣り手 #組手 #手首の使い方 #脱力 #崩し #柔道技解説 #柔道上達 #基本動作 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-12-27",
+   "added": "2026-12-27",
+   "sec": 35
+  },
+  {
+   "id": "UMFk2kKLmjE",
+   "type": "match",
+   "title": "【世界一誰も止められない！】村尾三四郎が世界強豪を連破し金メダル｜2026バクー世界柔道 男子90kg級",
+   "channel": "柔道ワールドクラッシュ",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "세계선수권 2026",
+   "published": "2026-12-27",
+   "added": "2026-12-27",
+   "sec": 923
+  },
   {
    "id": "cTb9pGScn3Y",
    "common": true,
@@ -3616,6 +3662,22 @@
    "sec": 347
   },
   {
+   "id": "_OOWI1JLSM0",
+   "type": "match",
+   "title": "村尾の完璧な内股で一本！ #柔道 #judo #スポーツ",
+   "channel": "TATAMI TV",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2026-12-11",
+   "added": "2026-12-27",
+   "sec": 10
+  },
+  {
    "id": "F5TSp6NzAGI",
    "type": "match",
    "title": "성동구 유도대회 남일반 청년부 -90kg 1위 이준석 축하합니다!!",
@@ -4323,6 +4385,20 @@
    "published": "2026-12-06",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "G_C6SA9K7e8",
+   "type": "match",
+   "title": "Tokyo Grand Slam 2026, Sanchiro Murao 🇯🇵-90 Kg, #judovip #judo #judo",
+   "channel": "Judo Vip",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "도쿄 그랜드슬램 2026",
+   "published": "2026-12-05",
+   "added": "2026-12-27",
+   "sec": 37
   },
   {
    "id": "mS9YJCb8RjE",
@@ -40110,6 +40186,21 @@
    "sec": 464
   },
   {
+   "id": "CZKsisZeuXc",
+   "common": true,
+   "type": "tech",
+   "title": "How to Execute the Perfect Juji-Gatame Judo Armlock",
+   "channel": "Matsuru",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2023-04-05",
+   "added": "2026-12-27",
+   "sec": 125
+  },
+  {
    "id": "lEEvMyaS7wE",
    "type": "match",
    "title": "【柔道チャンネル】男子90kg級決勝「全日本選抜柔道体重別選手権大会（2023年）」｜YouTube動画",
@@ -40573,6 +40664,22 @@
    "published": "2023-03-04",
    "added": "2026-12-12",
    "sec": 1214
+  },
+  {
+   "id": "nYDFJ0ASkkI",
+   "common": true,
+   "type": "tech",
+   "title": "#shorts 【愛知大成高校柔道部☀️渡邊監督考案の🌍無重力背負いを津島北高校柔道部有馬コーチが解説‼️🔥情報内股🔥は只今修行中🥋💦】super judo technique💥",
+   "channel": "大成チャンネルNAOTO ARIMA",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "허벅다리걸기"
+   ],
+   "event": "",
+   "published": "2023-03-03",
+   "added": "2026-12-27",
+   "sec": 59
   },
   {
    "id": "G-LEgNwg0U4",
@@ -42800,6 +42907,20 @@
    "sec": 246
   },
   {
+   "id": "bkUJWjkMiag",
+   "type": "match",
+   "title": "Bekauri Lasha🥇🇬🇪|Final|-90Kg| Ippon??😱|🇦🇹Oberwart European Open Senior 2022 Judo",
+   "channel": "Kakashijudo16",
+   "athletes": [
+    "베카우리"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2022-09-04",
+   "added": "2026-12-27",
+   "sec": 14
+  },
+  {
    "id": "UlcrulKQfP4",
    "common": true,
    "type": "tech",
@@ -43372,6 +43493,18 @@
    "sec": 31
   },
   {
+   "id": "HqbqDvPmpiU",
+   "type": "match",
+   "title": "gviniashvili.beka 🇬🇪 -90kg, bronze 🥉 medal contestGrand Slam Hungary 🇭🇺 2022#judo #柔道 #motivation",
+   "channel": "Judo Vlogs",
+   "athletes": [],
+   "tech": [],
+   "event": "그랜드슬램 2022",
+   "published": "2022-07-12",
+   "added": "2026-12-27",
+   "sec": 7
+  },
+  {
    "id": "aBhie3L18WI",
    "type": "match",
    "title": "ILIADIS ILIAS-90kg and-81kg#shorts",
@@ -43863,6 +43996,21 @@
    "published": "2022-05-27",
    "added": "2026-12-12",
    "sec": 30
+  },
+  {
+   "id": "U7OdgsxB52Q",
+   "common": true,
+   "type": "tech",
+   "title": "FEMALE JUDO &vert; ARMBAR Tutorial: \"FOOT ON FACE\" Juji-Gatame (Armlock)",
+   "channel": "Female Judo",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2022-05-26",
+   "added": "2026-12-27",
+   "sec": 641
   },
   {
    "id": "ys5wS_jItfA",
@@ -63315,6 +63463,20 @@
    "sec": 356
   },
   {
+   "id": "LAwiFiIRKnY",
+   "type": "match",
+   "title": "講道館杯 2018 男子90kg決勝 ベイカーvs田嶋 柔道 JUDO",
+   "channel": "World Judo",
+   "athletes": [
+    "베이커 마슈"
+   ],
+   "tech": [],
+   "event": "고도칸컵 2018",
+   "published": "2018-11-04",
+   "added": "2026-12-27",
+   "sec": 411
+  },
+  {
    "id": "M4zLz3n_NvU",
    "type": "match",
    "title": "【男子90kg級決勝】平成30年度講道館杯全日本柔道体重別選手権大会【柔道チャンネル】",
@@ -66871,6 +67033,21 @@
    "sec": 282
   },
   {
+   "id": "RxaidOTHjiA",
+   "common": true,
+   "type": "tech",
+   "title": "柔道：関節技入門「十字固＆腕絡の基本練習」JUDO : Armlock introduction 1",
+   "channel": "KOMLOCK 柔道 JAPAN",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2015-01-03",
+   "added": "2026-12-27",
+   "sec": 292
+  },
+  {
    "id": "v5pRUIe6Hik",
    "type": "match",
    "title": "Christos Anthopoulos vs Ilias Iliadis | Judo match | Mega tv EEEEE",
@@ -67982,6 +68159,18 @@
    "sec": 201
   },
   {
+   "id": "zoZ2cf4mjXE",
+   "type": "match",
+   "title": "Judo Men's up to 90kg Gold Medal Contest - Beijing 2008 Paralympic Games",
+   "channel": "Paralympic Games",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2012-03-08",
+   "added": "2026-12-27",
+   "sec": 23
+  },
+  {
    "id": "-pAEF0YyaaI",
    "common": true,
    "type": "tech",
@@ -68286,7 +68475,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-27T03:57:30.699Z",
+ "checkedAt": "2026-12-27T09:49:05.501Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68425,6 +68614,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 64,
+ "nextTechnique": 70,
  "techniqueLap": 4
 }
