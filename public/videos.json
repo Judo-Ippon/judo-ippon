@@ -2425,6 +2425,21 @@
  ],
  "videos": [
   {
+   "id": "Ekz3FkkQu6k",
+   "type": "match",
+   "title": "田嶋剛希が世界選手権代表に決定🥋村尾三四郎と90キロ級二人派遣、鈴木監督「選ばない理由はない」✨",
+   "channel": "Nippon Sports",
+   "athletes": [
+    "무라오 산시로",
+    "다지마 고키"
+   ],
+   "tech": [],
+   "event": "세계선수권",
+   "published": "2026-12-27",
+   "added": "2026-12-28",
+   "sec": 307
+  },
+  {
    "id": "Cql5c73ELxo",
    "common": true,
    "type": "tech",
@@ -3512,6 +3527,22 @@
    "published": "2026-12-15",
    "added": "2026-12-15",
    "sec": 31
+  },
+  {
+   "id": "HoQHyEZqQLg",
+   "common": true,
+   "type": "tech",
+   "title": "Tai-Otoshi: How to Create an Opening with Grip Control & Kuzushi | Judo #judotraining #judo #judotip",
+   "channel": "Smart Judo",
+   "athletes": [],
+   "tech": [
+    "빗당겨치기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-12-14",
+   "added": "2026-12-28",
+   "sec": 33
   },
   {
    "id": "d-eiLdo0a4s",
@@ -68541,7 +68572,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-27T15:42:20.416Z",
+ "checkedAt": "2026-12-27T21:41:33.501Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68680,6 +68711,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 5,
+ "nextTechnique": 11,
  "techniqueLap": 5
 }
