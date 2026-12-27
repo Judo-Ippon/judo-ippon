@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2418,9 +2418,42 @@
   "7oUdJYMIfQw",
   "4wodFSWdF14",
   "j2bIJa6YITc",
-  "oCawjDSbEOk"
+  "oCawjDSbEOk",
+  "vVa0vCWxkCo",
+  "Me8_GcVtiYI",
+  "3psnUkjDlko"
  ],
  "videos": [
+  {
+   "id": "Cql5c73ELxo",
+   "common": true,
+   "type": "tech",
+   "title": "소매 업어치기 심화버전 2탄 Advanced Sode seoi nage Part 2",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-27",
+   "added": "2026-12-28",
+   "sec": 42
+  },
+  {
+   "id": "YVF6cIN18So",
+   "common": true,
+   "type": "tech",
+   "title": "소매 업어치기 심화버전 1탄 Advanced Sode seoi nage Part 1",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-27",
+   "added": "2026-12-28",
+   "sec": 42
+  },
   {
    "id": "IKK76eeFbEI",
    "common": true,
@@ -39368,6 +39401,22 @@
    "sec": 951
   },
   {
+   "id": "MgSpuKx3RZY",
+   "type": "match",
+   "title": "Murao Sanshiro 🇯🇵 beautiful o uchi Gari  world judo championship 2023 doha #judo #judoka #judoshorts",
+   "channel": "Judo Europe ",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [
+    "안다리후리기"
+   ],
+   "event": "",
+   "published": "2023-05-15",
+   "added": "2026-12-28",
+   "sec": 22
+  },
+  {
    "id": "H6zWzcq0-GU",
    "common": true,
    "type": "tech",
@@ -65665,6 +65714,23 @@
    "sec": 207
   },
   {
+   "id": "bOfFQ85WK6s",
+   "common": true,
+   "type": "tech",
+   "title": "How to do Ippon Seoi Nage into Kata Guruma",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기",
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2017-11-20",
+   "added": "2026-12-28",
+   "sec": 399
+  },
+  {
    "id": "qCKxxC-UOwA",
    "type": "match",
    "title": "【男子90kg級決勝】平成29年度講道館杯全日本柔道体重別選手権大会｜柔道チャンネル",
@@ -68475,7 +68541,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-27T09:49:05.501Z",
+ "checkedAt": "2026-12-27T15:42:20.416Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68614,6 +68680,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 70,
- "techniqueLap": 4
+ "nextTechnique": 5,
+ "techniqueLap": 5
 }
