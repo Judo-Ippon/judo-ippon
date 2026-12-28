@@ -68661,7 +68661,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-28T15:57:03.415Z",
+ "checkedAt": "2026-12-28T21:47:51.365Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68800,6 +68800,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 29,
+ "nextTechnique": 35,
  "techniqueLap": 5
 }
