@@ -2421,7 +2421,9 @@
   "oCawjDSbEOk",
   "vVa0vCWxkCo",
   "Me8_GcVtiYI",
-  "3psnUkjDlko"
+  "3psnUkjDlko",
+  "xLOdK-9qxc4",
+  "3cHHZtKTgqs"
  ],
  "videos": [
   {
@@ -2626,6 +2628,20 @@
    "published": "2026-12-24",
    "added": "2026-12-24",
    "sec": 44
+  },
+  {
+   "id": "KrKUK4EN2NY",
+   "type": "match",
+   "title": "Sanshiro MURAO 🇯🇵 三四郎 丸尾 🥋🔥#martialarts #judolife #usa #trending #viral",
+   "channel": "🥋 IPPONVANTA",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-23",
+   "added": "2026-12-28",
+   "sec": 10
   },
   {
    "id": "WSlIAHJu9WI",
@@ -68572,7 +68588,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-27T21:41:33.501Z",
+ "checkedAt": "2026-12-28T04:05:37.243Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68711,6 +68727,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 11,
+ "nextTechnique": 17,
  "techniqueLap": 5
 }
