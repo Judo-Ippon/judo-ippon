@@ -2423,9 +2423,40 @@
   "Me8_GcVtiYI",
   "3psnUkjDlko",
   "xLOdK-9qxc4",
-  "3cHHZtKTgqs"
+  "3cHHZtKTgqs",
+  "q7qr56BJjrc"
  ],
  "videos": [
+  {
+   "id": "CPMXQRtF5_k",
+   "common": true,
+   "type": "tech",
+   "title": "소매 업어치기 심화버전 3탄 Advanced Sode seoi nage Part 3",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-28",
+   "added": "2026-12-28",
+   "sec": 32
+  },
+  {
+   "id": "7wKTznuMRNQ",
+   "common": true,
+   "type": "tech",
+   "title": "技に入りやすくなる釣り手の基本動作「力を抜く」#柔道 #釣り手 #組手 #手首の使い方 #脱力 #崩し #柔道技解説 #柔道上達 #基本動作 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-12-28",
+   "added": "2026-12-28",
+   "sec": 33
+  },
   {
    "id": "Ekz3FkkQu6k",
    "type": "match",
@@ -2628,6 +2659,21 @@
    "published": "2026-12-24",
    "added": "2026-12-24",
    "sec": 44
+  },
+  {
+   "id": "cDzY-0gDbzQ",
+   "common": true,
+   "type": "tech",
+   "title": "小内刈りの入射角と打ち込みの効用",
+   "channel": "立野道場テクニカルチャンネル",
+   "athletes": [],
+   "tech": [
+    "안뒤축후리기"
+   ],
+   "event": "",
+   "published": "2026-12-23",
+   "added": "2026-12-28",
+   "sec": 517
   },
   {
    "id": "KrKUK4EN2NY",
@@ -68588,7 +68634,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-28T04:05:37.243Z",
+ "checkedAt": "2026-12-28T10:11:26.334Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68727,6 +68773,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 17,
+ "nextTechnique": 23,
  "techniqueLap": 5
 }
