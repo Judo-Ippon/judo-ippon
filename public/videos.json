@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2427,6 +2427,33 @@
   "q7qr56BJjrc"
  ],
  "videos": [
+  {
+   "id": "9dTZDjTcMjk",
+   "common": true,
+   "type": "tech",
+   "title": "소매 업어치기 심화버전 4탄 Advanced Sode seoi nage Part 4",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-28",
+   "added": "2026-12-29",
+   "sec": 46
+  },
+  {
+   "id": "RQJwviTdy-o",
+   "type": "match",
+   "title": "Ngayap Hambou MONSTER Throw! 🔥🇫🇷 | -90kg Judo Baku 2026 #shorts",
+   "channel": "JUDO.JAPANESE",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-28",
+   "added": "2026-12-29",
+   "sec": 38
+  },
   {
    "id": "CPMXQRtF5_k",
    "common": true,
@@ -68634,7 +68661,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-28T10:11:26.334Z",
+ "checkedAt": "2026-12-28T15:57:03.415Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68773,6 +68800,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 23,
+ "nextTechnique": 29,
  "techniqueLap": 5
 }
