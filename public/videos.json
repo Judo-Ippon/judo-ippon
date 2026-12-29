@@ -2425,7 +2425,8 @@
   "xLOdK-9qxc4",
   "3cHHZtKTgqs",
   "q7qr56BJjrc",
-  "kF0fBarTMbE"
+  "kF0fBarTMbE",
+  "sSWQXAJR1sE"
  ],
  "videos": [
   {
@@ -2484,6 +2485,22 @@
    "published": "2026-12-28",
    "added": "2026-12-28",
    "sec": 33
+  },
+  {
+   "id": "ywotHNxklzY",
+   "common": true,
+   "type": "tech",
+   "title": "Overhand grip counter - Ura nage",
+   "channel": "Spartan Judo",
+   "athletes": [],
+   "tech": [
+    "누우면서던지기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-12-27",
+   "added": "2026-12-30",
+   "sec": 353
   },
   {
    "id": "Ekz3FkkQu6k",
@@ -24667,6 +24684,21 @@
    "sec": 42
   },
   {
+   "id": "CgaHMbFLfSc",
+   "common": true,
+   "type": "tech",
+   "title": "【2ch馴れ初め】柔道一家の美人OL、寝技の練習に付き合ってもらったら息子が元気になってしまいつい本気を出してしまった結果【ゆっくり解説】",
+   "channel": "2chなれそめストーリー",
+   "athletes": [],
+   "tech": [
+    "굳히기"
+   ],
+   "event": "",
+   "published": "2025-04-21",
+   "added": "2026-12-30",
+   "sec": 1292
+  },
+  {
    "id": "t4vDtrVqCoU",
    "common": true,
    "type": "tech",
@@ -40442,6 +40474,21 @@
    "published": "2023-04-01",
    "added": "2026-12-12",
    "sec": 380
+  },
+  {
+   "id": "VxracAk8990",
+   "common": true,
+   "type": "tech",
+   "title": "TANI OTOSHI AS A COUNTER ATTACK",
+   "channel": "JBBA Judo Education Channel",
+   "athletes": [],
+   "tech": [
+    "오금대떨어뜨리기"
+   ],
+   "event": "",
+   "published": "2023-03-31",
+   "added": "2026-12-30",
+   "sec": 81
   },
   {
    "id": "VqSJh-5m8Xw",
@@ -68662,7 +68709,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-29T15:56:51.472Z",
+ "checkedAt": "2026-12-29T21:50:07.453Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68801,6 +68848,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 53,
+ "nextTechnique": 59,
  "techniqueLap": 5
 }
