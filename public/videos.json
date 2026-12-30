@@ -2592,6 +2592,21 @@
    "sec": 923
   },
   {
+   "id": "s9hqsJ06dpc",
+   "common": true,
+   "type": "tech",
+   "title": "Hold Steady Like a Rock! 🥋 Judo Hold-Down Pin | Jet’s Judo Lesson 9 #Shorts",
+   "channel": "Kidsotech",
+   "athletes": [],
+   "tech": [
+    "누르기"
+   ],
+   "event": "",
+   "published": "2026-12-26",
+   "added": "2026-12-30",
+   "sec": 48
+  },
+  {
    "id": "cTb9pGScn3Y",
    "common": true,
    "type": "tech",
@@ -2647,18 +2662,6 @@
    "published": "2026-12-25",
    "added": "2026-12-26",
    "sec": 50
-  },
-  {
-   "id": "vy8Iy2cuZSI",
-   "type": "match",
-   "title": "🇯🇵 HARUYA KAIHORI (?) vs TSUYOSHI HINOYAMA (?) 🇯🇵 | -90 KG 🥇 GOLD WINNER | Kodokan Cup 2026",
-   "channel": "Ippon & Beyond",
-   "athletes": [],
-   "tech": [],
-   "event": "",
-   "published": "2026-12-25",
-   "added": "2026-12-25",
-   "sec": 370
   },
   {
    "id": "1vLAWRIb6r0",
@@ -68709,7 +68712,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-29T21:50:07.453Z",
+ "checkedAt": "2026-12-30T04:00:08.866Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68848,6 +68851,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 59,
+ "nextTechnique": 65,
  "techniqueLap": 5
 }
