@@ -2430,6 +2430,22 @@
  ],
  "videos": [
   {
+   "id": "IfG6V8sHXLk",
+   "common": true,
+   "type": "tech",
+   "title": "技に入りやすくなる釣り手「背負投」#柔道 #背負投 #釣り手 #組手 #手首の使い方 #脱力 #崩し #柔道技解説 #柔道上達 #基本動作 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "잡기"
+   ],
+   "event": "",
+   "published": "2026-12-30",
+   "added": "2026-12-30",
+   "sec": 31
+  },
+  {
    "id": "9dTZDjTcMjk",
    "common": true,
    "type": "tech",
@@ -30959,6 +30975,20 @@
    "published": "2024-07-23",
    "added": "2026-12-12",
    "sec": 461
+  },
+  {
+   "id": "RuxW_EbduRA",
+   "type": "match",
+   "title": "【パリオリンピック】男子90kg級 村尾 三四郎",
+   "channel": "全柔連TV",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "파리 올림픽",
+   "published": "2024-07-22",
+   "added": "2026-12-30",
+   "sec": 30
   },
   {
    "id": "i-UzuZfQ1Mw",
@@ -68712,7 +68742,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-30T04:00:08.866Z",
+ "checkedAt": "2026-12-30T09:56:06.508Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68851,6 +68881,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 65,
- "techniqueLap": 5
+ "nextTechnique": 0,
+ "techniqueLap": 6
 }
