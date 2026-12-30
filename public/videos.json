@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2426,7 +2426,8 @@
   "3cHHZtKTgqs",
   "q7qr56BJjrc",
   "kF0fBarTMbE",
-  "sSWQXAJR1sE"
+  "sSWQXAJR1sE",
+  "wAeUZFDKWMA"
  ],
  "videos": [
   {
@@ -40645,6 +40646,21 @@
    "sec": 48
   },
   {
+   "id": "QirrtHWh6CQ",
+   "common": true,
+   "type": "tech",
+   "title": "How to Execute the Drop Kata-Guruma: Step-by-Step Guide",
+   "channel": "Matsuru",
+   "athletes": [],
+   "tech": [
+    "어깨로메치기"
+   ],
+   "event": "",
+   "published": "2023-03-22",
+   "added": "2026-12-31",
+   "sec": 111
+  },
+  {
    "id": "n6AzG_LvsSU",
    "common": true,
    "type": "tech",
@@ -68742,7 +68758,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-30T09:56:06.508Z",
+ "checkedAt": "2026-12-30T15:56:49.490Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68881,6 +68897,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 0,
+ "nextTechnique": 6,
  "techniqueLap": 6
 }
