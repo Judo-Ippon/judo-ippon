@@ -2428,9 +2428,27 @@
   "kF0fBarTMbE",
   "sSWQXAJR1sE",
   "wAeUZFDKWMA",
-  "jSyhAUhEoBw"
+  "jSyhAUhEoBw",
+  "l3XHd_NZe6g",
+  "xKbuKJC0Uvw"
  ],
  "videos": [
+  {
+   "id": "IUQGjoZcd-Q",
+   "common": true,
+   "type": "tech",
+   "title": "한팔업어치기 딱 3가지만 기억하세요",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기",
+    "한팔업어치기"
+   ],
+   "event": "",
+   "published": "2026-12-31",
+   "added": "2026-12-31",
+   "sec": 382
+  },
   {
    "id": "IfG6V8sHXLk",
    "common": true,
@@ -5044,6 +5062,20 @@
    "published": "2026-12-04",
    "added": "2026-12-12",
    "sec": 31
+  },
+  {
+   "id": "ojdayUnbus8",
+   "type": "match",
+   "title": "Kenny Komi BEDEL 🇮🇹 🆚️ Luka MAISURADZE 🇬🇪 | bronze medal contest/-90kg | World Championships 2025 ",
+   "channel": "Judo Masters ",
+   "athletes": [
+    "마이수라제"
+   ],
+   "tech": [],
+   "event": "세계선수권 2025",
+   "published": "2026-12-03",
+   "added": "2026-12-31",
+   "sec": 243
   },
   {
    "id": "BwBcnOQU5Xw",
@@ -68774,7 +68806,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-31T04:00:04.440Z",
+ "checkedAt": "2026-12-31T09:56:49.004Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68913,6 +68945,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 18,
+ "nextTechnique": 24,
  "techniqueLap": 6
 }
