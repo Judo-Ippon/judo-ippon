@@ -4597,6 +4597,20 @@
    "sec": 78
   },
   {
+   "id": "uT3Aw7_jP5s",
+   "type": "match",
+   "title": "🔥【柔道】90kg級の王者！村尾三四郎の圧倒的な強さ！東京2026",
+   "channel": "Judo Royal",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2027-01-01",
+   "sec": 378
+  },
+  {
    "id": "G_C6SA9K7e8",
    "type": "match",
    "title": "Tokyo Grand Slam 2026, Sanchiro Murao 🇯🇵-90 Kg, #judovip #judo #judo",
@@ -68806,7 +68820,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-31T15:55:50.529Z",
+ "checkedAt": "2026-12-31T21:45:58.712Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68945,6 +68959,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 30,
+ "nextTechnique": 36,
  "techniqueLap": 6
 }
