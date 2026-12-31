@@ -14754,6 +14754,21 @@
    "sec": 313
   },
   {
+   "id": "t7RlH9bNIOU",
+   "common": true,
+   "type": "tech",
+   "title": "【柔道】バモスの呼吸 奥義・大外透かし｜大外刈りを返す最強技/Osoto Gaeshi – The Ultimate Counter to Osoto Gari",
+   "channel": "Mr. Vamosboy /ヒキテシボリ",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2026-02-22",
+   "added": "2026-12-31",
+   "sec": 349
+  },
+  {
    "id": "Z-JQJVDc-rQ",
    "common": true,
    "type": "tech",
@@ -68759,7 +68774,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-30T21:50:07.575Z",
+ "checkedAt": "2026-12-31T04:00:04.440Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68898,6 +68913,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 12,
+ "nextTechnique": 18,
  "techniqueLap": 6
 }
