@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2432,9 +2432,51 @@
   "l3XHd_NZe6g",
   "xKbuKJC0Uvw",
   "RQdHo9m3tQE",
-  "CTWzkPpYPfU"
+  "CTWzkPpYPfU",
+  "nPpVtXdxfB4"
  ],
  "videos": [
+  {
+   "id": "QmWuzhUyU9Y",
+   "common": true,
+   "type": "tech",
+   "title": "업어치기 기본 강의 2탄 Seoi nage Basics Part 2",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2027-01-01",
+   "added": "2027-01-02",
+   "sec": 41
+  },
+  {
+   "id": "X1zqHbRcHT4",
+   "type": "match",
+   "title": "90kg / 200lbs sandbag. #wrestling #crossfit #judo #bjj",
+   "channel": "Arne Leemans",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2027-01-01",
+   "added": "2027-01-02",
+   "sec": 17
+  },
+  {
+   "id": "7zencLfCFNM",
+   "type": "match",
+   "title": "五輪王者を投げたのに、ポイントにならない #shorts #柔道 #村尾三四郎 #パリ五輪",
+   "channel": "スポーツ深掘り",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2027-01-01",
+   "added": "2027-01-02",
+   "sec": 54
+  },
   {
    "id": "WngMZGtz1ZQ",
    "common": true,
@@ -56483,6 +56525,21 @@
    "sec": 273
   },
   {
+   "id": "JbMBlvWIBYE",
+   "common": true,
+   "type": "tech",
+   "title": "Sumi Gaeshi Details by Charline Van Snick",
+   "channel": "JudoFanatics",
+   "athletes": [],
+   "tech": [
+    "안오금띄기"
+   ],
+   "event": "",
+   "published": "2020-08-04",
+   "added": "2027-01-02",
+   "sec": 140
+  },
+  {
    "id": "4pQd_bEnlf0",
    "common": true,
    "type": "tech",
@@ -68852,7 +68909,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2027-01-01T09:56:17.447Z",
+ "checkedAt": "2027-01-01T15:55:30.489Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68991,6 +69048,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 48,
+ "nextTechnique": 54,
  "techniqueLap": 6
 }
