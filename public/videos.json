@@ -2431,9 +2431,25 @@
   "jSyhAUhEoBw",
   "l3XHd_NZe6g",
   "xKbuKJC0Uvw",
-  "RQdHo9m3tQE"
+  "RQdHo9m3tQE",
+  "CTWzkPpYPfU"
  ],
  "videos": [
+  {
+   "id": "WngMZGtz1ZQ",
+   "common": true,
+   "type": "tech",
+   "title": "技に入りやすくなる釣り手「ケンカ四つ」#柔道 #ケンカ四つ #釣り手 #組手 #手首の使い方 #脱力 #崩し #柔道上達 #基本動作 #judo #judotechnique #shorts",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "잡기"
+   ],
+   "event": "",
+   "published": "2027-01-01",
+   "added": "2027-01-01",
+   "sec": 33
+  },
   {
    "id": "IUQGjoZcd-Q",
    "common": true,
@@ -14187,6 +14203,21 @@
    "published": "2026-03-12",
    "added": "2026-12-12",
    "sec": 202
+  },
+  {
+   "id": "Sm1aInyHo6I",
+   "common": true,
+   "type": "tech",
+   "title": "How to SETUP Sode Tsurikomi Goshi | by David Muzhikian",
+   "channel": "David Muzhikian",
+   "athletes": [],
+   "tech": [
+    "소매들어허리채기"
+   ],
+   "event": "",
+   "published": "2026-03-11",
+   "added": "2027-01-01",
+   "sec": 35
   },
   {
    "id": "VfwL85hXF_Y",
@@ -68821,7 +68852,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2027-01-01T04:01:02.516Z",
+ "checkedAt": "2027-01-01T09:56:17.447Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68960,6 +68991,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 42,
+ "nextTechnique": 48,
  "techniqueLap": 6
 }
