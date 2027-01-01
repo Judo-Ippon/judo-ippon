@@ -2430,7 +2430,8 @@
   "wAeUZFDKWMA",
   "jSyhAUhEoBw",
   "l3XHd_NZe6g",
-  "xKbuKJC0Uvw"
+  "xKbuKJC0Uvw",
+  "RQdHo9m3tQE"
  ],
  "videos": [
   {
@@ -68820,7 +68821,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2026-12-31T21:45:58.712Z",
+ "checkedAt": "2027-01-01T04:01:02.516Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -68959,6 +68960,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 36,
+ "nextTechnique": 42,
  "techniqueLap": 6
 }
