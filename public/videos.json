@@ -2433,7 +2433,8 @@
   "xKbuKJC0Uvw",
   "RQdHo9m3tQE",
   "CTWzkPpYPfU",
-  "nPpVtXdxfB4"
+  "nPpVtXdxfB4",
+  "gEOuK0tg544"
  ],
  "videos": [
   {
@@ -42353,6 +42354,21 @@
    "sec": 237
   },
   {
+   "id": "qioNI63-bFY",
+   "common": true,
+   "type": "tech",
+   "title": "FEMALE JUDO ARMBAR DOMINATION &vert; JUJI GATAME SUBMISSION TECHNIQUES",
+   "channel": "Female Judo",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2022-12-14",
+   "added": "2027-01-02",
+   "sec": 371
+  },
+  {
    "id": "KKB9pc2rXw8",
    "common": true,
    "type": "tech",
@@ -44897,6 +44913,21 @@
    "published": "2022-04-27",
    "added": "2026-12-12",
    "sec": 555
+  },
+  {
+   "id": "XCoi8hAVP-k",
+   "common": true,
+   "type": "tech",
+   "title": "Bicep Slice | How to break Juji Gatame/Armbar Defence",
+   "channel": "Sampson Judo",
+   "athletes": [],
+   "tech": [
+    "꺾기"
+   ],
+   "event": "",
+   "published": "2022-04-25",
+   "added": "2027-01-02",
+   "sec": 125
   },
   {
    "id": "ZObJalOB23U",
@@ -68909,7 +68940,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2027-01-01T21:44:10.694Z",
+ "checkedAt": "2027-01-02T03:54:55.228Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -69048,6 +69079,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 60,
+ "nextTechnique": 66,
  "techniqueLap": 6
 }
