@@ -2434,9 +2434,44 @@
   "RQdHo9m3tQE",
   "CTWzkPpYPfU",
   "nPpVtXdxfB4",
-  "gEOuK0tg544"
+  "gEOuK0tg544",
+  "kxtYe-s4X7Q",
+  "YIlWy9oDP-k"
  ],
  "videos": [
+  {
+   "id": "uTvWOW6lNRw",
+   "common": true,
+   "type": "tech",
+   "title": "업어치기 기본 강의 3탄 Seoi nage Basics Part 3",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2027-01-02",
+   "added": "2027-01-02",
+   "sec": 36
+  },
+  {
+   "id": "-WKxldkAcSg",
+   "common": true,
+   "type": "tech",
+   "title": "投の形・足技を通して実演｜送足払・支釣込足・内股の流れをスロー解説でお届け",
+   "channel": "あつし柔道チャンネル",
+   "athletes": [],
+   "tech": [
+    "허벅다리걸기",
+    "모두걸기",
+    "발목받치기",
+    "본"
+   ],
+   "event": "",
+   "published": "2027-01-02",
+   "added": "2027-01-02",
+   "sec": 518
+  },
   {
    "id": "QmWuzhUyU9Y",
    "common": true,
@@ -4655,6 +4690,20 @@
    "published": "2026-12-06",
    "added": "2026-12-12",
    "sec": 78
+  },
+  {
+   "id": "wZDCu_PFpn4",
+   "type": "match",
+   "title": "村尾三四郎、GS東京4連覇！世界王者対決を制しロス五輪へ前進",
+   "channel": "Sponichi Annex",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "",
+   "published": "2026-12-05",
+   "added": "2027-01-02",
+   "sec": 247
   },
   {
    "id": "uT3Aw7_jP5s",
@@ -19139,6 +19188,18 @@
    "published": "2025-10-16",
    "added": "2026-12-12",
    "sec": 32
+  },
+  {
+   "id": "jYDtE4-3Dqo",
+   "type": "match",
+   "title": "【全日本学生柔道体重別選手権大会】男子90kg級決勝・優勝の瞬間",
+   "channel": "【公式】UNIVAS「大学スポーツ協会」",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2025-10-15",
+   "added": "2027-01-02",
+   "sec": 24
   },
   {
    "id": "-28Mob0DDbM",
@@ -40902,6 +40963,20 @@
    "published": "2023-03-16",
    "added": "2026-12-12",
    "sec": 204
+  },
+  {
+   "id": "zT_hLO-gSak",
+   "type": "match",
+   "title": "2023/3/5 柔道グランドスラム•タシケント2023 男子90kg級 村尾三四郎",
+   "channel": "伸一 野球 ラグビー 柔道 剣道",
+   "athletes": [
+    "무라오 산시로"
+   ],
+   "tech": [],
+   "event": "그랜드슬램 2023",
+   "published": "2023-03-14",
+   "added": "2027-01-02",
+   "sec": 651
   },
   {
    "id": "lq18z6jwT6A",
@@ -64165,6 +64240,18 @@
    "sec": 207
   },
   {
+   "id": "ELp0JfcTE3Q",
+   "type": "match",
+   "title": "全日本学生柔道体重別選手権 2018 90kg 2回戦 長井vs玉置 JUDO",
+   "channel": "World Judo",
+   "athletes": [],
+   "tech": [],
+   "event": "",
+   "published": "2018-10-03",
+   "added": "2027-01-02",
+   "sec": 468
+  },
+  {
    "id": "S9IB42xS3as",
    "common": true,
    "type": "tech",
@@ -68940,7 +69027,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2027-01-02T03:54:55.228Z",
+ "checkedAt": "2027-01-02T09:47:06.476Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -69079,6 +69166,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 66,
- "techniqueLap": 6
+ "nextTechnique": 1,
+ "techniqueLap": 7
 }
