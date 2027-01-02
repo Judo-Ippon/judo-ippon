@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02",
+ "updated": "2027-01-03",
  "excluded": [
   "fhBUAop5ntQ",
   "4deQVS8RHlo",
@@ -2436,9 +2436,27 @@
   "nPpVtXdxfB4",
   "gEOuK0tg544",
   "kxtYe-s4X7Q",
-  "YIlWy9oDP-k"
+  "YIlWy9oDP-k",
+  "IbKNe-R_f14",
+  "01l3H9z8QAA",
+  "_2myE_MNfis"
  ],
  "videos": [
+  {
+   "id": "-FtHBn3bYtw",
+   "common": true,
+   "type": "tech",
+   "title": "업어치기 기본 강의 4탄 Seoi nage Basics Part 4",
+   "channel": "유니크 유도",
+   "athletes": [],
+   "tech": [
+    "업어치기"
+   ],
+   "event": "",
+   "published": "2027-01-02",
+   "added": "2027-01-03",
+   "sec": 39
+  },
   {
    "id": "uTvWOW6lNRw",
    "common": true,
@@ -2527,6 +2545,21 @@
    "published": "2027-01-01",
    "added": "2027-01-01",
    "sec": 33
+  },
+  {
+   "id": "WCO4p-8a8YA",
+   "common": true,
+   "type": "tech",
+   "title": "O-Soto-Gari Tutorial 🥋 | Learn the Major Outer Reap",
+   "channel": "Ghost Pro TV",
+   "athletes": [],
+   "tech": [
+    "밭다리후리기"
+   ],
+   "event": "",
+   "published": "2026-12-31",
+   "added": "2027-01-03",
+   "sec": 31
   },
   {
    "id": "IUQGjoZcd-Q",
@@ -69027,7 +69060,7 @@
    "sec": 15
   }
  ],
- "checkedAt": "2027-01-02T09:47:06.476Z",
+ "checkedAt": "2027-01-02T15:41:51.566Z",
  "techniques": {
   "업어치기": {
    "ja": "背負投",
@@ -69166,6 +69199,6 @@
    "also": "投の形 固の形 かた kata 가타 forms"
   }
  },
- "nextTechnique": 1,
+ "nextTechnique": 7,
  "techniqueLap": 7
 }
